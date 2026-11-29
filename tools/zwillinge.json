@@ -1,7 +1,7 @@
 {
   "zweck": "Text-Zwillinge (AP-36): Kernaussagen der Datenschutzerklärung und Wendungen, die ihr auf der Website widersprechen. tarot-cup-web/tools/pruefe_bau.mjs (Regel 12) durchsucht damit den sichtbaren Text aller gebauten Seiten außer den Rechtsseiten; jeder Treffer macht den Bau rot. Ändert sich die Datenschutzerklärung, wird diese Datei im selben AP nachgezogen und nach tarot-cup-web/tools/zwillinge.json kopiert (die Prüfung vergleicht beide, wenn deutung-unterlagen daneben liegt).",
-  "fassung_ds": "1.10",
-  "stand": "27.11.2026 (AP-AS2: DS 1.10, Alterssignal und Altersgrenze 18; Zahlenregel alter auf 18, Kernaussagen einwilligung_app, senden und internet angepasst, neue Kernaussage alterssignal); davor 21.11.2026 (AP-R1: DS 1.9 als Entwurf; die drei geänderten Stellen berühren keine Kernaussage und keine verbotene Wendung); davor 19.11.2026 (AP-38: DS 1.8, Kernaussage willkommen und Zahlenregel woche_willkommen; Kopie in tarot-cup-web/tools/ und Website-Bau folgen in AP-39); davor 19.11.2026 (AP-36, mit den Befunden des dt-pruefer)",
+  "fassung_ds": "1.11",
+  "stand": "29.11.2026 (AP-TR3c: DS 1.11, Traum in eigenen Worten, neue Messpunkte, Verlauf mit den letzten 100 Einträgen; Kernaussage frage um den Traumtext erweitert, neue Kernaussage verlauf); davor 27.11.2026 (AP-AS2: DS 1.10, Alterssignal und Altersgrenze 18; Zahlenregel alter auf 18, Kernaussagen einwilligung_app, senden und internet angepasst, neue Kernaussage alterssignal); davor 21.11.2026 (AP-R1: DS 1.9 als Entwurf; die drei geänderten Stellen berühren keine Kernaussage und keine verbotene Wendung); davor 19.11.2026 (AP-38: DS 1.8, Kernaussage willkommen und Zahlenregel woche_willkommen; Kopie in tarot-cup-web/tools/ und Website-Bau folgen in AP-39); davor 19.11.2026 (AP-36, mit den Befunden des dt-pruefer)",
   "regeln": [
     "verboten: reguläre Ausdrücke (JavaScript, Schalter iu), je Sprache. Die Prüfung setzt sie zwischen Wortgrenzen und prüft jeden Satz einzeln; İ wird vorher zu i, deshalb darf keine tr-Wendung „İ“ enthalten (die Prüfung meldet das selbst).",
     "zahlen: findet eine Zahl in Ziffern direkt vor dem Wort der Sprache (Leerzeichen und · dazwischen erlaubt). Steht die Zahl nicht in soll, ist es ein Treffer. Mit anker gilt je Vorkommen des Ankers nur die erste solche Zahl ab dem Anker (bis zum nächsten Anker einer anderen Zahlenregel), sonst die letzte davor. Für die 10 Sprachen außer de und tr nur Zahlen und Wörter, die im Bau selbst neben der richtigen Zahl stehen (Sprachen neben 12, Tage neben 30), und Anthropic als Name.",
@@ -47,9 +47,9 @@
     },
     {
       "id": "frage",
-      "thema": "Frage bei der automatischen Deutung",
-      "aussage": "Bei der automatischen Deutung kannst du eine eigene Frage eingeben (Karten); bei den normalen Legungen gibt es kein Feld dafür. Die Frage geht nur für die eine Deutung an den Server und an Anthropic.",
-      "beleg": "DS 1.8 Abschnitte 1, 3 (kein Eingabefeld außer bei der automatischen Deutung), 4 und 10",
+      "thema": "Frage bei der automatischen Deutung, Traum in eigenen Worten",
+      "aussage": "Bei der automatischen Deutung kannst du eine eigene Frage eingeben (Karten); bei den normalen Legungen gibt es kein Feld dafür. Die Frage geht nur für die eine Deutung an den Server und an Anthropic. Bei der Traumdeutung kannst du deinen Traum in eigenen Worten aufschreiben; der Text bleibt auf dem Handy, wird nicht gespeichert und nicht übertragen, nur bei der automatischen Deutung geht er an den Server.",
+      "beleg": "DS 1.11 Abschnitte 1, 3 (Traum in eigenen Worten), 4, 9 (Was nie übertragen wird) und 10",
       "verboten": {
         "de": [
           "kein (?:Eingabe)?feld für deine Frage",
@@ -60,14 +60,32 @@
           "(?:App|sie)\\s+fragt\\s+(?:dich\\s+)?(?:auch\\s+)?(?:nie|niemals|nicht)\\s+(?:danach|nach\\s+(?:deiner|der|einer)\\s+(?:Frage|Traum))",
           "kennt\\s+(?:die App|sie)\\s+(?:deine Frage\\s+|deinen Traum\\s+)?nicht",
           "(?:Frage|Traum)\\s+(?:bleibt|bleiben)\\s+(?:immer\\s+|ganz\\s+)?(?:bei dir|auf deinem (?:Handy|Gerät)|geheim|privat)",
-          "(?:Frage|Traum)[^.!?]{0,30}verl(?:ä|a)ss\\p{L}*\\s+(?:nie|niemals|nicht)\\s+(?:dein|das)\\s+(?:Handy|Gerät)"
+          "(?:Frage|Traum)[^.!?]{0,30}verl(?:ä|a)ss\\p{L}*\\s+(?:nie|niemals|nicht)\\s+(?:dein|das)\\s+(?:Handy|Gerät)",
+          "kein(?:e|en)?\\s+(?:Eingabe)?feld\\s+für\\s+deinen\\s+Traum",
+          "(?:musst|kannst)\\s+(?:du\\s+)?(?:deinen\\s+Traum\\s+)?nicht\\s+(?:selbst\\s+)?(?:aufschreiben|eintippen|eingeben)"
         ],
         "tr": [
           "sorunu(?:zu)? yazaca(?:ğın|ğınız) bir alan yok",
           "(?:onu|niyetini|niyetin|sorunu|sorunuzu|soruyu)(?:\\s+da)?\\s+(?:hiç\\s+|asla\\s+)?sormaz",
           "uygulama onu bilmez",
           "(?:sormaz|bilmez) ve kaydetmez",
-          "sorun(?:uz)?\\s+(?:sende|sizde|telefonun(?:uz)?da)\\s+kalır"
+          "sorun(?:uz)?\\s+(?:sende|sizde|telefonun(?:uz)?da)\\s+kalır",
+          "rüyanı(?:zı)? yazaca(?:ğın|ğınız) bir alan yok"
+        ]
+      }
+    },
+    {
+      "id": "verlauf",
+      "thema": "Verlauf",
+      "aussage": "Vom Verlauf behält die App die letzten 100 Einträge; kommt ein neuer dazu, löscht sie den ältesten samt Notiz.",
+      "beleg": "DS 1.11 Abschnitt 15",
+      "verboten": {
+        "de": [
+          "Verlauf\\p{L}*[^.!?]{0,40}(?:unbegrenzt|ohne\\s+(?:Grenze|Begrenzung)|für\\s+immer|beliebig\\s+viele)",
+          "(?:alle|sämtliche)\\s+(?:deine\\s+)?(?:Deutungen|Legungen|Einträge)\\s+(?:bleiben|stehen)\\s+(?:für\\s+immer|dauerhaft)"
+        ],
+        "tr": [
+          "geçmiş\\p{L}*[^.!?]{0,40}(?:sınırsız|sonsuza\\s+kadar)"
         ]
       }
     },
