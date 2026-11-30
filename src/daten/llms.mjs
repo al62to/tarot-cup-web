@@ -36,7 +36,9 @@ export function llmsText(sprache) {
     ...(store.oeffentlich ? [`- ${T.store}: ${store.adresse}`] : []),
     '',
     `## ${T.seiten}`,
-    ...['start', 'tarot', 'kaffeesatz', 'sogehts', 'fragen', 'ueber'].map(link),
+    // Traumdeutung (AP-WT2) nur, wo es die Themenseite schon gibt.
+    ...['start', 'tarot', 'kaffeesatz', 'traum', 'sogehts', 'fragen', 'ueber']
+      .filter((schluessel) => SEITEN.some((kandidat) => kandidat.schluessel === schluessel && kandidat.sprache === sprache)).map(link),
     '',
     // Erklärseiten (AP-25), in der Reihenfolge des Auftrags; nur die, die es in der Sprache gibt.
     ...wissenZeilen(sprache, T, link),

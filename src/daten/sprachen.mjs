@@ -4,6 +4,7 @@
 // übernehmen das Feld aus dem Deutschen, tools/texte_einspielen.mjs).
 import { kaffeesatz } from './texte/kaffeesatz.mjs';
 import { tarot } from './texte/tarot.mjs';
+import { traum } from './texte/traum.mjs';
 import { erklaerKaffeesatz } from './texte/erklaer_kaffeesatz.mjs';
 import { erklaerTarot } from './texte/erklaer_tarot.mjs';
 import { erklaerTraum } from './texte/erklaer_traum.mjs';
@@ -43,7 +44,7 @@ const fest = [
 ];
 
 const tuerkisch = ['de', 'en', 'es', 'bs', 'hr', 'sr', 'ro', 'pt', 'fr', 'id', 'hi'].flatMap((sprache) =>
-  [...(kaffeesatz[sprache]?.tuerkischeBegriffe ?? []), ...(tarot[sprache]?.tuerkischeBegriffe ?? []),
+  [...(kaffeesatz[sprache]?.tuerkischeBegriffe ?? []), ...(tarot[sprache]?.tuerkischeBegriffe ?? []), ...(traum[sprache]?.tuerkischeBegriffe ?? []),
     // Erklärseiten (AP-25): Feld tuerkischeBegriffe je Seite.
     ...[erklaerKaffeesatz, erklaerTarot, erklaerTraum, erklaerMond, erklaerAllgemein].flatMap((modul) =>
       Object.values(modul[sprache] ?? {}).flatMap((seite) => seite?.tuerkischeBegriffe ?? [])),

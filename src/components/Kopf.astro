@@ -1,5 +1,5 @@
 ---
-// Kopf (Entwurf 9.1: Espresso, feine goldene Linie unten): Marke, Hauptnavigation (Tarot · Kaffeesatz · Wissen · So geht's ·
+// Kopf (Entwurf 9.1: Espresso, feine goldene Linie unten): Marke, Hauptnavigation (Tarot · Kaffeesatz · Traumdeutung (AP-WT2) · Wissen · So geht's ·
 // Fragen; „Wissen“ seit AP-25E nur in Sprachen mit der Übersicht /wissen/), Sprachwahl (Weltkugel mit Liste), Knopf „App laden“ (/app/).
 // Am Handy ein schlichtes Menü zum Aufklappen (Muster FoodAsu, ohne Mega-Menü). Ohne JavaScript steht das Menü offen
 // da. Zustand nur in aria-expanded; nichts wird gespeichert.
@@ -9,7 +9,7 @@
 // also bedienbar; mit JavaScript wird daraus ein Knopf mit aria-expanded und aria-controls.
 import Marke from './Marke.astro';
 import { oberflaeche } from '../daten/texte/oberflaeche.mjs';
-import { pfadVon, startPfad } from '../daten/seiten.mjs';
+import { SEITEN, pfadVon, startPfad } from '../daten/seiten.mjs';
 import { SPRACHEN, SPRACHNAMEN } from '../daten/adressen.mjs';
 import { uebersichtLink } from '../daten/wissen.mjs';
 
@@ -18,10 +18,13 @@ const { sprache, pfad, fassungen } = angaben;
 const T = oberflaeche[sprache];
 // „Wissen“ ist aktuell auf der Übersicht selbst und auf den Erklärseiten ohne Themenseite (Traum, Mond, Allgemein).
 const wissen = uebersichtLink(sprache);
+// Traumdeutung (AP-WT2) neben Tarot und Kaffeesatz, nur in Sprachen, in denen es die Themenseite schon gibt.
+const traum = SEITEN.some((eintrag) => eintrag.schluessel === 'traum' && eintrag.sprache === sprache);
 const punkte = [
   { text: T.nav.tarot, ziel: pfadVon('tarot', sprache) },
   { text: T.nav.kaffeesatz, ziel: pfadVon('kaffeesatz', sprache) },
-  ...(wissen ? [{ ...wissen, aktuell: pfad === wissen.ziel || (angaben.erklaer && !angaben.erklaer.eltern) }] : []),
+  ...(traum ? [{ text: T.nav.traum, ziel: pfadVon('traum', sprache) }] : []),
+  ...(wissen ? [{ ...wissen, aktuell: pfad === wissen.ziel || (angaben.erklaer && !angaben.eltern) }] : []),
   { text: T.nav.sogehts, ziel: pfadVon('sogehts', sprache) },
   { text: T.nav.fragen, ziel: pfadVon('fragen', sprache) },
 ].map((punkt) => ({ ...punkt, aktuell: punkt.aktuell || pfad === punkt.ziel }));
@@ -94,7 +97,7 @@ const aktuell = sprachen.find((eintrag) => eintrag.aktuell);
     document.addEventListener('click', (ereignis) => {
       if (!nav.contains(ereignis.target)) setze(false);
     });
-    window.matchMedia('(min-width: 56rem)').addEventListener('change', () => setze(false));
+    window.matchMedia('(min-width: 64rem)').addEventListener('change', () => setze(false));
   }
 
   // Sprachwahl: aus <details>/<summary> wird ein Knopf mit aria-expanded und aria-controls, die Liste darunter

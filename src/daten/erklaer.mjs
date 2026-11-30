@@ -21,7 +21,8 @@ const MODULE = {
   allgemein: { texte: erklaerAllgemein, datei: 'erklaer_allgemein' },
 };
 
-// eltern: Schlüssel der Themenseite für die Brotkrumen (null = direkt unter der Startseite).
+// eltern: Schlüssel der Themenseite für die Brotkrumen (null = direkt unter der Startseite). Traum-Seiten seit AP-WT2
+// unter der Themenseite Traumdeutung, solange es sie in der Sprache gibt (sonst wie bisher unter „Wissen“).
 export const ERKLAERSEITEN = [
   { schluessel: 'kaffeeHerkunft', nr: 1, bereich: 'kaffeesatz', text: 'herkunft', serie: 'woher', figur: 'erzaehlerin', pose: 'schreibt', eltern: 'kaffeesatz', verwandt: ['kaffeeBrauchtum', 'kaffeeZubereitung', 'kaffeesatz', 'tarotGeschichte'] },
   { schluessel: 'kaffeeZubereitung', nr: 2, bereich: 'kaffeesatz', text: 'zubereitung', serie: 'sogehts', figur: 'erzaehler', pose: 'schreibt', eltern: 'kaffeesatz', verwandt: ['kaffeesatz', 'kaffeeHerkunft', 'kaffeeZeichen'] },
@@ -32,9 +33,9 @@ export const ERKLAERSEITEN = [
   { schluessel: 'tarotFarben', nr: 9, bereich: 'tarot', text: 'farben', serie: 'sogehts', figur: 'erzaehlerin', pose: 'karten', eltern: 'tarot', verwandt: ['tarotArkana', 'tarotUmgekehrt', 'tarot'] },
   { schluessel: 'tarotUmgekehrt', nr: 11, bereich: 'tarot', text: 'umgekehrt', serie: 'sogehts', figur: 'erzaehler', pose: 'karten', eltern: 'tarot', verwandt: ['tarot', 'tarotArkana', 'tarotFarben', 'frageStellen'] },
   { schluessel: 'tarotSmith', nr: 12, bereich: 'tarot', text: 'smith', serie: 'woher', figur: 'erzaehlerin', pose: 'karten', eltern: 'tarot', verwandt: ['tarotGeschichte', 'tarotArkana', 'tarot'] },
-  { schluessel: 'traumGeschichte', nr: 13, bereich: 'traum', text: 'geschichte', serie: 'woher', figur: 'erzaehler', pose: 'mond', eltern: null, verwandt: ['traumErinnern', 'traumSymbole', 'vergleich'] },
-  { schluessel: 'traumErinnern', nr: 14, bereich: 'traum', text: 'erinnern', serie: 'sogehts', figur: 'erzaehlerin', pose: 'mond', eltern: null, verwandt: ['traumSymbole', 'traumGeschichte', 'mondPhasen'] },
-  { schluessel: 'traumSymbole', nr: 15, bereich: 'traum', text: 'symbole', serie: 'sogehts', figur: 'erzaehler', pose: 'mond', eltern: null, verwandt: ['traumGeschichte', 'traumErinnern', 'kaffeeZeichen'] },
+  { schluessel: 'traumGeschichte', nr: 13, bereich: 'traum', text: 'geschichte', serie: 'woher', figur: 'erzaehler', pose: 'mond', eltern: 'traum', verwandt: ['traumErinnern', 'traumSymbole', 'vergleich'] },
+  { schluessel: 'traumErinnern', nr: 14, bereich: 'traum', text: 'erinnern', serie: 'sogehts', figur: 'erzaehlerin', pose: 'mond', eltern: 'traum', verwandt: ['traumSymbole', 'traumGeschichte', 'mondPhasen'] },
+  { schluessel: 'traumSymbole', nr: 15, bereich: 'traum', text: 'symbole', serie: 'sogehts', figur: 'erzaehler', pose: 'mond', eltern: 'traum', verwandt: ['traumGeschichte', 'traumErinnern', 'kaffeeZeichen'] },
   { schluessel: 'mondPhasen', nr: 16, bereich: 'mond', text: 'phasen', serie: 'sogehts', figur: 'erzaehlerin', pose: 'mond', eltern: null, verwandt: ['mondBrauchtum', 'traumErinnern', 'frageStellen'] },
   { schluessel: 'mondBrauchtum', nr: 17, bereich: 'mond', text: 'brauchtum', serie: 'woher', figur: 'erzaehler', pose: 'mond', eltern: null, verwandt: ['mondPhasen', 'kaffeeBrauchtum', 'traumGeschichte'] },
   { schluessel: 'frageStellen', nr: 18, bereich: 'allgemein', text: 'frage', serie: 'sogehts', figur: 'erzaehlerin', pose: 'schreibt', eltern: null, verwandt: ['deutungKann', 'tarot', 'kaffeesatz'] },
@@ -43,6 +44,10 @@ export const ERKLAERSEITEN = [
 ];
 
 const nachSchluessel = new Map(ERKLAERSEITEN.map((eintrag) => [eintrag.schluessel, eintrag]));
+
+// Themenseite einer Erklärseite (Brotkrumen, „Mehr zum Thema“). Neue Traum-Seiten ohne Eintrag „eltern“ (etwa aus
+// einem parallelen Auftrag) hängen ebenfalls unter der Themenseite Traumdeutung (AP-WT2).
+export const elternVon = (eintrag) => eintrag.eltern ?? (eintrag.bereich === 'traum' ? 'traum' : null);
 
 export const erklaerVon = (schluessel) => nachSchluessel.get(schluessel) ?? null;
 export const istErklaerseite = (schluessel) => nachSchluessel.has(schluessel);

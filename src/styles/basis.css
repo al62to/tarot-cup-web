@@ -51,6 +51,15 @@
   --lavendel: #B8A6E8;
   --lavendel-hell: #DCD3F2;
   --lavendel-fein: color-mix(in srgb, var(--lavendel) 22%, transparent);
+  /* Weitere Töne der Traumdeutung aus der App (Teilen.kt, Farben.kt; AP-WT2): Text, gedämpft (7,7 : 1 auf dem Grund),
+     Fläche und Linie; dazu für helle Flächen ein zarter Lavendelgrund und ein tiefes Violett für Linien darauf. */
+  --traum-text: #ECE6F4;
+  --traum-gedaempft: #ABA4C4;
+  --traum-flaeche: #221D40;
+  --traum-linie: #3A3361;
+  --traum-zart: #EFEBF8;
+  --traum-zart-rand: #D9D0F0;
+  --traum-strich: #4E3F8A;
   /* Rollen. */
   --grund: var(--creme);
   --karte: var(--papier);
@@ -195,9 +204,10 @@ html[data-sprachhinweis="es"] .sprachhinweis[data-fuer="es"] { display: flex; }
 
 /* Umschalten nach dem Platz im Kopf, gemessen in rem (Container-Abfrage): Bei großer Schrift wechselt der Kopf früher
    auf den Menü-Knopf, damit nichts in zwei Zeilen bricht. Das aufgeklappte Menü hängt am Kopf (absolut, unter ihm) und
-   füllt den Bildschirm. */
+   füllt den Bildschirm. Seit AP-WT2 (sechster Punkt Traumdeutung) steht die Leiste erst ab 64rem (1024 px bei
+   normaler Schrift); darunter passte sie in langen Sprachen nicht mehr (Englisch bei 928 px um 118 px zu breit). */
 .kopf { container: kopf / inline-size; }
-@container kopf (max-width: 57.99rem) {
+@container kopf (max-width: 63.99rem) {
   .js .menue-knopf { display: inline-flex; }
   .js .menue { display: none; position: absolute; top: 100%; left: 0; right: 0; z-index: 49; height: calc(100dvh - var(--kopf-h) - 1px); overflow-y: auto; flex-direction: column; align-items: stretch; gap: 20px; padding: 8px var(--rand-seite) 32px; background: var(--espresso); border-top: 1px solid var(--gold-fein); }
   .js .menue-knopf[aria-expanded="true"] ~ .menue { display: flex; }
@@ -217,18 +227,22 @@ html[data-sprachhinweis="es"] .sprachhinweis[data-fuer="es"] { display: flex; }
   .menue-knopf [data-menue-text] { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 .js.menue-offen { overflow: hidden; }
-@media (max-width: 55.99rem) {
+@media (max-width: 63.99rem) {
   html:not(.js) .kopf { position: static; }
 }
-@container kopf (min-width: 58rem) {
+@container kopf (min-width: 64rem) {
   .menue { display: flex; align-items: center; gap: 20px; }
   .menue-liste { display: flex; align-items: center; gap: 22px; font-size: 0.9375rem; }
   .menue-liste a { white-space: nowrap; }
   .menue-liste a[aria-current="page"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 6px; height: 2px; background: var(--gold); }
   .kopf-app { white-space: nowrap; }
 }
-@container kopf (min-width: 58rem) and (max-width: 68rem) {
-  .menue, .menue-liste { gap: 14px; }
+/* Bis zur vollen Seitenbreite (75rem) etwas enger: kleinere Abstände und Schrift der Punkte. Geprüft mit sechs
+   Punkten in allen zwölf Sprachen (auch „Dream interpretation“) bei 1024 bis 1440 px: keine Zeile bricht, nichts ragt
+   über den Rand, zwischen Marke und Menü bleiben mindestens 24 px. */
+@container kopf (min-width: 64rem) and (max-width: 75rem) {
+  .menue, .menue-liste { gap: 12px; }
+  .menue-liste { font-size: 0.875rem; }
   .kopf-app { padding: 0 16px; }
 }
 

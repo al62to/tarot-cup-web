@@ -2,7 +2,8 @@
 // „Weiterlesen“ (Erklärseite), „Mehr zum Thema“ (Ratgeber) und den Block der Startseite. Es zählen nur Seiten, die es
 // in der Sprache gibt (Adresse und Text, src/daten/seiten.mjs); eine fehlende Seite fällt still weg.
 import { SEITEN } from './seiten.mjs';
-import { ERKLAERSEITEN, erklaerTexte, erklaerVon, hatUebersicht } from './erklaer.mjs';
+import { ERKLAERSEITEN, erklaerTexte, erklaerVon, hatUebersicht, elternVon } from './erklaer.mjs';
+import { traum } from './texte/traum.mjs';
 import { ADRESSEN } from './adressen.mjs';
 import { start } from './texte/start.mjs';
 import { oberflaeche } from './texte/oberflaeche.mjs';
@@ -22,7 +23,7 @@ function eintragVon(schluessel, sprache) {
 export const wissenEintraege = (schluessel, sprache) => schluessel.map((s) => eintragVon(s, sprache)).filter(Boolean);
 
 // Erklärseiten unter einer Themenseite (eltern = tarot, kaffeesatz), in der Reihenfolge des Verzeichnisses.
-export const unterseiten = (eltern, sprache) => wissenEintraege(ERKLAERSEITEN.filter((e) => e.eltern === eltern).map((e) => e.schluessel), sprache);
+export const unterseiten = (eltern, sprache) => wissenEintraege(ERKLAERSEITEN.filter((e) => elternVon(e) === eltern).map((e) => e.schluessel), sprache);
 
 // Alle Erklärseiten einer Sprache, nach Bereich gruppiert (leere Bereiche fallen weg).
 export function wissenGruppen(sprache) {
@@ -59,7 +60,9 @@ export function uebersichtGruppen(sprache) {
   const ratgeber = start[sprache].ratgeber.eintraege;
   return wissenGruppen(sprache).map((gruppe) => {
     const ziel = ADRESSEN[gruppe.bereich]?.[sprache];
-    const link = ziel ? ratgeber.find((eintrag) => eintrag.ziel === ziel) : null;
+    // Traumdeutung (AP-WT2) steht nicht im Ratgeber-Block der Startseite; ihr Linktext kommt aus traum.mjs.
+    const link = !ziel ? null : ratgeber.find((eintrag) => eintrag.ziel === ziel)
+      ?? (gruppe.bereich === 'traum' && traum[sprache]?.uebersichtLink ? { link: traum[sprache].uebersichtLink } : null);
     if (ziel && !link) throw new Error(`Wissen: Linktext zum Ratgeber ${gruppe.bereich} (${sprache}) fehlt in start.ratgeber`);
     return {
       ...gruppe,

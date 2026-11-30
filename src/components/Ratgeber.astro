@@ -1,11 +1,13 @@
 ---
-// Ratgeberseite (Tarot, Kaffeesatz) in einer Sprache: Überschrift, Vorspann, Inhaltsverzeichnis mit Sprungmarken und
+// Ratgeberseite (Tarot, Kaffeesatz, seit AP-WT2 auch Traumdeutung) in einer Sprache: Überschrift, Vorspann, Inhaltsverzeichnis mit Sprungmarken und
 // die Abschnitte der Textdatei. Arten: Text (ohne "art"), schritte (Ritual, zugleich HowTo), bereiche (Tasse),
 // zeichen (Kurzbedeutungen aus den Daten der App), karten (Kartenbild und Kurzbedeutung aufrecht/umgekehrt),
-// legungen (Auslegebild und Positionen), beispiele (gute und weniger gute Fragen), app (Verweis auf die App).
+// legungen (Auslegebild und Positionen), beispiele (gute und weniger gute Fragen), app (Verweis auf die App, mit
+// "knopf" dazu das Abzeichen von Google Play), symbole (Traumsymbole: Name und Linienform aus der App, Satz aus dem
+// Text; AP-WT2), fragen (häufige Fragen, zugleich FAQPage; AP-WT2).
 // Kurzbedeutungen und Namen kommen nur aus src/daten/app_daten.json (Website-Lexikon Variante B), nie aus den Texten.
 // Gestaltung (src/styles/inhalt.css): Kopf auf Nachtblau (Tarot, drei Karten im Fächer) oder Kaffeebraun (Kaffeesatz,
-// Tasse mit Dampf) wie die Ritualmodi der App; darunter links das Inhaltsverzeichnis, rechts die Lesespalte. Die
+// Tasse mit Dampf) oder Nachtviolett (Traumdeutung, Mond mit Wolke und Sternen) wie die Ritualmodi der App; darunter links das Inhaltsverzeichnis, rechts die Lesespalte. Die
 // Zeichen tragen dieselben Linienformen wie in der App (src/gestaltung/zeichenformen.mjs).
 import '../styles/inhalt.css';
 import Basis from '../layouts/Basis.astro';
@@ -15,9 +17,11 @@ import Kartenbild from './Kartenbild.astro';
 import Tassenkarte from './Tassenkarte.astro';
 import Inhaltsverzeichnis from './Inhaltsverzeichnis.astro';
 import Wissensblock from './Wissensblock.astro';
+import Storeknopf from './Storeknopf.astro';
+import traumDaten from '../daten/traum_symbole.json' with { type: 'json' };
 import appDaten from '../daten/app_daten.json' with { type: 'json' };
 import { seiteVon } from '../daten/seiten.mjs';
-import { artikelDaten, anleitungDaten, listenDaten } from '../daten/strukturiert.mjs';
+import { artikelDaten, anleitungDaten, listenDaten, faqDaten } from '../daten/strukturiert.mjs';
 import { ZEICHENFORMEN } from '../gestaltung/zeichenformen.mjs';
 import { unterseiten, wissenTexte } from '../daten/wissen.mjs';
 
@@ -31,6 +35,11 @@ const zeichenVon = (id) => {
 const karteVon = (id) => {
   const eintrag = appDaten.karten.find((karte) => karte.id === id);
   if (!eintrag) throw new Error(`Ratgeber: Karte ${id} fehlt in app_daten.json`);
+  return eintrag;
+};
+const traumVon = (id) => {
+  const eintrag = traumDaten.symbole.find((symbol) => symbol.id === id);
+  if (!eintrag) throw new Error(`Ratgeber: Traumsymbol ${id} fehlt in traum_symbole.json (node tools/traumsymbole_holen.mjs)`);
   return eintrag;
 };
 const legungVon = (id) => {
@@ -53,18 +62,24 @@ for (const abschnitt of texte.abschnitte) {
   if (abschnitt.art === 'karten') {
     listen.push(listenDaten({ name: abschnitt.titel, eintraege: abschnitt.ids.map((id) => ({ name: karteVon(id).name[sprache], beschreibung: karteVon(id).kurz.aufrecht[sprache] })) }));
   }
+  if (abschnitt.art === 'symbole') {
+    listen.push(listenDaten({ name: abschnitt.titel, eintraege: abschnitt.symbole.map((symbol) => ({ name: traumVon(symbol.id).name[sprache], beschreibung: symbol.text })) }));
+  }
   if (abschnitt.art === 'legungen') {
     listen.push(listenDaten({ name: abschnitt.titel, eintraege: abschnitt.legungen.map((legung) => ({ name: legungVon(legung.id).name[sprache], beschreibung: legung.text })) }));
   }
 }
 const ritual = texte.abschnitte.find((abschnitt) => abschnitt.art === 'schritte');
+const fragen = texte.abschnitte.find((abschnitt) => abschnitt.art === 'fragen');
 const daten = [
   artikelDaten({ pfad: angaben.pfad, sprache, titel: texte.titel, beschreibung: texte.metaBeschreibung, bild: angaben.bild, quellen: angaben.quellen, teile: listen }),
   ...(ritual ? [anleitungDaten({ pfad: angaben.pfad, sprache, name: texte.howto.name, beschreibung: texte.howto.beschreibung, schritte: ritual.schritte, kennung: ritual.kennung })] : []),
+  ...(fragen ? [faqDaten({ pfad: angaben.pfad, sprache, liste: fragen.fragen })] : []),
 ];
 // Karten im Kopf des Ratgebers Tarot (Schmuck; dieselben Bilder stehen weiter unten mit Beschreibung).
 const KOPFKARTEN = ['ta_00_narr', 'ta_02_hohepriesterin', 'ta_09_eremit'];
 const istTarot = angaben.schluessel === 'tarot';
+const istTraum = angaben.schluessel === 'traum';
 // „Mehr zum Thema“ (AP-25): die Erklärseiten unter dieser Themenseite, die es in der Sprache gibt; ohne sie kein Block.
 const mehr = unterseiten(angaben.schluessel, sprache);
 const mehrTitel = mehr.length ? wissenTexte(sprache).mehr : '';
@@ -79,13 +94,26 @@ const TASSE = `
 ---
 <Basis daten={daten} klasse={`seite-ratgeber seite-${angaben.schluessel}`}>
   <article class="ratgeber">
-    <header class:list={['ratgeber-kopf', istTarot ? 'kopf-tarot' : 'kopf-kaffee']}>
+    <header class:list={['ratgeber-kopf', istTarot ? 'kopf-tarot' : istTraum ? 'kopf-traum' : 'kopf-kaffee']}>
       <div class="innen ratgeber-kopf-innen">
         <div class="seitenkopf ratgeber-kopf-text">
           <h1>{texte.titel}</h1>
           <Text text={texte.vorspann} klasse="vorspann" />
         </div>
-        {istTarot ? (
+        {istTraum ? (
+          <div class="kopf-bild kopf-mond" aria-hidden="true">
+            <svg viewBox="0 0 320 300" focusable="false">
+              <g class="kopf-kreise"><circle cx="160" cy="150" r="138" /><circle cx="160" cy="150" r="122" stroke-dasharray="2 6" /><circle cx="160" cy="150" r="86" /></g>
+              <circle class="mond-schein" cx="164" cy="140" r="76" />
+              <path class="mond-sichel" d="M156.04 82.55A58 58 0 1 0 218.09 160.93A50 50 0 0 1 156.04 82.55z" />
+              <path class="mond-wolke" d="M136 214a16 16 0 0 1 4-31a22 22 0 0 1 38-10a20 20 0 0 1 34 8a20 20 0 0 1 22 33z" />
+              <path class="mond-wolke-linie" d="M40 244c16-11.2 36.8-11.2 52.8 0c11.2-8 27.2-8 38.4 0" />
+              <path class="mond-stern" d="M80 68 83 75 90 78 83 81 80 88 77 81 70 78 77 75z" />
+              <path class="mond-stern-leise" d="M262 91 264.1 95.9 269 98 264.1 100.1 262 105 259.9 100.1 255 98 259.9 95.9zM272 230 273.8 234.2 278 236 273.8 237.8 272 242 270.2 237.8 266 236 270.2 234.2zM46 123 47.5 126.5 51 128 47.5 129.5 46 133 44.5 129.5 41 128 44.5 126.5z" />
+              <g class="mond-punkt"><circle cx="250" cy="60" r="2.2" /><circle cx="64" cy="186" r="1.8" /><circle cx="112" cy="50" r="1.4" /><circle cx="290" cy="166" r="1.6" /></g>
+            </svg>
+          </div>
+        ) : istTarot ? (
           <div class="kopf-bild kopf-faecher" aria-hidden="true">
             <svg class="kopf-kreise" viewBox="0 0 400 400" focusable="false"><circle cx="200" cy="200" r="190" /><circle cx="200" cy="200" r="168" stroke-dasharray="1 7" /><circle cx="200" cy="200" r="112" /><path d="M10 200h380M200 10v380" /></svg>
             {KOPFKARTEN.map((id, nummer) => (
@@ -176,6 +204,36 @@ const TASSE = `
               </ul>
             )}
 
+            {abschnitt.art === 'symbole' && (
+              <ul class="zeichen-liste traum-liste">
+                {abschnitt.symbole.map((eintrag) => {
+                  const symbol = traumVon(eintrag.id);
+                  return (
+                    <li class="zeichen traum-symbol">
+                      <span class="zeichen-form" aria-hidden="true">
+                        <svg viewBox="0 0 28 28" focusable="false">{symbol.pfade.map((pfad) => <path d={pfad} />)}</svg>
+                      </span>
+                      <div class="zeichen-text">
+                        <h3 class="zeichen-name">{symbol.name[sprache]}</h3>
+                        <p><Text text={eintrag.text} ohne /></p>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+
+            {abschnitt.art === 'fragen' && (
+              <div class="ratgeber-fragen">
+                {abschnitt.fragen.map((eintrag) => (
+                  <div class="ratgeber-frage">
+                    <h3><Text text={eintrag.frage} ohne /></h3>
+                    {eintrag.antwort.map((absatz) => <Text text={absatz} />)}
+                  </div>
+                ))}
+              </div>
+            )}
+
             {abschnitt.art === 'legungen' && (
               <div class="legungen">
                 {abschnitt.legungen.map((eintrag) => {
@@ -214,6 +272,7 @@ const TASSE = `
             )}
 
             {abschnitt.nachsatz && <Text text={abschnitt.nachsatz} klasse="nachsatz" />}
+            {abschnitt.knopf && <Storeknopf sprache={sprache} ort={`ratgeber_${angaben.schluessel}`} klasse="ratgeber-store" hoehe={56} />}
           </section>
         ))}
         <Wissensblock titel={mehrTitel} kennung="mehr-zum-thema" eintraege={mehr} klasse="abschnitt" />

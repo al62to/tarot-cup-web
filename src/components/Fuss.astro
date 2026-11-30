@@ -15,7 +15,7 @@ import Text from './Text.astro';
 import Teilen from './Teilen.astro';
 import Storeknopf from './Storeknopf.astro';
 import { oberflaeche } from '../daten/texte/oberflaeche.mjs';
-import { pfadVon, startPfad } from '../daten/seiten.mjs';
+import { SEITEN, pfadVon, startPfad } from '../daten/seiten.mjs';
 import { mailtoKodiert, emailKodiert } from '../daten/seite.mjs';
 import { ADRESSEN, SPRACHEN, SPRACHNAMEN } from '../daten/adressen.mjs';
 import { EINWILLIGUNG } from '../daten/einwilligung.mjs';
@@ -38,7 +38,12 @@ const sprachen = SPRACHEN.map((code) => ({
 const offenlegungDe = sprache !== 'de' && T.fuss.offenlegung.includes('Offenlegung');
 // „Wissen“ (AP-25E) zuerst, wie im Kopf vor „So geht's“; nur in Sprachen mit der Übersicht /wissen/.
 const wissen = uebersichtLink(sprache);
+// Die drei Themenseiten (AP-WT2) zuerst; Traumdeutung nur in Sprachen, in denen es sie schon gibt.
+const traum = SEITEN.some((eintrag) => eintrag.schluessel === 'traum' && eintrag.sprache === sprache);
 const app = [
+  { text: T.nav.tarot, ziel: pfadVon('tarot', sprache) },
+  { text: T.nav.kaffeesatz, ziel: pfadVon('kaffeesatz', sprache) },
+  ...(traum ? [{ text: T.nav.traum, ziel: pfadVon('traum', sprache) }] : []),
   ...(wissen ? [wissen] : []),
   { text: T.fuss.sogehts, ziel: pfadVon('sogehts', sprache) },
   { text: T.fuss.fragen, ziel: pfadVon('fragen', sprache) },

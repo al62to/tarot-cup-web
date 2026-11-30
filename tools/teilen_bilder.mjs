@@ -6,6 +6,8 @@
 //  - Ratgeber Tarot: Nachtblau wie der Ritualmodus der App, Kartenfächer (Narr, Hohepriesterin, Eremit) vor feinen
 //    Kreisen.
 //  - Ratgeber Kaffeesatz: Kaffeebraun, Tassenkarte von oben und die Tasse mit Dampf.
+//  - Ratgeber Traumdeutung (AP-WT2): Nachtviolett wie der Traum-Stil der App, Mondsichel mit Wolke vor feinen Kreisen
+//    in Lavendel (wie der Kopf der Seite), dazu eine Wolke als Linie und Funkelsterne in den Rändern, nie unter Text.
 // Nur lokale Dateien (Schriften aus node_modules, Kartenbilder aus public/bilder/karten), keine Anfrage ins Netz. Chrome
 // ist das lokal installierte (tools/chrome.mjs), es wird nichts heruntergeladen. JPEG über sharp, ohne Metadaten, unter
 // 200 KB (sonst bricht das Werkzeug ab). Aufruf (aus tarot-cup-web): node tools/teilen_bilder.mjs [sprache ...]
@@ -113,6 +115,36 @@ h1 { font-size: 60px; color: #F1E6D8; }
 </body></html>`;
 }
 
+// Traum (AP-WT2): Farben aus der App (Teilen.kt): Grund #15122B, Lavendel #B8A6E8, Text #ECE6F4, Fläche #221D40. Das
+// Mondbild ist dasselbe wie im Kopf der Seite (src/components/Ratgeber.astro, viewBox 320 x 300).
+const STERN4 = (x, y, r) => { const k = r * 0.3; return `M${x} ${y - r}L${x + k} ${y - k}L${x + r} ${y}L${x + k} ${y + k}L${x} ${y + r}L${x - k} ${y + k}L${x - r} ${y}L${x - k} ${y - k}Z`; };
+const MOND = `
+  <g stroke="#B8A6E8" fill="none" opacity="0.24"><circle cx="160" cy="150" r="138"/><circle cx="160" cy="150" r="122" stroke-dasharray="2 6"/><circle cx="160" cy="150" r="86"/></g>
+  <circle cx="164" cy="140" r="76" fill="#B8A6E8" opacity="0.06"/>
+  <path d="M156.04 82.55A58 58 0 1 0 218.09 160.93A50 50 0 0 1 156.04 82.55z" fill="#ECE6F4"/>
+  <path d="M136 214a16 16 0 0 1 4-31a22 22 0 0 1 38-10a20 20 0 0 1 34 8a20 20 0 0 1 22 33z" fill="#221D40" stroke="#B8A6E8" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M40 244c16-11.2 36.8-11.2 52.8 0c11.2-8 27.2-8 38.4 0" fill="none" stroke="#B8A6E8" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="${STERN4(80, 78, 10)}" fill="#B8A6E8"/>
+  <g fill="#B8A6E8" opacity="0.5"><path d="${STERN4(262, 98, 7)}"/><path d="${STERN4(272, 236, 6)}"/><path d="${STERN4(46, 128, 5)}"/></g>
+  <g fill="#B8A6E8" opacity="0.7"><circle cx="250" cy="60" r="2.2"/><circle cx="64" cy="186" r="1.8"/><circle cx="112" cy="50" r="1.4"/><circle cx="290" cy="166" r="1.6"/></g>`;
+
+function traumBild({ zeile, titel, sprache }) {
+  return `<!doctype html><html lang="${sprache}"><meta charset="utf-8"><style>${SCHRIFTEN}${GRUND}
+body { background: #15122B; }
+.zeile { color: #B8A6E8; }
+h1 { font-size: 60px; color: #ECE6F4; }
+.linie { background: #B8A6E8; }
+</style><body>
+<svg style="position:absolute;left:600px;top:20px;width:630px;height:590px" viewBox="0 0 320 300">${MOND}</svg>
+<svg style="position:absolute;inset:0" width="${B}" height="${H}">
+  <g fill="none" stroke="#3A3361" stroke-width="3" stroke-linecap="round"><path d="M70 580c22-15.4 50.6-15.4 72.6 0c15.4-11 37.4-11 52.8 0"/></g>
+  <g fill="#B8A6E8" opacity="0.4"><path d="${STERN4(96, 86, 12)}"/><path d="${STERN4(560, 560, 9)}"/></g>
+  <g fill="#3A3361"><circle cx="190" cy="60" r="4"/><circle cx="44" cy="300" r="3.5"/><circle cx="470" cy="600" r="4"/></g>
+</svg>
+<div class="text" style="left:80px;top:0;bottom:0;justify-content:center;width:520px"><p class="zeile">${zeileHtml(zeile)}</p><h1>${schutz(titel.join(' '))}</h1><div class="linie"></div></div>
+</body></html>`;
+}
+
 // Ein Bild je Datei; die Seite, die das Bild zuerst nennt, gibt Art und Titel vor (Startseite vor Offenlegung).
 const auftraege = new Map();
 const nurSprachen = process.argv.slice(2);
@@ -123,7 +155,7 @@ for (const eintrag of SEITEN) {
   const [schluessel, sprache] = name.split(/-(?=[a-z]{2}$)/);
   const zeile = start[sprache].kopf.zeile;
   const titel = schluessel === 'start' ? start[sprache].kopf.zeilen.map(ohneAuszeichnung) : [eintrag.bildAlt.replace(/\s*\|\s*Tarot Cup$/, '')];
-  const vorlage = schluessel === 'tarot' ? tarotBild : schluessel === 'kaffeesatz' ? kaffeeBild : buehne;
+  const vorlage = schluessel === 'tarot' ? tarotBild : schluessel === 'kaffeesatz' ? kaffeeBild : schluessel === 'traum' ? traumBild : buehne;
   auftraege.set(eintrag.bild, { name, html: vorlage({ zeile, titel, sprache }) });
 }
 

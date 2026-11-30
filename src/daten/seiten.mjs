@@ -9,10 +9,11 @@ import { oberflaeche } from './texte/oberflaeche.mjs';
 import { start } from './texte/start.mjs';
 import { tarot } from './texte/tarot.mjs';
 import { kaffeesatz } from './texte/kaffeesatz.mjs';
+import { traum } from './texte/traum.mjs';
 import { sogehts } from './texte/sogehts.mjs';
 import { fragen } from './texte/fragen.mjs';
 import { ueber } from './texte/ueber.mjs';
-import { ERKLAERSEITEN, erklaerTexte, erklaerSprachen, erklaerDatei, uebersichtSprachen, hatUebersicht } from './erklaer.mjs';
+import { ERKLAERSEITEN, erklaerTexte, erklaerSprachen, erklaerDatei, uebersichtSprachen, hatUebersicht, elternVon } from './erklaer.mjs';
 import { AVALIACAO } from './avaliacao.mjs';
 import { rechtsseiten, seitentitel, beschreibung as rechtBeschreibung, sprachfassungen, textVon } from './recht.mjs';
 
@@ -23,6 +24,8 @@ const PAARE = [
   { schluessel: 'start', datei: 'start', texte: start, prioritaet: 1.0, quellen: ['src/daten/texte/start.mjs', 'src/components/Startseite.astro'] },
   { schluessel: 'tarot', datei: 'tarot', texte: tarot, prioritaet: 0.9, quellen: ['src/daten/texte/tarot.mjs', 'src/daten/app_daten.json', 'src/components/Ratgeber.astro'] },
   { schluessel: 'kaffeesatz', datei: 'kaffeesatz', texte: kaffeesatz, prioritaet: 0.9, quellen: ['src/daten/texte/kaffeesatz.mjs', 'src/daten/app_daten.json', 'src/components/Ratgeber.astro'] },
+  // Themenseite Traumdeutung (AP-WT2): "teilweise" = nur in den Sprachen mit Adresse und Text, bis alle 12 da sind.
+  { schluessel: 'traum', datei: 'traum', texte: traum, prioritaet: 0.9, teilweise: true, quellen: ['src/daten/texte/traum.mjs', 'src/daten/traum_symbole.json', 'src/components/Ratgeber.astro'] },
   { schluessel: 'sogehts', datei: 'sogehts', texte: sogehts, prioritaet: 0.7, quellen: ['src/daten/texte/sogehts.mjs', 'src/components/Anleitung.astro'] },
   { schluessel: 'fragen', datei: 'fragen', texte: fragen, prioritaet: 0.7, quellen: ['src/daten/texte/fragen.mjs', 'src/components/Fragenseite.astro'] },
   { schluessel: 'ueber', datei: 'ueber', texte: ueber, prioritaet: 0.5, quellen: ['src/daten/texte/ueber.mjs', 'src/components/Ueberseite.astro'] },
@@ -49,8 +52,8 @@ function eintrag(werte) {
 }
 
 // Sprachfassungen einer Inhaltsseite aus src/daten/adressen.mjs.
-function fassungenVon(schluessel) {
-  const liste = seite.sprachen.filter((sprache) => ADRESSEN[schluessel][sprache]).map((sprache) => ({ sprache, pfad: ADRESSEN[schluessel][sprache] }));
+function fassungenVon(schluessel, texte = null) {
+  const liste = seite.sprachen.filter((sprache) => ADRESSEN[schluessel][sprache] && (!texte || texte[sprache])).map((sprache) => ({ sprache, pfad: ADRESSEN[schluessel][sprache] }));
   return liste.length > 1 ? liste : null;
 }
 
@@ -58,6 +61,7 @@ const liste = [];
 for (const paar of PAARE) {
   for (const sprache of seite.sprachen) {
     const texte = paar.texte[sprache];
+    if (!texte && paar.teilweise && !ADRESSEN[paar.schluessel][sprache]) continue;
     if (!texte) throw new Error(`Seiten: Texte fehlen für ${paar.schluessel} (${sprache})`);
     const pfad = ADRESSEN[paar.schluessel][sprache];
     if (!pfad) throw new Error(`Seiten: Adresse fehlt für ${paar.schluessel} (${sprache}) in src/daten/adressen.mjs`);
@@ -70,7 +74,7 @@ for (const paar of PAARE) {
       schluessel: paar.schluessel,
       pfad,
       sprache,
-      fassungen: fassungenVon(paar.schluessel),
+      fassungen: fassungenVon(paar.schluessel, paar.texte),
       titel: texte.metaTitel,
       beschreibung: texte.metaBeschreibung,
       bild: `/bilder/teilen/${paar.schluessel}-${sprache}.jpg`,
@@ -97,8 +101,11 @@ for (const erklaer of ERKLAERSEITEN) {
     const pfad = ADRESSEN[erklaer.schluessel][sprache];
     // Brotkrumen: Start › Ratgeber › Seite; ohne Themenseite (Traum, Mond, Allgemein) Start › Wissen › Seite (AP-25E),
     // solange es die Übersicht in der Sprache gibt.
-    const eltern = erklaer.eltern
-      ? { titel: PAAR_TEXTE[erklaer.eltern][sprache].brotkrume, ziel: ADRESSEN[erklaer.eltern][sprache] }
+    // Die Themenseite zählt nur, wenn es sie in der Sprache gibt (Traumdeutung kommt Sprache für Sprache, AP-WT2).
+    const themenseite = elternVon(erklaer);
+    const elternDa = themenseite && ADRESSEN[themenseite][sprache] && PAAR_TEXTE[themenseite][sprache] ? themenseite : null;
+    const eltern = elternDa
+      ? { titel: PAAR_TEXTE[elternDa][sprache].brotkrume, ziel: ADRESSEN[elternDa][sprache] }
       : hatUebersicht(sprache) ? { titel: oberflaeche[sprache].wissen.uebersicht.brotkrume, ziel: ADRESSEN.wissen[sprache] } : null;
     liste.push(eintrag({
       schluessel: erklaer.schluessel,
@@ -107,7 +114,7 @@ for (const erklaer of ERKLAERSEITEN) {
       fassungen,
       titel: texte.metaTitel,
       beschreibung: texte.metaBeschreibung,
-      bild: `/bilder/teilen/${erklaer.eltern ?? 'start'}-${sprache}.jpg`,
+      bild: `/bilder/teilen/${elternDa ?? 'start'}-${sprache}.jpg`,
       bildAlt: texte.titel,
       art: 'article',
       krumen: [krume(sprache), ...(eltern ? [eltern] : []), { titel: texte.brotkrume, ziel: pfad }],
@@ -116,6 +123,7 @@ for (const erklaer of ERKLAERSEITEN) {
         ...(['de', 'tr'].includes(sprache) ? [] : [`src/daten/texte/uebersetzt/${datei}_${sprache}.json`])],
       teilen: true,
       erklaer,
+      eltern: elternDa,
     }));
   }
 }

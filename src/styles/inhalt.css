@@ -1,4 +1,4 @@
-/* Inhaltsseiten mit Inhaltsverzeichnis: Ratgeber Tarot und Kaffeesatz, So geht's. */
+/* Inhaltsseiten mit Inhaltsverzeichnis: Ratgeber Tarot, Kaffeesatz und Traumdeutung, So geht's, Erklärseiten. */
 
 /* Raster: am Laptop links das Verzeichnis (fährt mit), rechts die Lesespalte; am Handy das Verzeichnis oben. */
 .inhalt-raster { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 8px; }
@@ -23,12 +23,15 @@
 .seite-ratgeber .krumen li + li::before { border-color: var(--gold); }
 .seite-ratgeber .krumen :focus-visible, .ratgeber-kopf :focus-visible { outline-color: var(--gold); }
 .ratgeber-kopf h1 { color: var(--nacht-text); }
+/* Bei großer Schrift höchstens 12vw (wie .traum-titel auf der Startseite), damit ein langes Titelwort wie
+   „Traumdeutung“ am Handy nicht über den Rand ragt; bei normaler Schrift ändert sich nichts (AP-WT2). */
+.ratgeber-kopf .seitenkopf h1 { font-size: min(clamp(2.25rem, 1.55rem + 3vw, 3.5rem), 12vw); }
 .ratgeber-kopf h1::after { background: var(--gold); }
 .ratgeber-kopf .vorspann { color: var(--hell-gedaempft); }
 .kopf-kaffee h1 { color: var(--kaffee-text); }
 .kopf-kaffee .vorspann { color: var(--hell-gedaempft); }
 .ratgeber-kopf a { color: inherit; }
-.ratgeber-kopf-innen { display: grid; }
+.ratgeber-kopf-innen { display: grid; grid-template-columns: minmax(0, 1fr); }
 .ratgeber-kopf-text { padding-bottom: 8px; }
 .kopf-bild { position: relative; overflow: hidden; height: 196px; margin-inline: calc(-1 * var(--rand-seite)); }
 .kopf-kreise { fill: none; stroke: var(--gold); stroke-width: 1; opacity: 0.2; }
@@ -38,6 +41,30 @@
 .kopf-karte-2 { --x: -43px; --y: 18px; }
 .kopf-karte-3 { --x: 40px; --y: 34px; --r: 12deg; }
 .kopf-tasse svg { display: block; width: 210px; height: auto; margin: -10px auto 0; }
+/* Traumdeutung (AP-WT2): Nachtviolett der App, Lavendel statt Gold für Linie, Kreise und Sterne. Das Bild: Mondsichel
+   in hellem Lavendel, davor eine Wolke als Fläche mit feiner Kante, eine zweite Wolke als Linie wie im Teilen-Bild der
+   App, dazu Funkelsterne und Punkte; alles in einem kleinen SVG ohne Filter. Kontraste auf #15122B: Titel 14,8 : 1,
+   Vorspann 12 : 1, Brotkrumen 7,7 : 1. */
+.kopf-traum, .seite-traum .krumen { background: var(--traum-nacht); }
+.seite-traum .krumen, .seite-traum .krumen a { color: var(--traum-gedaempft); }
+.seite-traum .krumen a:hover, .seite-traum .krumen [aria-current="page"] { color: var(--traum-text); }
+.seite-traum .krumen li + li::before { border-color: var(--lavendel); }
+.seite-traum .krumen :focus-visible, .kopf-traum :focus-visible { outline-color: var(--lavendel); }
+.kopf-traum { color: var(--traum-text); }
+.kopf-traum h1 { color: var(--traum-text); }
+/* Doppelte Klasse: .seitenkopf h1::after aus basis.css steht im HTML später und hat sonst dasselbe Gewicht. */
+.ratgeber-kopf.kopf-traum h1::after { background: var(--lavendel); }
+.kopf-traum .vorspann { color: var(--lavendel-hell); }
+.kopf-traum em.betont { color: var(--lavendel); }
+.kopf-traum .kopf-kreise { stroke: var(--lavendel); opacity: 0.24; }
+.kopf-mond svg { display: block; width: 210px; height: auto; margin: -6px auto 0; }
+.kopf-mond .mond-schein { fill: var(--lavendel); opacity: 0.06; }
+.kopf-mond .mond-sichel { fill: var(--traum-text); }
+.kopf-mond .mond-wolke { fill: var(--traum-flaeche); stroke: var(--lavendel); stroke-width: 1.4; stroke-linejoin: round; }
+.kopf-mond .mond-wolke-linie { fill: none; stroke: var(--lavendel); stroke-width: 1.4; stroke-linecap: round; opacity: 0.55; }
+.kopf-mond .mond-stern { fill: var(--lavendel); }
+.kopf-mond .mond-stern-leise { fill: var(--lavendel); opacity: 0.5; }
+.kopf-mond .mond-punkt { fill: var(--lavendel); opacity: 0.7; }
 @media (min-width: 56rem) {
   .ratgeber-kopf-innen { grid-template-columns: minmax(0, 1fr) 26rem; align-items: center; gap: 32px; }
   .ratgeber-kopf-text { padding-bottom: clamp(28px, 4vw, 48px); }
@@ -48,6 +75,7 @@
   .kopf-karte-2 { --x: -65px; --y: 48px; }
   .kopf-karte-3 { --x: 45px; --y: 70px; }
   .kopf-tasse svg { width: 320px; margin-top: 10px; }
+  .kopf-mond svg { width: 320px; margin-top: 10px; }
 }
 
 /* Abschnitte der Lesespalte. */
@@ -58,6 +86,16 @@
 .nachsatz { margin-top: 16px; font-size: 0.9375rem; color: var(--gedaempft); }
 .abschnitt-app { margin-top: 56px; padding: 28px; background: var(--sand); border-radius: 24px; }
 .abschnitt-app > p:last-child { margin-bottom: 0; }
+/* Abzeichen von Google Play im App-Abschnitt (Ratgeber Traumdeutung, Erklärseiten): links unter dem Text, ohne Rand
+   darunter; der freie Raum rundum bleibt ein Viertel der Höhe (Vorgabe von Google, .store in basis.css). */
+.abschnitt-app :is(.ratgeber-store, .erklaer-store) { justify-content: flex-start; margin-bottom: 0; }
+
+/* Häufige Fragen (Ratgeber Traumdeutung und Erklärseiten): offen lesbar, mit feinen Linien dazwischen (zugleich
+   FAQPage). */
+:is(.ratgeber-fragen, .erklaer-fragen-liste) { border-top: 1px solid var(--rand); }
+:is(.ratgeber-frage, .erklaer-frage) { padding: 20px 0 6px; border-bottom: 1px solid var(--rand); }
+:is(.ratgeber-frage, .erklaer-frage) h3 { margin-bottom: 8px; font-size: 1.375rem; }
+:is(.ratgeber-frage, .erklaer-frage) p { font-size: 1rem; line-height: 1.65; }
 
 /* Ritual Schritt für Schritt: nummerierte Schritte mit einer feinen Linie dazwischen. */
 .schritte { list-style: none; margin: 28px 0 0; padding: 0; }
@@ -92,6 +130,10 @@
 .zeichen-form svg { width: 34px; height: 34px; fill: none; stroke: var(--zeichen-strich); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .zeichen-name { margin: 2px 0 4px; font-size: 1.375rem; }
 .zeichen p { margin: 0; font-size: 0.96875rem; line-height: 1.55; }
+/* Traumsymbole (AP-WT2): dieselbe Liste, die Linienform im Traumton. Auf dem hellen Lesegrund ein zarter Lavendelkreis
+   mit tiefem Violett als Linie (7,3 : 1), so wie die Zeichen im Ton der Tasse stehen. */
+.traum-symbol .zeichen-form { border-color: var(--traum-zart-rand); background: var(--traum-zart); }
+.traum-symbol .zeichen-form svg { stroke: var(--traum-strich); }
 
 /* Karten mit Bild und Kurzbedeutung aufrecht und umgekehrt. */
 .karten-liste { list-style: none; display: grid; gap: 14px; margin: 24px 0 0; padding: 0; }
