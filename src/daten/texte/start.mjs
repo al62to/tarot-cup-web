@@ -219,8 +219,8 @@ export const start = {
       { id: 'konto', titel: 'Üyeliksiz', text: 'Uygulamada kayıt yok, e-posta adresi de gerekmez.' },
     ],
     traum: {
-      titel: 'Rüyanı sembolleriyle yorumla',
-      text: 'Rüyan sende nasıl bir his bıraktı, içinde neler vardı? Tarot Cup uygulamasında bu hissi, bir hayat alanını ve 124 rüya sembolünden en fazla beşini seçersin: kedi, su ya da köprü gibi. Karşına her sembolün gelenekte neye yorulduğunu anlatan ve sonunda küçük bir tavsiye de veren bir yorum çıkar.',
+      titel: 'Rüyanı simgeleriyle yorumla',
+      text: 'Rüyan sende nasıl bir his bıraktı, içinde neler vardı? Tarot Cup uygulamasında bu hissi, bir hayat alanını ve 124 rüya simgesinden en fazla beşini seçersin: kedi, su ya da köprü gibi. Karşına her simgenin gelenekte neye yorulduğunu anlatan ve sonunda küçük bir tavsiye de veren bir yorum çıkar.',
     },
     ratgeber: {
       titel: 'Tarotu ve kahve falını *yakından* tanı',

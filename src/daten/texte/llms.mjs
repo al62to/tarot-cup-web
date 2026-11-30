@@ -26,7 +26,7 @@ export const llmsTexte = {
     angaben: [
       'Platform: Android. Diller: Almanca, Türkçe, İngilizce, İspanyolca, Boşnakça, Hırvatça, Sırpça, Rumence, Portekizce, Fransızca, Endonezce ve Hintçe; uygulama içinden değiştirilebilir.',
       'Özellikler: 78 tarot kartıyla Günün Kartı, “Evet mi, Hayır mı”, Üç Kart ve bir aşk açılımı; 80 işaret ve fincan haritasıyla kendi kahve falına bakma; sözlük, kendi notlarınla geçmiş, görsel olarak paylaşma, günün kartı için hatırlatıcı.',
-      'Rüya tabiri: Rüyanın bıraktığı his, bir hayat alanı ve 124 rüya sembolünden en fazla beşi seçilir; yorumda genel bir bakış, her sembolün gelenekte neye yorulduğu ve bir tavsiye yer alır; iki günde bir rüya yorumlatılabilir.',
+      'Rüya tabiri: Rüyanın bıraktığı his, bir hayat alanı ve 124 rüya simgesinden en fazla beşi seçilir; yorumda genel bir bakış, her simgenin gelenekte neye yorulduğu ve bir tavsiye yer alır; iki günde bir rüya yorumlatılabilir.',
       'Ay takvimi ana sayfada: bugünkü Ay evresi ve aydınlık kısmın yüzdesi, sonraki altı günün evreleri, sıradaki Yeni Ay ve Dolunay, evreye dair kısa ve sakin bir yazı; evreler telefonda hesaplanır, konum istenmez, burç ya da kehanet yoktur.',
       'Uygulama üyelik istemez ve neredeyse her şey internetsiz çalışır; bağlantı yalnızca otomatik yorum, sunucudan gelen hediyeler, davet ile Play Store üzerinden yeni sürüm bildirimi ve değerlendirme için gerekir. Geçmişi ve notları telefonda saklar.',
       'Her açılımın kendi ritmi vardır: Günün Kartı ve “Evet mi, Hayır mı” her gün, Üç Kart ve tam kahve falı yorumu üç günde bir, aşk açılımı haftada bir. Sözlük ve geçmiş her zaman açıktır.',

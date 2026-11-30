@@ -357,7 +357,7 @@ export const erklaerTraum = {
           titel: 'Jung rüyalarda ne gördü?',
           absaetze: [
             'İsviçreli psikiyatr Carl Gustav Jung 1875’te Konstanz Gölü’nün İsviçre kıyısında doğdu, 1961’de Zürih Gölü kıyısındaki Küsnacht’ta öldü. Genç bir hekimken Zürih’teki Burghölzli kliniğinde çalıştı. 1907’de Viyana’da Freud’u ziyaret etti, birkaç yıl onunla yakından çalıştı ve Uluslararası Psikanaliz Birliği’nin ilk başkanı oldu. Sonra yolları ayrıldı; nedenlerden biri, Jung’un libidoyu yalnızca cinsel bir dürtü olarak görmemesiydi.',
-            'Jung’a göre rüyalar yalnızca kişinin kendi geçmişinden beslenmez, bütün insanlarda ortak olan kolektif bilinçdışından da beslenir. Orada mitlerde, masallarda ve rüyalarda tekrar tekrar beliren ilksel imgeler, yani arketipler vardır: büyük ana ya da bilge yaşlı adam gibi. Jung rüyayı, iç dünyanın o anki hâlinin sembollerle anlatılışı olarak görürdü. Yorumlarken imgeleri benzer motiflerle karşılaştırır, tek başına anlaşılmayan bir rüyada önceki ve sonraki rüyaları da hesaba katardı.',
+            'Jung’a göre rüyalar yalnızca kişinin kendi geçmişinden beslenmez, bütün insanlarda ortak olan kolektif bilinçdışından da beslenir. Orada mitlerde, masallarda ve rüyalarda tekrar tekrar beliren ilksel imgeler, yani arketipler vardır: büyük ana ya da bilge yaşlı adam gibi. Jung rüyayı, iç dünyanın o anki hâlinin simgelerle anlatılışı olarak görürdü. Yorumlarken imgeleri benzer motiflerle karşılaştırır, tek başına anlaşılmayan bir rüyada önceki ve sonraki rüyaları da hesaba katardı.',
           ],
         },
         {
@@ -365,7 +365,7 @@ export const erklaerTraum = {
           titel: 'Bugün rüya tabirinden geriye ne kaldı?',
           absaetze: [
             'Klasik tabirnameler ile psikoloji bugün yan yana yaşıyor. Büyük haber sitelerinin ayrı rüya tabirleri bölümleri var; uyku araştırmacıları ise insanların rüyalarında ve kâbuslarında en çok hangi konuların geçtiğini inceliyor.',
-            'Bütün bu yolların ortak bir noktası var: Rüyadaki bir imge ancak bağlamıyla anlam kazanır. Artemidoros için bu bağlam rüyayı görenin hayatıydı, Freud ve Jung için onun düşünceleri ve duyguları. Bu yüzden bir yorum ilham verebilir, ama geleceğe dair bir hüküm değildir. Rüyalarını nasıl not alabileceğini [Rüyaları hatırlamak ve yazmak](/tr/ruyalari-hatirlamak/) sayfasında, en sık görülen imgelere genel bakışı [Rüya sembolleri](/tr/ruya-sembolleri/) sayfasında bulabilirsin.',
+            'Bütün bu yolların ortak bir noktası var: Rüyadaki bir imge ancak bağlamıyla anlam kazanır. Artemidoros için bu bağlam rüyayı görenin hayatıydı, Freud ve Jung için onun düşünceleri ve duyguları. Bu yüzden bir yorum ilham verebilir, ama geleceğe dair bir hüküm değildir. Rüyalarını nasıl not alabileceğini [Rüyaları hatırlamak ve yazmak](/tr/ruyalari-hatirlamak/) sayfasında, en sık görülen imgelere genel bakışı [Rüya simgeleri](/tr/ruya-sembolleri/) sayfasında bulabilirsin.',
           ],
         },
       ],
@@ -394,7 +394,7 @@ export const erklaerTraum = {
       ],
       app: {
         titel: 'Rüyanı uygulamada yorumla',
-        text: ['Tarot Cup’ta rüyanın sende bıraktığı hissi, bir hayat alanını ve en fazla beş sembolü seçersin. Yorum, her sembolün gelenekte neye yorulduğunu anlatır; üzerine düşünmek sana kalır.'],
+        text: ['Tarot Cup’ta rüyanın sende bıraktığı hissi, bir hayat alanını ve en fazla beş simgeyi seçersin. Yorum, her simgenin gelenekte neye yorulduğunu anlatır; üzerine düşünmek sana kalır.'],
       },
       quellenTitel: 'Kaynaklar',
       quellen: [
@@ -455,7 +455,7 @@ export const erklaerTraum = {
           titel: 'Deftere neler yazılır?',
           absaetze: [
             'Tarih, öne çıkan imgeler ve özellikle rüyanın sende bıraktığı his işine yarar: Rüya ferah mıydı, huzursuz mu, hüzünlü mü, neşeli mi? Rüyadaki duyguları, uyanıkken seni meşgul eden şeylerle karşılaştırabilirsin. Önceki günün olayları sık sık rüyaya karışır; bu yüzden bir gün önce neler olduğunu iki kelimeyle not etmek de faydalıdır.',
-            'Zamanla bazı örüntüler fark edersin: tekrar tekrar karşına çıkan bir mahalle, sık görünen bir yüz, belli haftalara uyan bir ruh hâli. Rüyalarda hangi imgelerin sık görüldüğünü ve uygulamanın bunları nasıl grupladığını [Rüya sembolleri](/tr/ruya-sembolleri/) sayfasında bulabilirsin.',
+            'Zamanla bazı örüntüler fark edersin: tekrar tekrar karşına çıkan bir mahalle, sık görünen bir yüz, belli haftalara uyan bir ruh hâli. Rüyalarda hangi imgelerin sık görüldüğünü ve uygulamanın bunları nasıl grupladığını [Rüya simgeleri](/tr/ruya-sembolleri/) sayfasında bulabilirsin.',
           ],
         },
         {
@@ -470,7 +470,7 @@ export const erklaerTraum = {
           kennung: 'defterden-yoruma',
           titel: 'Defterden yoruma nasıl geçerim?',
           absaetze: [
-            'Notlarından en çok aklında kalan imgeleri ve rüyanın sende bıraktığı hissi seçebilirsin. Uygulamadaki sembollerle rüya tabiri de bunlardan yola çıkar: Orada hissi, bir hayat alanını ve en fazla beş sembolü seçersin.',
+            'Notlarından en çok aklında kalan imgeleri ve rüyanın sende bıraktığı hissi seçebilirsin. Uygulamadaki simgelerle rüya tabiri de bunlardan yola çıkar: Orada hissi, bir hayat alanını ve en fazla beş simgeyi seçersin.',
             'Yalnız şunu unutma: Rüya yorumu çok kişiseldir, aynı rüya iki insan için farklı anlamlar taşıyabilir. Bunu daha 2. yüzyılda Artemidoros söylemişti; hikâyesi [Rüya tabirinin tarihi](/tr/ruya-tabirinin-tarihi/) sayfasında.',
           ],
         },
@@ -496,7 +496,7 @@ export const erklaerTraum = {
       ],
       app: {
         titel: 'Defterden uygulamaya',
-        text: ['Rüya defterindeki hissi ve en fazla beş sembolü Tarot Cup’a aktarabilir, yanına bir hayat alanı seçebilirsin. Uygulama sonra bu imgelerin gelenekte neye yorulduğunu anlatır ve sonunda küçük bir tavsiye verir.'],
+        text: ['Rüya defterindeki hissi ve en fazla beş simgeyi Tarot Cup’a aktarabilir, yanına bir hayat alanı seçebilirsin. Uygulama sonra bu imgelerin gelenekte neye yorulduğunu anlatır ve sonunda küçük bir tavsiye verir.'],
       },
       quellenTitel: 'Kaynaklar',
       quellen: [
@@ -509,21 +509,21 @@ export const erklaerTraum = {
     },
 
     symbole: {
-      metaTitel: 'Rüya sembolleri: sekiz başlıkta genel bakış | Tarot Cup',
-      metaBeschreibung: 'Hayvanlar, doğa, insanlar, yerler, eylemler, eşyalar, beden ve renkler: Tarot Cup’taki rüya sembollerinin sekiz başlığına kısa bir genel bakış.',
-      titel: 'Rüya sembolleri',
-      brotkrume: 'Rüya sembolleri',
+      metaTitel: 'Rüya simgeleri: sekiz başlıkta genel bakış | Tarot Cup',
+      metaBeschreibung: 'Hayvanlar, doğa, insanlar, yerler, eylemler, eşyalar, beden ve renkler: Tarot Cup’taki rüya simgelerinin sekiz başlığına kısa bir genel bakış.',
+      titel: 'Rüya simgeleri',
+      brotkrume: 'Rüya simgeleri',
       kurzantwort: [
-        'Rüya sembolleri, bir yorumun yola çıktığı imgelerdir: bir hayvan, bir yer, bir eylem ya da bir renk. Tarot Cup, sık görülen 124 sembolü hayvanlardan doğa ve havaya, oradan renklere kadar sekiz başlıkta toplar. Bir sembolün gelenekte neye yorulduğunu ise uygulamadaki yorum anlatır.',
+        'Rüya simgeleri, bir yorumun yola çıktığı imgelerdir: bir hayvan, bir yer, bir eylem ya da bir renk. Tarot Cup, sık görülen 124 simgeyi hayvanlardan doğa ve havaya, oradan renklere kadar sekiz başlıkta toplar. Bir simgenin gelenekte neye yorulduğunu ise uygulamadaki yorum anlatır.',
       ],
       inhaltTitel: 'İçindekiler',
       abschnitte: [
         {
-          kennung: 'ruya-sembolu-nedir',
-          titel: 'Rüya sembolü nedir?',
+          kennung: 'ruya-simgesi-nedir',
+          titel: 'Rüya simgesi nedir?',
           absaetze: [
-            'Türkçede rüyalar çoğu zaman “Rüyada ... görmek” diye anlatılır: rüyada yılan görmek, rüyada deniz görmek. Bu kalıbın ortasındaki şey, yani rüyada öne çıkan imge, rüya sembolüdür. Türk edebiyatında 14. yüzyıldan beri yazılan tabirnameler bu imgelere anlam yükler; Batı’da halk arasında yaygın rüya kitapları da öyle. Psikoloji ise daha çok, bir imgede hangi düşünce ve duyguların dile geldiğini sorar.',
-            'Önemli olan şu: Bir sembol hiçbir zaman tek başına durmaz. Artemidoros daha 2. yüzyılda, yorumcunun rüyayı görenin kim olduğunu, mesleğini, yaşını ve nasıl bir hayat sürdüğünü bilmesi gerektiğini yazmıştı. Bugün Cleveland Clinic’ten bir psikolog da rüya yorumunun çok kişisel olduğunu, aynı rüyanın iki insan için bambaşka anlamlar taşıyabileceğini söylüyor. Uygulama da bu yüzden, sembollerle yorum yaparken rüyanın bıraktığı hissi ve seni şu sıralar meşgul eden hayat alanını sorar.',
+            'Türkçede rüyalar çoğu zaman “Rüyada ... görmek” diye anlatılır: rüyada yılan görmek, rüyada deniz görmek. Bu kalıbın ortasındaki şey, yani rüyada öne çıkan imge, rüya simgesidir. Türk edebiyatında 14. yüzyıldan beri yazılan tabirnameler bu imgelere anlam yükler; Batı’da halk arasında yaygın rüya kitapları da öyle. Psikoloji ise daha çok, bir imgede hangi düşünce ve duyguların dile geldiğini sorar.',
+            'Önemli olan şu: Bir simge hiçbir zaman tek başına durmaz. Artemidoros daha 2. yüzyılda, yorumcunun rüyayı görenin kim olduğunu, mesleğini, yaşını ve nasıl bir hayat sürdüğünü bilmesi gerektiğini yazmıştı. Bugün Cleveland Clinic’ten bir psikolog da rüya yorumunun çok kişisel olduğunu, aynı rüyanın iki insan için bambaşka anlamlar taşıyabileceğini söylüyor. Uygulama da bu yüzden, simgelerle yorum yaparken rüyanın bıraktığı hissi ve seni şu sıralar meşgul eden hayat alanını sorar.',
           ],
         },
         {
@@ -538,7 +538,7 @@ export const erklaerTraum = {
           kennung: 'hayvanlar-ve-doga',
           titel: 'Hayvanlar ile doğa ve hava',
           absaetze: [
-            'En kalabalık başlık olan *Hayvanlar*, köpek ve kediden yılana, ata, kuşa, arıya, kaplumbağaya ve karıncaya kadar 24 sembolü bir araya getirir; birçok gelenekte hayvanlar, insanlarda da tanıdığımız huyları yansıtır.',
+            'En kalabalık başlık olan *Hayvanlar*, köpek ve kediden yılana, ata, kuşa, arıya, kaplumbağaya ve karıncaya kadar 24 simgeyi bir araya getirir; birçok gelenekte hayvanlar, insanlarda da tanıdığımız huyları yansıtır.',
             '*Doğa ve hava* başlığında su, deniz, nehir, yağmur, kar, ateş, güneş, ay, yıldızlar, ağaç, dağ ve gökkuşağı gibi 17 imge yer alır; bunlar çoğu zaman bütün rüyanın atmosferini belirler.',
           ],
         },
@@ -546,15 +546,15 @@ export const erklaerTraum = {
           kennung: 'insanlar-ve-yerler',
           titel: 'İnsanlar ve ilişkiler, yerler ve yapılar',
           absaetze: [
-            '*İnsanlar ve ilişkiler* başlığı sevgili ya da eş, eski sevgili, anne, baba, çocuk, büyükanne ve büyükbaba, arkadaş, düğün, öpücük ve kavga gibi 18 sembolü kapsar; yani uyanıkken de bize en yakın olan insanları ve karşılaşmaları.',
-            '*Yerler ve yapılar* başlığında ev, okul, bahçe, köprü, merdiven, asansör, pencere, yol, havalimanı ve istasyon, cami ve kilise gibi 15 sembol bulunur; rüyanın geçtiği bu mekânlar çoğu zaman kendileri de bir şey anlatır.',
+            '*İnsanlar ve ilişkiler* başlığı sevgili ya da eş, eski sevgili, anne, baba, çocuk, büyükanne ve büyükbaba, arkadaş, düğün, öpücük ve kavga gibi 18 simgeyi kapsar; yani uyanıkken de bize en yakın olan insanları ve karşılaşmaları.',
+            '*Yerler ve yapılar* başlığında ev, okul, bahçe, köprü, merdiven, asansör, pencere, yol, havalimanı ve istasyon, cami ve kilise gibi 15 simge bulunur; rüyanın geçtiği bu mekânlar çoğu zaman kendileri de bir şey anlatır.',
           ],
         },
         {
           kennung: 'eylemler-ve-esyalar',
           titel: 'Eylemler ve yaşananlar, eşyalar',
           absaetze: [
-            '22 sembolle ikinci büyük başlık olan *Eylemler ve yaşananlar*, düşmek, uçmak, kovalanmak, geç kalmak, kaybolmak, yüzmek, taşınmak, yolculuk, dans etmek ve gülmek gibi rüyada neyin olup bittiğini anlatan imgeleri toplar.',
+            '22 simgeyle ikinci büyük başlık olan *Eylemler ve yaşananlar*, düşmek, uçmak, kovalanmak, geç kalmak, kaybolmak, yüzmek, taşınmak, yolculuk, dans etmek ve gülmek gibi rüyada neyin olup bittiğini anlatan imgeleri toplar.',
             '*Eşyalar* başlığında anahtar, ayna, yüzük, ayakkabı, çanta, telefon, saat, kitap, ekmek, mum ve kapı gibi 18 nesne yer alır; gündelik hayatın sıradan eşyaları rüyada birden önem kazanabilir.',
           ],
         },
@@ -562,31 +562,31 @@ export const erklaerTraum = {
           kennung: 'beden-ve-renkler',
           titel: 'Beden ve renkler',
           absaetze: [
-            '*Beden* başlığı 7 sembolle küçüktür, ama en bilinen rüya imgelerinden biri olan diş dökülmesini içerir; saç ve göz de bu başlıktadır.',
-            'Beyaz, siyah ve kırmızıdan oluşan *Renkler* en küçük başlıktır; rüyada bir renk özellikle göze çarptıysa, o renk diğer sembollerle kolayca birleştirilebilir.',
+            '*Beden* başlığı 7 simgeyle küçüktür, ama en bilinen rüya imgelerinden biri olan diş dökülmesini içerir; saç ve göz de bu başlıktadır.',
+            'Beyaz, siyah ve kırmızıdan oluşan *Renkler* en küçük başlıktır; rüyada bir renk özellikle göze çarptıysa, o renk diğer simgelerle kolayca birleştirilebilir.',
           ],
         },
         {
-          kennung: 'semboller-hakkinda-daha-fazlasi',
-          titel: 'Tek tek semboller hakkında nereden daha fazla bilgi alırım?',
+          kennung: 'simgeler-hakkinda-daha-fazlasi',
+          titel: 'Tek tek simgeler hakkında nereden daha fazla bilgi alırım?',
           absaetze: [
-            'Bu sitede henüz bir başlıktaki bütün sembolleri gösteren ayrı sayfalar yok. Her imgenin gelenekte neye yorulduğunu ayrıntılı olarak uygulamada bulursun: *Sözlük*’teki *Rüya simgeleri* bölümünde ve her yorumda.',
-            'Rüyalarını iyi not etmek de sembolleri yeniden bulmana yardım eder; ipuçları [Rüyaları hatırlamak ve yazmak](/tr/ruyalari-hatirlamak/) sayfasında. Tabirname geleneğinin nereden geldiğini ise [Rüya tabirinin tarihi](/tr/ruya-tabirinin-tarihi/) anlatıyor.',
+            'Bu sitede henüz bir başlıktaki bütün simgeleri gösteren ayrı sayfalar yok. Her imgenin gelenekte neye yorulduğunu ayrıntılı olarak uygulamada bulursun: *Sözlük*’teki *Rüya simgeleri* bölümünde ve her yorumda.',
+            'Rüyalarını iyi not etmek de simgeleri yeniden bulmana yardım eder; ipuçları [Rüyaları hatırlamak ve yazmak](/tr/ruyalari-hatirlamak/) sayfasında. Tabirname geleneğinin nereden geldiğini ise [Rüya tabirinin tarihi](/tr/ruya-tabirinin-tarihi/) anlatıyor.',
           ],
         },
       ],
       fragenTitel: 'Sık sorulan sorular',
       fragen: [
         {
-          frage: 'Uygulamada kaç rüya sembolü var?',
-          antwort: ['Şu anda 124 sembol var; hayvanlar, doğa ve hava, insanlar ve ilişkiler, yerler ve yapılar, eylemler ve yaşananlar, eşyalar, beden ve renkler olmak üzere sekiz başlıkta.'],
+          frage: 'Uygulamada kaç rüya simgesi var?',
+          antwort: ['Şu anda 124 simge var; hayvanlar, doğa ve hava, insanlar ve ilişkiler, yerler ve yapılar, eylemler ve yaşananlar, eşyalar, beden ve renkler olmak üzere sekiz başlıkta.'],
         },
         {
-          frage: 'Bir sembol her zaman aynı anlama mı gelir?',
+          frage: 'Bir simge her zaman aynı anlama mı gelir?',
           antwort: ['Hayır. Gelenekler birbirinden farklıdır; rüyanın bıraktığı his ve senin o anki hâlin de bir imgenin nasıl okunacağını değiştirir.'],
         },
         {
-          frage: 'Bir rüya için kaç sembol seçebilirim?',
+          frage: 'Bir rüya için kaç simge seçebilirim?',
           antwort: ['En fazla beş. Bunlara ek olarak rüyanın bıraktığı hissi ve bir hayat alanını seçersin.'],
         },
         {
@@ -595,8 +595,8 @@ export const erklaerTraum = {
         },
       ],
       app: {
-        titel: 'Sembolleri uygulamada seç',
-        text: ['Uygulamada semboller “simge” adıyla geçer. Tarot Cup’ta rüya simgelerini kategorilere (bu sayfadaki sekiz başlığa) göre ya da aramayla seçersin. Yorum, bunları rüyanın bıraktığı hisle birleştirip bir genel tablo hâline getirir.'],
+        titel: 'Simgeleri uygulamada seç',
+        text: ['Tarot Cup’ta rüya simgelerini kategorilere (bu sayfadaki sekiz başlığa) göre ya da aramayla seçersin. Yorum, bunları rüyanın bıraktığı hisle birleştirip bir genel tablo hâline getirir.'],
       },
       quellenTitel: 'Kaynaklar',
       quellen: [
