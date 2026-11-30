@@ -81,6 +81,7 @@ export const ADRESSEN = {
   traumGeschichte: { de: '/traumdeutung-geschichte/', tr: '/tr/ruya-tabirinin-tarihi/', en: '/en/history-of-dream-interpretation/', es: '/es/historia-de-la-interpretacion-de-los-suenos/', pt: '/pt/historia-da-interpretacao-dos-sonhos/' },
   traumErinnern: { de: '/traeume-erinnern/', tr: '/tr/ruyalari-hatirlamak/', en: '/en/how-to-remember-dreams/', es: '/es/como-recordar-los-suenos/', pt: '/pt/como-lembrar-dos-sonhos/' },
   traumSymbole: { de: '/traumsymbole/', tr: '/tr/ruya-sembolleri/', en: '/en/dream-symbols/', es: '/es/simbolos-de-los-suenos/', pt: '/pt/simbolos-dos-sonhos/' },
+  traumWelt: { de: '/wovon-die-welt-traeumt/', tr: '/tr/dunya-ne-ruya-goruyor/', en: '/en/what-the-world-dreams-about/', es: '/es/que-suena-el-mundo/', pt: '/pt/com-o-que-o-mundo-sonha/' },
   mondPhasen: { de: '/mondphasen/', tr: '/tr/ay-evreleri/' },
   mondBrauchtum: { de: '/neumond-und-vollmond/', tr: '/tr/yeni-ay-ve-dolunay/' },
   frageStellen: { de: '/gute-frage-stellen/', tr: '/tr/iyi-bir-soru-sormak/' },

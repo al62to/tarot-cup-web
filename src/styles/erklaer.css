@@ -1,5 +1,6 @@
 /* Erklärseiten (AP-25, components/Erklaerseite.astro). Raster, Inhaltsverzeichnis und Abschnitte kommen aus inhalt.css;
-   hier stehen Kopf, Kurzantwort, Figur, Fragen, Hinweis auf die App und Quellen.
+   hier stehen Kopf, Kurzantwort, Figur, Zusatzblöcke der Abschnitte (Ranglisten, Vergleich, Zeitstrahl), Fragen,
+   Hinweis auf die App und Quellen.
    Farben je Bereich wie die Ratgeber und die Startseite: Kaffeesatz Kaffeebraun, Tarot Nachtblau, Traum und Mond der
    Nachthimmel des Traum-Abschnitts (Lavendel statt Gold für Linien), Allgemein Sand mit dunkler Schrift.
    Die Stile stehen im HTML vor basis.css; Regeln mit Gegenstück dort tragen darum .seite-erklaer davor. */
@@ -104,6 +105,81 @@
 .quellen-liste li:has(a) { padding-block: 0; }
 
 .erklaer-weiter { padding-top: 56px; }
+
+/* Zusatzblöcke eines Abschnitts (AP-BL1, optional, nach den Absätzen): Ranglisten und Vergleich als Tabellen, dazu der
+   Zeitstrahl. Sie stehen auf der hellen Lesespalte; Linien, Punkte und kleine Etiketten nehmen die Farbe des Bereichs
+   (Traum und Mond Lavendel mit Nachthimmel, sonst Gold mit Tinte). Etiketten in --erklaer-lese-marke
+   erreichen auf Papier mindestens 6 : 1. */
+.seite-erklaer {
+  --erklaer-lese-akzent: var(--gold-linie);
+  --erklaer-lese-marke: var(--gold-text);
+  --erklaer-lese-tief: var(--tinte);
+}
+.erklaer-traum, .erklaer-mond {
+  --erklaer-lese-akzent: var(--lavendel);
+  --erklaer-lese-marke: color-mix(in srgb, var(--lavendel) 45%, var(--traum-nacht));
+  --erklaer-lese-tief: var(--traum-nacht);
+}
+
+/* Ranglisten und Vergleich als Tabellen: ruhige feine Linien, keine Kacheln. Der Rahmen wischt waagrecht, wenn die
+   Tabelle breiter ist als die Lesespalte (nur er, nie die Seite); die erste Spalte bleibt dabei stehen und trägt den
+   Grund der Seite, damit nichts durchscheint. Zellen brechen nur an Leerzeichen um, ohne Silbentrennung (hyphens: none,
+   auch am Rechner): jede Spalte ist mindestens so breit wie ihr längstes Wort, eher wischt die Tabelle.
+   Im Kopf stehen alle Zellen oben und auf einer gemeinsamen Grundlinie (vertical-align: baseline), so liegen die
+   Ländernamen in einer Linie, auch wenn ein Name umbricht. */
+.tabelle-rahmen { position: relative; max-width: 100%; margin: 28px 0 0; overflow-x: auto; overscroll-behavior-x: contain; border-top: 1px solid var(--erklaer-lese-akzent); border-bottom: 1px solid var(--rand); }
+.tabelle-rahmen:focus-visible { outline: 2px solid var(--erklaer-lese-marke); outline-offset: 3px; }
+.tabelle { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.9375rem; line-height: 1.45; }
+.tabelle th, .tabelle td { padding: 11px 12px; text-align: left; vertical-align: top; hyphens: none; -webkit-hyphens: none; }
+.tabelle tbody th, .tabelle td { border-top: 1px solid var(--rand); }
+.tabelle thead th { padding-top: 12px; padding-bottom: 10px; font: 600 0.9375rem/1.3 var(--sans); color: var(--tinte); vertical-align: baseline; }
+.tabelle td { color: var(--text); }
+.tabelle-erste { position: sticky; left: 0; z-index: 1; background: var(--grund); box-shadow: inset -1px 0 0 var(--rand); }
+.tabelle thead .tabelle-erste { font: 600 0.75rem/1.3 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--erklaer-lese-marke); }
+.tabelle-land { display: block; }
+.tabelle-platz { width: 1%; padding-right: 14px; font: 600 1.25rem/1.15 var(--serif); color: var(--tinte); text-align: center; }
+.tabelle-rang td, .tabelle-rang thead th:not(.tabelle-erste) { min-width: 6.5rem; }
+.tabelle-bild { min-width: 7.5rem; max-width: 9rem; font: 600 1.125rem/1.2 var(--serif); color: var(--tinte); }
+.tabelle-vergleich td, .tabelle-vergleich thead th:not(.tabelle-erste) { min-width: 7.5rem; }
+@media (min-width: 56rem) {
+  .tabelle th, .tabelle td { padding-inline: 10px; }
+  .tabelle-rang td, .tabelle-rang thead th:not(.tabelle-erste) { min-width: 0; }
+  .tabelle-vergleich td, .tabelle-vergleich thead th:not(.tabelle-erste) { min-width: 0; }
+  .tabelle-vergleich { font-size: 0.875rem; }
+  /* Ohne Silbentrennung bestimmt das längste Wort jeder Spalte die Breite (Deutsch: „unausgesprochene“,
+     „Schwangerschaft“). Etwas engere Zellen und die Traumbilder in 1rem halten die Tabelle bei 1280 px in allen
+     Sprachen ohne Wischen in der Lesespalte. */
+  .tabelle-vergleich th, .tabelle-vergleich td { padding-inline: 6px; }
+  /* Erste Spalte links wie in der Rangliste (10px), damit beide Tabellen auf einer Kante beginnen. */
+  .tabelle-vergleich .tabelle-erste { padding-left: 10px; }
+  .tabelle-bild { min-width: 0; font-size: 1rem; line-height: 1.25; }
+}
+
+/* Vergleich ausführlich: unter der Tabelle ruhiger Fließtext. Je Bild eine Zwischenüberschrift, dann die Sätze mit
+   dem Land als kleinem Etikett am Anfang, der Hinweis als leicht abgesetzter Absatz ohne Kasten. */
+.vergleich-saetze { margin-top: 12px; }
+.vergleich-bild { margin: 32px 0 10px; font-size: clamp(1.375rem, 1.3rem + 0.4vw, 1.5rem); }
+.vergleich-satz { margin: 0 0 10px; font-size: 1rem; line-height: 1.65; }
+.vergleich-land { margin-right: 0.4em; font: 600 0.75rem/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--erklaer-lese-marke); }
+.vergleich-hinweis { margin: 14px 0 0; font-size: 0.9375rem; line-height: 1.6; font-style: italic; color: var(--gedaempft); }
+
+/* Zeitstrahl: senkrechte Linie mit Punkten; Zeit und Ort oben, der Satz darunter. Ist die Liste breit genug, stehen
+   Zeit und Ort links neben dem Satz. */
+.zeitstrahl { container-type: inline-size; list-style: none; margin: 28px 0 0; padding: 0; }
+.zeitpunkt { position: relative; padding: 0 0 26px 34px; }
+.zeitpunkt:last-child { padding-bottom: 0; }
+.zeitpunkt::before { content: ""; position: absolute; left: 7px; top: 24px; bottom: -4px; width: 2px; border-radius: 2px; background: color-mix(in srgb, var(--erklaer-lese-akzent) 55%, transparent); }
+.zeitpunkt:last-child::before { display: none; }
+.zeitpunkt::after { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--erklaer-lese-tief); box-shadow: 0 0 0 3px color-mix(in srgb, var(--erklaer-lese-akzent) 45%, var(--grund)); }
+.zeitpunkt-kopf { display: flex; flex-direction: column; gap: 2px; margin: 0 0 6px; }
+.zeitpunkt-zeit { font: 600 1.375rem/1.2 var(--serif); color: var(--tinte); }
+.zeitpunkt-ort { font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--erklaer-lese-marke); }
+.zeitpunkt-text { margin: 0; font-size: 1rem; line-height: 1.65; }
+@container (min-width: 34rem) {
+  .zeitpunkt { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 24px; align-items: start; }
+  .zeitpunkt-kopf { margin: 0; }
+  .zeitpunkt-text { padding-top: 2px; }
+}
 
 @media print {
   .erklaer-kopf, .seite-erklaer .krumen { background: none; color: #000; }

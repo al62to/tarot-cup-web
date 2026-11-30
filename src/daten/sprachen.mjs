@@ -51,8 +51,9 @@ const tuerkisch = ['de', 'en', 'es', 'bs', 'hr', 'sr', 'ro', 'pt', 'fr', 'id', '
   ].map((text) => ({ text, lang: 'tr', nur: [sprache] })));
 
 // Fremdsprachige Teile in den übersetzten Erklärseiten (AP-WS1, Feld fremdeBegriffe aus tools/erklaer_einspielen.mjs):
-// deutsche und türkische Titel und Namen in den Quellen, nur auf Seiten der jeweiligen Sprache.
-const fremd = ['en', 'es', 'pt'].flatMap((sprache) =>
+// deutsche und türkische Titel und Namen in den Quellen, nur auf Seiten der jeweiligen Sprache. Seit AP-BL1 in allen
+// Sprachen (Suchformen wie „sonhar com …“ auf der Seite „Wovon die Welt träumt“).
+const fremd = ['de', 'tr', 'en', 'es', 'pt', 'bs', 'hr', 'sr', 'ro', 'fr', 'id', 'hi'].flatMap((sprache) =>
   [erklaerKaffeesatz, erklaerTarot, erklaerTraum, erklaerMond, erklaerAllgemein].flatMap((modul) =>
     Object.values(modul[sprache] ?? {}).flatMap((seite) => seite?.fremdeBegriffe ?? []))
     .map(({ text, lang }) => ({ text, lang, nur: [sprache] })));
