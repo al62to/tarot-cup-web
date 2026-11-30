@@ -359,32 +359,32 @@ export const erklaerTraum = {
           "lang": "es"
         },
         {
-          "text": "mimpi ular",
-          "lang": "id"
-        },
-        {
           "text": "sonhar com",
           "lang": "pt"
-        },
-        {
-          "text": "serpientes",
-          "lang": "es"
         },
         {
           "text": "sonhei com",
           "lang": "pt"
         },
         {
-          "text": "soñar con",
+          "text": "mimpi ular",
+          "lang": "id"
+        },
+        {
+          "text": "serpientes",
           "lang": "es"
         },
         {
-          "text": "víboras",
+          "text": "soñar con",
           "lang": "es"
         },
         {
           "text": "mimpi …",
           "lang": "id"
+        },
+        {
+          "text": "víboras",
+          "lang": "es"
         },
         {
           "text": "šāʾilu",
@@ -514,6 +514,32 @@ export const erklaerTraum = {
             "Für die Bilder, die in mehreren Ländern oft gesucht werden, haben wir nachgelesen, was die großen Traumdeutungsseiten und die Volksüberlieferung in Mexiko, Brasilien, Indonesien, Deutschland und der Türkei heute dazu sagen. Jede Zeile fasst die verbreitete Lesart in eigenen Worten zusammen. Sie beschreibt, was die Überlieferung in dem Bild sieht, und ist keine Vorhersage."
           ],
           "vergleich": [
+            {
+              "bild": "Schlange",
+              "nurTabelle": true,
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "stichwort": "Neid, Klatsch und Verrat"
+                },
+                {
+                  "land": "Brasilien",
+                  "stichwort": "falsche Freunde oder Erneuerung"
+                },
+                {
+                  "land": "Indonesien",
+                  "stichwort": "künftiger Partner oder Feind"
+                },
+                {
+                  "land": "Deutschland",
+                  "stichwort": "verborgene Angst oder anstehende Veränderung"
+                },
+                {
+                  "land": "Türkei",
+                  "stichwort": "ein versteckter Feind"
+                }
+              ]
+            },
             {
               "bild": "Ausfallende Zähne",
               "zeilen": [
@@ -1610,6 +1636,32 @@ export const erklaerTraum = {
             "Birden fazla ülkede sıkça aranan rüya sembolleri için Meksika, Brezilya, Endonezya, Almanya ve Türkiye'deki büyük rüya tabiri sitelerinin ve halk inançlarının bugün neler söylediğini inceledik. Her satır, yaygın yorumu kendi kelimelerimizle özetliyor. Bu satırlar o kültürün sembolde ne gördüğünü açıklıyor, geleceğe dair bir tahmin sunmuyor."
           ],
           "vergleich": [
+            {
+              "bild": "Yılan",
+              "nurTabelle": true,
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "stichwort": "kıskançlık, dedikodu ve ihanet"
+                },
+                {
+                  "land": "Brezilya",
+                  "stichwort": "sahte dostlara uyarı veya yenilenme"
+                },
+                {
+                  "land": "Endonezya",
+                  "stichwort": "müstakbel eş veya bir düşman"
+                },
+                {
+                  "land": "Almanya",
+                  "stichwort": "gizli korku veya yaklaşan değişim"
+                },
+                {
+                  "land": "Türkiye",
+                  "stichwort": "gizli bir düşman"
+                }
+              ]
+            },
             {
               "bild": "Diş dökülmesi",
               "zeilen": [

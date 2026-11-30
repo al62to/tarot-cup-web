@@ -9,9 +9,11 @@
 // hinter Text. Texte: src/daten/erklaer.mjs (Verzeichnis) und src/daten/texte/erklaer_<bereich>.mjs; Stile in
 // src/styles/erklaer.css, Raster und Abschnitte aus src/styles/inhalt.css.
 // Ein Abschnitt kann nach seinen Absätzen drei Zusatzblöcke tragen (AP-BL1, alle optional): ranglisten (eine Tabelle:
-// Zeilen die Plätze, Spalten die Länder mit Suchform), vergleich (eine Tabelle: Zeilen die Traumbilder, Spalten die
+// Zeilen die Plätze, Spalten die Länder; die Suchform aus den Daten steht nicht im Tabellenkopf, nur im Text, damit die
+// Tabelle am Rechner nicht wischen muss), vergleich (eine Tabelle: Zeilen die Traumbilder, Spalten die
 // Länder, Zellen die Stichworte; darunter je Bild eine Überschrift h3, die Sätze „Land: Satz“ und der Hinweis als
-// Fließtext) und zeitstrahl (Zeit, Ort, Satz). Ohne diese Felder bleibt die Seite unverändert.
+// Fließtext; ein Bild mit nurTabelle steht nur in der Tabelle, seine Zeilen brauchen keinen text) und zeitstrahl
+// (Zeit, Ort, Satz). Ohne diese Felder bleibt die Seite unverändert.
 import '../styles/inhalt.css';
 import '../styles/erklaer.css';
 import Basis from '../layouts/Basis.astro';
@@ -81,6 +83,13 @@ const zeileVon = (block, land) => {
   if (!zeile?.stichwort) throw new Error(`Erklärseite ${schluessel} (${sprache}): Vergleich „${block.bild}“ ohne Stichwort für ${land}`);
   return zeile;
 };
+// Fließtext unter dem Vergleich: nur Bilder ohne nurTabelle; dort ist text in jeder Zeile Pflicht.
+const vergleichSaetze = (vergleich) => vergleich.filter((block) => !block.nurTabelle).map((block) => {
+  for (const zeile of block.zeilen) {
+    if (typeof zeile.text !== 'string' || !zeile.text) throw new Error(`Erklärseite ${schluessel} (${sprache}): Vergleich „${block.bild}“ ohne text für ${zeile.land}`);
+  }
+  return block;
+});
 ---
 <Basis daten={daten} klasse={`seite-erklaer erklaer-${eintrag.bereich}`}>
   <article class="erklaer">
@@ -120,10 +129,7 @@ const zeileVon = (block, land) => {
                     <tr>
                       <th scope="col" class="tabelle-erste">{tabellenKopf.platz}</th>
                       {abschnitt.ranglisten.map((liste) => (
-                        <th scope="col">
-                          <span class="tabelle-land"><Text text={liste.land} ohne /></span>
-                          {liste.suchform && <span class="tabelle-suchform"><span lang={liste.suchform.lang}>{liste.suchform.text}</span></span>}
-                        </th>
+                        <th scope="col"><span class="tabelle-land"><Text text={liste.land} ohne /></span></th>
                       ))}
                     </tr>
                   </thead>
@@ -161,7 +167,7 @@ const zeileVon = (block, land) => {
                   </table>
                 </div>
                 <div class="vergleich-saetze">
-                  {abschnitt.vergleich.map((block) => (
+                  {vergleichSaetze(abschnitt.vergleich).map((block) => (
                     <>
                       <h3 class="vergleich-bild"><Text text={block.bild} ohne /></h3>
                       {block.zeilen.map((zeile) => (

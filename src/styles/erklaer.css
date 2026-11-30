@@ -128,19 +128,20 @@
 
 /* Ranglisten und Vergleich als Tabellen: ruhige feine Linien, keine Kacheln. Der Rahmen wischt waagrecht, wenn die
    Tabelle breiter ist als die Lesespalte (nur er, nie die Seite); die erste Spalte bleibt dabei stehen und trägt den
-   Grund der Seite, damit nichts durchscheint. Zellen brechen nur zwischen Wörtern um (hyphens: manual): jede Spalte ist
-   mindestens so breit wie ihr längstes Wort, eher wischt die Tabelle (Ausnahme am Rechner siehe unten). */
+   Grund der Seite, damit nichts durchscheint. Zellen brechen nur an Leerzeichen um, ohne Silbentrennung (hyphens: none,
+   auch am Rechner): jede Spalte ist mindestens so breit wie ihr längstes Wort, eher wischt die Tabelle.
+   Im Kopf stehen alle Zellen oben und auf einer gemeinsamen Grundlinie (vertical-align: baseline), so liegen die
+   Ländernamen in einer Linie, auch wenn ein Name umbricht. */
 .tabelle-rahmen { position: relative; max-width: 100%; margin: 28px 0 0; overflow-x: auto; overscroll-behavior-x: contain; border-top: 1px solid var(--erklaer-lese-akzent); border-bottom: 1px solid var(--rand); }
 .tabelle-rahmen:focus-visible { outline: 2px solid var(--erklaer-lese-marke); outline-offset: 3px; }
 .tabelle { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.9375rem; line-height: 1.45; }
-.tabelle th, .tabelle td { padding: 11px 12px; text-align: left; vertical-align: top; hyphens: manual; -webkit-hyphens: manual; }
+.tabelle th, .tabelle td { padding: 11px 12px; text-align: left; vertical-align: top; hyphens: none; -webkit-hyphens: none; }
 .tabelle tbody th, .tabelle td { border-top: 1px solid var(--rand); }
-.tabelle thead th { padding-top: 12px; padding-bottom: 10px; font: 600 0.9375rem/1.3 var(--sans); color: var(--tinte); vertical-align: bottom; }
+.tabelle thead th { padding-top: 12px; padding-bottom: 10px; font: 600 0.9375rem/1.3 var(--sans); color: var(--tinte); vertical-align: baseline; }
 .tabelle td { color: var(--text); }
 .tabelle-erste { position: sticky; left: 0; z-index: 1; background: var(--grund); box-shadow: inset -1px 0 0 var(--rand); }
 .tabelle thead .tabelle-erste { font: 600 0.75rem/1.3 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--erklaer-lese-marke); }
 .tabelle-land { display: block; }
-.tabelle-suchform { display: block; margin-top: 2px; font: italic 400 0.8125rem/1.35 var(--sans); color: var(--gedaempft); }
 .tabelle-platz { width: 1%; padding-right: 14px; font: 600 1.25rem/1.15 var(--serif); color: var(--tinte); text-align: center; }
 .tabelle-rang td, .tabelle-rang thead th:not(.tabelle-erste) { min-width: 6.5rem; }
 .tabelle-bild { min-width: 7.5rem; max-width: 9rem; font: 600 1.125rem/1.2 var(--serif); color: var(--tinte); }
@@ -151,9 +152,12 @@
   .tabelle-rang td, .tabelle-rang thead th:not(.tabelle-erste) { min-width: 0; }
   .tabelle-vergleich td, .tabelle-vergleich thead th:not(.tabelle-erste) { min-width: 0; }
   .tabelle-vergleich { font-size: 0.875rem; }
-  /* Am Rechner trennen die Stichworte lange Wörter mit Trennstrich (deutsche Zusammensetzungen wie
-     „unausgesprochene“), damit die Vergleichstabelle ohne Wischen in die Lesespalte passt. */
-  .tabelle-vergleich td { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+  /* Ohne Silbentrennung bestimmt das längste Wort jeder Spalte die Breite (Deutsch: „unausgesprochene“,
+     „Schwangerschaft“). Etwas engere Zellen und die Traumbilder in 1rem halten die Tabelle bei 1280 px in allen
+     Sprachen ohne Wischen in der Lesespalte. */
+  .tabelle-vergleich th, .tabelle-vergleich td { padding-inline: 7px; }
+  .tabelle-vergleich .tabelle-erste { padding-left: 0; }
+  .tabelle-bild { min-width: 0; font-size: 1rem; line-height: 1.25; }
 }
 
 /* Vergleich ausführlich: unter der Tabelle ruhiger Fließtext. Je Bild eine Zwischenüberschrift, dann die Sätze mit

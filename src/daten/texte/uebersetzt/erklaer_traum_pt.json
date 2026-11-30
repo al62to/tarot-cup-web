@@ -679,6 +679,32 @@
         ],
         "vergleich": [
           {
+            "bild": "Cobra",
+            "nurTabelle": true,
+            "zeilen": [
+              {
+                "land": "México",
+                "stichwort": "inveja, fofoca e traição"
+              },
+              {
+                "land": "Brasil",
+                "stichwort": "amigos falsos ou renovação"
+              },
+              {
+                "land": "Indonésia",
+                "stichwort": "futuro parceiro ou um inimigo"
+              },
+              {
+                "land": "Alemanha",
+                "stichwort": "medo oculto ou mudança iminente"
+              },
+              {
+                "land": "Turquia",
+                "stichwort": "um inimigo escondido"
+              }
+            ]
+          },
+          {
             "bild": "Dentes caindo",
             "zeilen": [
               {

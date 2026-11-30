@@ -687,6 +687,32 @@
         ],
         "vergleich": [
           {
+            "bild": "Serpiente",
+            "nurTabelle": true,
+            "zeilen": [
+              {
+                "land": "México",
+                "stichwort": "envidia, chismes y traición"
+              },
+              {
+                "land": "Brasil",
+                "stichwort": "amigos falsos o renovación"
+              },
+              {
+                "land": "Indonesia",
+                "stichwort": "futura pareja o enemigo"
+              },
+              {
+                "land": "Alemania",
+                "stichwort": "miedo oculto o cambio inminente"
+              },
+              {
+                "land": "Turquía",
+                "stichwort": "un enemigo oculto"
+              }
+            ]
+          },
+          {
             "bild": "Dientes que se caen",
             "zeilen": [
               {

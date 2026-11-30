@@ -681,6 +681,32 @@
         ],
         "vergleich": [
           {
+            "bild": "Snake",
+            "nurTabelle": true,
+            "zeilen": [
+              {
+                "land": "Mexico",
+                "stichwort": "envy, gossip and betrayal"
+              },
+              {
+                "land": "Brazil",
+                "stichwort": "false friends or psychological renewal"
+              },
+              {
+                "land": "Indonesia",
+                "stichwort": "future partner or an enemy"
+              },
+              {
+                "land": "Germany",
+                "stichwort": "hidden fear or upcoming change"
+              },
+              {
+                "land": "Turkey",
+                "stichwort": "hidden enemy"
+              }
+            ]
+          },
+          {
             "bild": "Teeth falling out",
             "zeilen": [
               {
