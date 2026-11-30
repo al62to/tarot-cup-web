@@ -1,0 +1,184 @@
+{
+ "metaTitel": "Significado de los sueños: símbolos comunes | Tarot Cup",
+ "metaBeschreibung": "Significado de los sueños según la tradición: qué significa soñar con serpientes, dientes que se caen o agua, y cómo Tarot Cup interpreta tu sueño.",
+ "titel": "Significado de los sueños",
+ "vorspann": "En la interpretación de los sueños lees las imágenes de tu sueño tal como lo hacen los antiguos libros de sueños y la tradición popular. Aquí se explica el origen de esta costumbre, cómo relatas tu sueño con tus propias palabras en Tarot Cup y qué significan 16 símbolos comunes.",
+ "ogTitel": "Significado de los sueños: símbolos comunes",
+ "brotkrume": "Significado de los sueños",
+ "inhaltTitel": "Contenido",
+ "uebersichtLink": "Significado de los sueños",
+ "abschnitte": [
+  {
+   "kennung": "was-ist-traumdeutung",
+   "titel": "¿Qué es la interpretación de los sueños y desde cuándo existe?",
+   "absaetze": [
+    "La interpretación de los sueños consiste en leer las imágenes de un sueño y preguntarse qué podrían significar para la propia vida. Una serpiente, una caída, una casa: para muchas de estas imágenes, los libros de sueños han recopilado durante siglos cómo se entienden.",
+    "Esta costumbre es muy antigua. Sus huellas se remontan a Mesopotamia y al antiguo Egipto. En el siglo II, Artemidoro de Daldis escribió el libro de sueños griego más antiguo que se conserva, y en el mundo islámico se hicieron famosos los libros de sueños bajo el nombre del sabio Ibn Sirin. A finales de 1899 apareció «La interpretación de los sueños» de Sigmund Freud, obra con la cual también la psicología se dedicó a los sueños. Puedes leer más sobre esto en la [historia de la interpretación de los sueños](/es/historia-de-la-interpretacion-de-los-suenos/).",
+    "Ya con Artemidoro, el significado de una imagen depende de la persona que sueña: un mismo sueño podría significar cosas distintas para dos personas. Además, la psicología pregunta cómo te sentiste en el sueño. Por eso, una lectura no es una predicción fija; tómala como un motivo para pensar en lo que te ocupa en este momento."
+   ]
+  },
+  {
+   "kennung": "traum-deuten-mit-tarot-cup",
+   "art": "schritte",
+   "titel": "¿Cómo interpreta Tarot Cup tu sueño?",
+   "absaetze": [
+    "En la aplicación cuentas tu sueño tal como lo recuerdas. Tarot Cup conoce más de 400 símbolos de sueños, desde animales y lugares hasta colores y acciones, y lee cada uno de ellos como lo hace la tradición. Así funciona el proceso:"
+   ],
+   "schritte": [
+    {
+     "titel": "Contar el sueño con tus propias palabras",
+     "text": "Escribe lo que soñaste en el campo «Cuenta tu sueño». Unas pocas palabras son suficientes."
+    },
+    {
+     "titel": "Revisar los símbolos encontrados",
+     "text": "Ya mientras escribes, la aplicación reconoce los símbolos en tu texto y los muestra debajo del campo. Si uno no encaja, lo quitas con un toque. Si falta alguno, lo encuentras en «Todos los símbolos»."
+    },
+    {
+     "titel": "Elegir la emoción",
+     "text": "¿Cómo te sentiste en el sueño? A menudo, la aplicación ya ha preseleccionado la emoción a partir de tus palabras. Puedes cambiarla en cualquier momento."
+    },
+    {
+     "titel": "Elegir un área de la vida",
+     "text": "En «¿En qué debe fijarse la lectura?» puedes elegir un área de tu vida, como «Para el amor» o «Para el trabajo». Luego, la lectura se enfoca en eso."
+    },
+    {
+     "titel": "Ver la lectura",
+     "text": "Toca en «Interpretar el sueño». La lectura relata lo que la tradición dice sobre tus símbolos y al final te da un consejo. Puedes agregar una nota y conservar la lectura con «Guardar en el historial»."
+    }
+   ],
+   "nachsatz": "El reconocimiento de los símbolos y la lectura según la tradición se procesan en tu celular, incluso sin conexión. Solo si usas la lectura automática y has dado tu consentimiento, el sueño que escribes para ello se envía cifrado al servidor en Alemania y de ahí a un proveedor de servicios; hay más información al respecto en [Preguntas](/es/preguntas/)."
+  },
+  {
+   "kennung": "haeufige-traumsymbole",
+   "art": "symbole",
+   "titel": "¿Qué significan los símbolos de sueños comunes?",
+   "absaetze": [
+    "Las personas buscan estas 16 imágenes con mucha frecuencia. Las frases resumen brevemente cómo las leen los antiguos libros de sueños y la tradición popular. Lo que podría significar tu propio sueño depende de lo que pasó en él y de cómo te sentiste en el sueño."
+   ],
+   "symbole": [
+    {
+     "id": "tr_schlange",
+     "text": "La tradición suele ver en una serpiente a un oponente oculto. A quien la vence en el sueño, la antigua lectura le augura una victoria sobre este oponente."
+    },
+    {
+     "id": "tr_zaehne",
+     "text": "Artemidoro comparaba los dientes con las personas de una casa. Si se caen, la tradición ve en ello una preocupación por la familia o un punto de inflexión."
+    },
+    {
+     "id": "tr_fallen",
+     "text": "Caer se considera una imagen de un giro repentino o de la sensación de perder el equilibrio."
+    },
+    {
+     "id": "tr_verfolgt",
+     "text": "Hoy en día, una persecución en el sueño se lee a menudo como una forma de evadir una tarea o una emoción. Los antiguos libros de sueños ven en escapar de una persecución la protección ante un peligro."
+    },
+    {
+     "id": "tr_tod",
+     "text": "Los viejos libros de sueños leen la muerte de una persona en el sueño como un cambio, por ejemplo, como un viaje o una nueva etapa de la vida."
+    },
+    {
+     "id": "tr_verstorbene",
+     "text": "Un encuentro con familiares fallecidos se considera una imagen de conexión. Ya Artemidoro y los libros de sueños islámicos se fijaban en si la persona fallecida te da algo; esto se toma como una buena señal."
+    },
+    {
+     "id": "tr_ex",
+     "text": "Una expareja en el sueño suele representar algo pendiente: un anhelo o una pregunta que aún sigue abierta."
+    },
+    {
+     "id": "tr_hochzeit",
+     "text": "Una boda o un compromiso se considera un punto de inflexión. Algo nuevo comienza y trae consigo responsabilidades."
+    },
+    {
+     "id": "tr_schwangerschaft",
+     "text": "La tradición ve en un embarazo algo que crece dentro de ti, un plan o una esperanza que pronto será visible."
+    },
+    {
+     "id": "tr_baby",
+     "text": "Un bebé representa un comienzo delicado que necesita cuidado, a veces también un nuevo esfuerzo."
+    },
+    {
+     "id": "tr_hund",
+     "text": "El perro representa lealtad y protección. Un perro que muerde apunta, según la tradición, a una pelea con alguien de tu entorno."
+    },
+    {
+     "id": "tr_katze",
+     "text": "Los antiguos libros de sueños ven a menudo en el gato astucia o un oponente secreto. Un gato tranquilo se considera, en cambio, una señal de una época pacífica."
+    },
+    {
+     "id": "tr_wasser",
+     "text": "El agua clara se considera una señal de alegría y días buenos, mientras que el agua turbia apunta a penas."
+    },
+    {
+     "id": "tr_fliegen",
+     "text": "En el vuelo, la tradición ve libertad, un viaje o el deseo de ascender."
+    },
+    {
+     "id": "tr_geld",
+     "text": "El dinero encontrado se considera en los viejos libros de sueños como una coincidencia afortunada, a menudo después de una época de pequeñas preocupaciones."
+    },
+    {
+     "id": "tr_haus",
+     "text": "La casa te representa a ti y a tu vida. En los antiguos libros de sueños, a menudo representa también a la familia que vive en ella."
+    }
+   ],
+   "nachsatz": "El resto de los más de 400 símbolos se encuentra en la aplicación, cada uno con su lectura de la tradición y con formas secundarias como «perro negro» o «cachorro»."
+  },
+  {
+   "kennung": "haeufige-fragen",
+   "art": "fragen",
+   "titel": "Preguntas frecuentes sobre el significado de los sueños",
+   "fragen": [
+    {
+     "frage": "¿Tienen los sueños un significado fijo?",
+     "antwort": [
+      "No. Los libros de sueños dan para cada imagen una lectura tradicional, pero la forma en que encaja contigo depende de ti y de tu sueño. Por eso Tarot Cup pregunta por tu emoción y por el área de tu vida."
+     ]
+    },
+    {
+     "frage": "¿Predice un sueño el futuro?",
+     "antwort": [
+      "No hay evidencia de eso. En la tradición, los sueños a menudo se consideraban indicios de lo que venía, y la lectura en la aplicación relata lo que dicen los libros de sueños al respecto."
+     ]
+    },
+    {
+     "frage": "¿Por qué sueño siempre lo mismo?",
+     "antwort": [
+      "Los sueños recurrentes tratan a menudo de algo que te ocupa desde hace tiempo, por ejemplo, una preocupación o una pregunta abierta. Escríbelos cuando te despiertes; después de unas semanas verás qué es lo que se repite. La mejor manera de lograrlo se explica en [Cómo recordar los sueños](/es/como-recordar-los-suenos/)."
+     ]
+    },
+    {
+     "frage": "¿Tengo que recordar todo el sueño?",
+     "antwort": [
+      "No. Para una lectura en Tarot Cup es suficiente un símbolo que recuerdes, como un animal o un lugar, y la emoción con la que te despertaste. Cuanto más escribas, más símbolos encontrará la aplicación en tu texto, y hasta cinco de ellos se incluyen en la lectura."
+     ]
+    }
+   ]
+  },
+  {
+   "kennung": "traum-deuten-in-der-app",
+   "art": "app",
+   "knopf": true,
+   "titel": "Interpretar tu sueño con Tarot Cup",
+   "absaetze": [
+    "Tarot Cup es una aplicación para Android en alemán, turco y otros diez idiomas. Además de la interpretación de los sueños, allí puedes tirar las cartas del tarot y leer la borra del café."
+   ]
+  }
+ ],
+ "howto": {
+  "name": "Interpretar un sueño en Tarot Cup",
+  "beschreibung": "Así cuentas tu sueño con tus propias palabras y lees lo que la tradición dice sobre sus símbolos."
+ },
+ "tuerkischeBegriffe": [],
+ "suchbegriffe": {
+  "haupt": [
+   "significado de los sueños"
+  ],
+  "neben": [
+   "símbolos de sueños",
+   "soñar con serpientes",
+   "soñar con dientes que se caen",
+   "interpretar el sueño",
+   "app de significado de los sueños"
+  ]
+ }
+}

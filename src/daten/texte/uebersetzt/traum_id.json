@@ -1,0 +1,184 @@
+{
+ "metaTitel": "Arti mimpi: makna dari simbol-simbol umum | Tarot Cup",
+ "metaBeschreibung": "Tafsir mimpi berdasarkan tradisi: apa arti mimpi ular, gigi tanggal, air, dan simbol umum lainnya, serta cara Tarot Cup melihat arti mimpi kamu.",
+ "titel": "Arti mimpi",
+ "vorspann": "Dalam tafsir mimpi, kamu bisa membaca gambaran mimpimu seperti yang ada di buku tafsir mimpi kuno dan tradisi masyarakat. Di sini kamu bisa membaca dari mana asal tradisi ini, bagaimana kamu menceritakan mimpimu dengan kata-katamu sendiri di Tarot Cup, dan apa arti mimpi dari 16 simbol yang umum.",
+ "ogTitel": "Arti mimpi: simbol-simbol yang umum",
+ "brotkrume": "Arti mimpi",
+ "inhaltTitel": "Isi",
+ "uebersichtLink": "Ke arti mimpi",
+ "abschnitte": [
+  {
+   "kennung": "was-ist-traumdeutung",
+   "titel": "Apa itu arti mimpi dan sejak kapan tradisi ini ada?",
+   "absaetze": [
+    "Mencari arti mimpi berarti membaca gambaran dari sebuah mimpi dan bertanya apa maknanya untuk kehidupanmu. Ular, jatuh, rumah: untuk banyak gambaran semacam ini, buku tafsir mimpi kuno sudah mengumpulkan cara memahaminya selama berabad-abad.",
+    "Tradisi ini sangat tua. Jejaknya bisa ditelusuri kembali ke Mesopotamia dan Mesir kuno. Pada abad ke-2, Artemidor dari Daldis menulis buku tafsir mimpi kuno berbahasa Yunani yang paling tua dan masih ada sampai sekarang, dan di dunia Islam, buku tafsir mimpi kuno dikenal dengan nama ulama Ibnu Sirin. Pada akhir tahun 1899, Sigmund Freud menerbitkan “Die Traumdeutung”, buku yang membuat psikologi juga mulai memperhatikan mimpi.",
+    "Makna dari sebuah gambaran sudah bergantung pada orang yang bermimpi sejak zaman Artemidor: mimpi yang sama bisa berarti hal yang berbeda untuk dua orang. Psikologi juga bertanya tentang bagaimana perasaanmu di dalam mimpi itu. Oleh karena itu, sebuah bacaan bukan gambaran tetap tentang masa depan. Coba anggap ini sebagai kesempatan untuk memikirkan apa yang sedang kamu pikirkan saat ini."
+   ]
+  },
+  {
+   "kennung": "traum-deuten-mit-tarot-cup",
+   "art": "schritte",
+   "titel": "Bagaimana Tarot Cup melihat arti mimpi kamu?",
+   "absaetze": [
+    "Di dalam aplikasi, kamu menceritakan mimpimu sesuai dengan apa yang kamu ingat. Tarot Cup mengenal lebih dari 400 simbol mimpi, mulai dari hewan dan tempat hingga warna dan tindakan, serta membaca setiap simbol seperti yang ada dalam tradisi. Begini cara kerjanya:"
+   ],
+   "schritte": [
+    {
+     "titel": "Menceritakan mimpi dengan kata-kata sendiri",
+     "text": "Tulis apa yang kamu impikan di kolom “Ceritakan mimpimu”. Beberapa kata saja sudah cukup."
+    },
+    {
+     "titel": "Memeriksa simbol yang dikenali",
+     "text": "Saat kamu mengetik, aplikasi langsung mengenali simbol-simbol dalam teksmu dan menampilkannya di bawah kolom. Jika ada yang tidak pas, kamu bisa menghapusnya dengan satu ketukan. Jika ada yang kurang, kamu bisa mencarinya di bagian “Semua simbol”."
+    },
+    {
+     "titel": "Memilih suasana hati",
+     "text": "Bagaimana perasaanmu di dalam mimpi itu? Sering kali, aplikasi sudah memilihkan perasaannya dari kata-katamu. Kamu bisa mengubahnya kapan saja."
+    },
+    {
+     "titel": "Memilih bidang kehidupan",
+     "text": "Di bawah “Tafsir sebaiknya berfokus pada apa?”, kamu bisa memilih bidang kehidupan, misalnya “Untuk cinta” atau “Untuk pekerjaan”. Bacaan tersebut lalu akan menyesuaikan dengan pilihanmu."
+    },
+    {
+     "titel": "Membaca tafsir mimpi",
+     "text": "Ketuk “Lihat arti mimpi”. Bacaan ini menceritakan apa yang dikatakan tradisi tentang simbol-simbolmu, lalu memberi kamu saran di bagian akhir. Kamu bisa menambahkan catatan dan menyimpan bacaan tersebut dengan “Simpan di Riwayat”."
+    }
+   ],
+   "nachsatz": "Proses mengenali simbol dan membaca berdasarkan tradisi ini berjalan langsung di ponselmu, bahkan tanpa koneksi internet. Hanya jika kamu menggunakan pembacaan otomatis dan sudah memberikan izin, mimpi yang kamu tulis untuk itu akan dikirim secara terenkripsi ke server di Jerman dan dari sana ke penyedia layanan, baca selengkapnya di [Pertanyaan](/id/pertanyaan/)."
+  },
+  {
+   "kennung": "haeufige-traumsymbole",
+   "art": "symbole",
+   "titel": "Apa arti mimpi dari simbol-simbol yang umum?",
+   "absaetze": [
+    "Orang-orang sangat sering mencari arti dari 16 gambaran ini. Kalimat-kalimat berikut merangkum secara singkat bagaimana buku tafsir mimpi kuno dan tradisi masyarakat membacanya. Makna mimpimu sendiri bisa bergantung pada apa yang terjadi di dalamnya dan bagaimana perasaanmu di dalam mimpi itu."
+   ],
+   "symbole": [
+    {
+     "id": "tr_schlange",
+     "text": "Tradisi biasanya melihat ular sebagai lawan yang tersembunyi. Bagi orang yang mengalahkannya dalam mimpi, tafsir lama memberikan harapan akan kemenangan atas lawan ini."
+    },
+    {
+     "id": "tr_zaehne",
+     "text": "Artemidor membandingkan gigi dengan penghuni sebuah rumah. Kalau gigi tanggal dalam mimpi, tradisi membacanya sebagai kekhawatiran tentang keluarga atau perubahan besar."
+    },
+    {
+     "id": "tr_fallen",
+     "text": "Jatuh dianggap sebagai gambaran untuk perubahan yang tiba-tiba atau perasaan kehilangan kendali."
+    },
+    {
+     "id": "tr_verfolgt",
+     "text": "Saat ini, dikejar di dalam mimpi sering dibaca sebagai upaya menghindari tugas atau perasaan tertentu. Buku tafsir mimpi kuno melihat pelarian dari kejaran yang berhasil sebagai perlindungan dari bahaya."
+    },
+    {
+     "id": "tr_tod",
+     "text": "Buku tafsir mimpi kuno membaca kematian seseorang di dalam mimpi sebagai sebuah peralihan, misalnya seperti perjalanan atau babak baru dalam hidup."
+    },
+    {
+     "id": "tr_verstorbene",
+     "text": "Bertemu dengan orang yang sudah meninggal dianggap sebagai gambaran ikatan batin. Artemidor dan buku tafsir mimpi Islam sudah memperhatikan apakah orang itu memberimu sesuatu. Itu dianggap sebagai pertanda baik."
+    },
+    {
+     "id": "tr_ex",
+     "text": "Mantan kekasih di dalam mimpi biasanya melambangkan sesuatu yang belum selesai: sebuah kerinduan atau pertanyaan yang belum terjawab."
+    },
+    {
+     "id": "tr_hochzeit",
+     "text": "Pernikahan dianggap sebagai titik balik. Sesuatu yang baru sedang dimulai, dan ini membawa tanggung jawab."
+    },
+    {
+     "id": "tr_schwangerschaft",
+     "text": "Tradisi melihat kehamilan sebagai sesuatu yang sedang tumbuh di dalam dirimu, sebuah rencana atau harapan yang akan segera terlihat."
+    },
+    {
+     "id": "tr_baby",
+     "text": "Bayi melambangkan awal yang lembut dan butuh perhatian, terkadang juga berarti usaha yang baru."
+    },
+    {
+     "id": "tr_hund",
+     "text": "Anjing melambangkan kesetiaan dan perlindungan. Anjing menggigit, menurut tradisi, mengarah pada perselisihan dengan seseorang dari lingkungan sekitarmu."
+    },
+    {
+     "id": "tr_katze",
+     "text": "Buku tafsir mimpi kuno sering melihat kucing sebagai tipu daya atau lawan yang diam-diam. Sebaliknya, kucing yang tenang dianggap sebagai tanda untuk masa yang damai."
+    },
+    {
+     "id": "tr_wasser",
+     "text": "Air yang jernih dianggap sebagai pertanda untuk kegembiraan dan hari-hari yang baik, sedangkan air keruh berarti kesedihan."
+    },
+    {
+     "id": "tr_fliegen",
+     "text": "Tradisi melihat terbang sebagai kebebasan, perjalanan, atau keinginan untuk mencapai posisi yang lebih tinggi."
+    },
+    {
+     "id": "tr_geld",
+     "text": "Dalam buku tafsir mimpi kuno, menemukan uang dianggap sebagai kebetulan yang membahagiakan, sering kali setelah melewati masa-masa penuh kekhawatiran kecil."
+    },
+    {
+     "id": "tr_haus",
+     "text": "Rumah melambangkan dirimu sendiri dan kehidupanmu. Dalam buku tafsir mimpi kuno, ini sering juga berarti keluarga yang tinggal di dalamnya."
+    }
+   ],
+   "nachsatz": "Sisa dari total lebih dari 400 simbol ada di dalam aplikasi, masing-masing dengan pembacaannya dari tradisi dan bentuk tambahannya seperti “anjing hitam” atau “anak anjing”."
+  },
+  {
+   "kennung": "haeufige-fragen",
+   "art": "fragen",
+   "titel": "Pertanyaan umum tentang arti mimpi",
+   "fragen": [
+    {
+     "frage": "Apakah mimpi memiliki arti yang pasti?",
+     "antwort": [
+      "Tidak. Buku tafsir mimpi kuno memberikan bacaan tradisional untuk setiap gambaran, tetapi bagaimana hal itu cocok denganmu, tergantung pada dirimu dan mimpimu. Itulah sebabnya Tarot Cup menanyakan perasaanmu dan bidang kehidupanmu."
+     ]
+    },
+    {
+     "frage": "Apakah mimpi bisa memprediksi masa depan?",
+     "antwort": [
+      "Tidak ada bukti untuk hal ini. Dalam tradisi, mimpi sering dianggap sebagai petunjuk tentang apa yang akan datang, dan pembacaan di dalam aplikasi menceritakan apa yang dikatakan oleh buku tafsir mimpi kuno tentang hal tersebut."
+     ]
+    },
+    {
+     "frage": "Mengapa saya sering memimpikan hal yang sama?",
+     "antwort": [
+      "Mimpi yang berulang sering kali bercerita tentang sesuatu yang sudah lama menjadi pikiranmu, misalnya sebuah kekhawatiran atau pertanyaan yang belum terjawab. Coba tuliskan saat kamu bangun, setelah beberapa minggu kamu bisa melihat apa yang sering terulang."
+     ]
+    },
+    {
+     "frage": "Apakah saya harus mengingat seluruh mimpi tersebut?",
+     "antwort": [
+      "Tidak. Untuk sebuah bacaan di Tarot Cup, satu simbol yang kamu ingat sudah cukup, misalnya hewan atau tempat, dan perasaan yang kamu rasakan saat terbangun. Semakin banyak yang kamu tulis, semakin banyak simbol yang ditemukan aplikasi di teksmu, dan hingga lima di antaranya akan dimasukkan ke dalam bacaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kennung": "traum-deuten-in-der-app",
+   "art": "app",
+   "knopf": true,
+   "titel": "Melihat arti mimpi dengan Tarot Cup",
+   "absaetze": [
+    "Tarot Cup adalah sebuah aplikasi Android dalam bahasa Jerman, bahasa Turki, dan sepuluh bahasa lainnya. Selain melihat arti mimpi, kamu juga bisa membuat bentangan kartu Tarot dan membaca ampas kopi di dalamnya."
+   ]
+  }
+ ],
+ "howto": {
+  "name": "Melihat arti mimpi di Tarot Cup",
+  "beschreibung": "Begini cara kamu menceritakan mimpimu dengan kata-katamu sendiri dan membaca apa yang dikatakan tradisi tentang simbol-simbolnya."
+ },
+ "tuerkischeBegriffe": [],
+ "suchbegriffe": {
+  "haupt": [
+   "arti mimpi"
+  ],
+  "neben": [
+   "simbol mimpi",
+   "arti mimpi ular",
+   "arti mimpi gigi tanggal",
+   "tafsir mimpi",
+   "aplikasi arti mimpi"
+  ]
+ }
+}

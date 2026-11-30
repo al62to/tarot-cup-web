@@ -1,0 +1,184 @@
+{
+ "metaTitel": "Tumačenje snova: što znače česti simboli | Tarot Cup",
+ "metaBeschreibung": "Tumačenje snova prema narodnoj predaji: što znače zmija, ispadanje zuba, voda i drugi česti simboli u snovima te kako Tarot Cup tumači tvoj san.",
+ "titel": "Tumačenje snova",
+ "vorspann": "Kod tumačenja snova slike iz snova tumačiš onako kako to čine stare sanjarice i narodna predaja. Ovdje možeš pročitati odakle potječe taj običaj, kako svoj san u aplikaciji Tarot Cup ispričati vlastitim riječima i što znači 16 čestih simbola.",
+ "ogTitel": "Tumačenje snova: česti simboli",
+ "brotkrume": "Tumačenje snova",
+ "inhaltTitel": "Sadržaj",
+ "uebersichtLink": "Na tumačenje snova",
+ "abschnitte": [
+  {
+   "kennung": "was-ist-traumdeutung",
+   "titel": "Što je tumačenje snova i koliko je staro?",
+   "absaetze": [
+    "Tumačenje snova znači čitati slike iz sna i pitati se što bi mogle značiti za vlastiti život. Zmija, pad, kuća: za mnoge takve slike sanjarice su stoljećima prikupljale načine kako ih razumjeti.",
+    "Taj je običaj prastar. Njegovi tragovi sežu sve do Mezopotamije i starog Egipta. U 2. stoljeću Artemidor iz Daldija napisao je najstariju sačuvanu grčku sanjaricu, a u islamskom su svijetu sanjarice postale poznate pod imenom učenjaka Ibn Sirina. Krajem 1899. godine objavljeno je djelo Sigmunda Freuda „Tumačenje snova“, kojim se i psihologija posvetila snovima.",
+    "Što neka slika znači, već je kod Artemidora ovisilo o osobi koja sanja: isti san za dvoje ljudi može značiti različite stvari. Psihologija se pritom pita kako si se osjećao u snu. Zato tumačenje nije čvrsto predviđanje; uzmi ga kao poticaj za razmišljanje o onome što te trenutačno zaokuplja."
+   ]
+  },
+  {
+   "kennung": "traum-deuten-mit-tarot-cup",
+   "art": "schritte",
+   "titel": "Kako Tarot Cup tumači tvoj san?",
+   "absaetze": [
+    "U aplikaciji ispričaš svoj san onako kako ga se sjećaš. Tarot Cup poznaje više od 400 simbola u snovima, od životinja i mjesta do boja i radnji, te svaki tumači onako kako to čini predaja. Evo kako to izgleda:"
+   ],
+   "schritte": [
+    {
+     "titel": "Ispričaj san vlastitim riječima",
+     "text": "U polje „Ispričaj svoj san“ upiši što si sanjao. Dovoljno je nekoliko riječi."
+    },
+    {
+     "titel": "Provjeri prepoznate simbole",
+     "text": "Već tijekom tipkanja aplikacija prepoznaje simbole u tvom tekstu i prikazuje ih ispod polja. Ako neki ne odgovara, uklanjaš ga jednim dodirom. Ako neki nedostaje, možeš ga pronaći pod „Svi simboli“."
+    },
+    {
+     "titel": "Odaberi osjećaj",
+     "text": "Kako si se osjećao u snu? Aplikacija često unaprijed odabere osjećaj iz tvojih riječi. Možeš ga promijeniti u bilo kojem trenutku."
+    },
+    {
+     "titel": "Odaberi područje života",
+     "text": "Pod „Na što se tumačenje treba usmjeriti?“ možeš odabrati područje života, primjerice „U ljubavi“ ili „Na poslu“. Tumačenje se zatim usmjerava prema tome."
+    },
+    {
+     "titel": "Pročitaj tumačenje",
+     "text": "Dodirni „Protumači san“. Tumačenje govori što predaja kaže o tvojim simbolima i na kraju ti nudi savjet. Možeš dodati bilješku i sačuvati tumačenje pritiskom na „Spremi u povijest“."
+    }
+   ],
+   "nachsatz": "Prepoznavanje simbola i tumačenje prema predaji odvijaju se na tvom telefonu, čak i bez internetske veze. Samo ako upotrebljavaš automatsko tumačenje i na to pristaneš, san koji zapišeš šalje se šifriran na poslužitelj u Njemačkoj i odande pružatelju usluga; više o tome pročitaj pod [Česta pitanja](/hr/pitanja/)."
+  },
+  {
+   "kennung": "haeufige-traumsymbole",
+   "art": "symbole",
+   "titel": "Što znače česti simboli u snovima?",
+   "absaetze": [
+    "Ovih 16 slika ljudi osobito često traže u sanjaricama. Rečenice ukratko prenose kako ih tumače stare sanjarice i narodna predaja. Kako se tvoj vlastiti san može razumjeti, ovisi o tome što se u njemu dogodilo i kako si se u snu osjećao."
+   ],
+   "symbole": [
+    {
+     "id": "tr_schlange",
+     "text": "Predaja u njoj uglavnom vidi prikrivenog protivnika. Onome tko je u snu svlada, staro tumačenje nagovještava pobjedu nad tim suparnikom."
+    },
+    {
+     "id": "tr_zaehne",
+     "text": "Artemidor je zube uspoređivao s ukućanima. Ako ispadaju, predaja u tome vidi brigu za obitelj ili prekretnicu."
+    },
+    {
+     "id": "tr_fallen",
+     "text": "Pad se smatra slikom naglog preokreta ili osjećaja da gubiš oslonac."
+    },
+    {
+     "id": "tr_verfolgt",
+     "text": "Danas se bježanje u snu često tumači kao izbjegavanje nekog zadatka ili osjećaja. Stare sanjarice u uspješnom bijegu vide zaštitu od opasnosti."
+    },
+    {
+     "id": "tr_tod",
+     "text": "Stare sanjarice smrt u snu tumače kao promjenu, primjerice kao putovanje ili novo životno razdoblje."
+    },
+    {
+     "id": "tr_verstorbene",
+     "text": "Susret s preminulima smatra se slikom povezanosti. Još su Artemidor i islamske sanjarice pazili na to daje li ti preminula osoba nešto, što se smatra dobrim znakom."
+    },
+    {
+     "id": "tr_ex",
+     "text": "Bivši partner u snu uglavnom predstavlja nešto neriješeno: čežnju ili pitanje koje je još otvoreno."
+    },
+    {
+     "id": "tr_hochzeit",
+     "text": "Vjenčanje se smatra prekretnicom. Nešto novo započinje i sa sobom donosi odgovornost."
+    },
+    {
+     "id": "tr_schwangerschaft",
+     "text": "Predaja u tome vidi nešto što u tebi raste, plan ili nadu koja će uskoro postati vidljiva."
+    },
+    {
+     "id": "tr_baby",
+     "text": "Beba predstavlja nježan početak koji traži njegu, a ponekad i novi trud."
+    },
+    {
+     "id": "tr_hund",
+     "text": "Pas predstavlja vjernost i zaštitu. Pas koji grize prema predaji upućuje na svađu s nekim iz tvog okruženja."
+    },
+    {
+     "id": "tr_katze",
+     "text": "Stare sanjarice u mački često vide lukavost ili potajnog protivnika. Mirna mačka, naprotiv, smatra se znakom mirnog razdoblja."
+    },
+    {
+     "id": "tr_wasser",
+     "text": "Bistra voda smatra se znakom radosti i dobrih dana, a mutna voda znakom tuge."
+    },
+    {
+     "id": "tr_fliegen",
+     "text": "U letenju predaja vidi slobodu, putovanje ili želju za napretkom."
+    },
+    {
+     "id": "tr_geld",
+     "text": "Pronađeni novac u starim se sanjaricama smatra sretnim stjecajem okolnosti, često nakon razdoblja manjih briga."
+    },
+    {
+     "id": "tr_haus",
+     "text": "Kuća predstavlja tebe i tvoj život. U starim sanjaricama često predstavlja i obitelj koja u njoj živi."
+    }
+   ],
+   "nachsatz": "Ostali simboli, kojih je ukupno više od 400, nalaze se u aplikaciji, svaki sa svojim tumačenjem iz predaje i s podvarijantama poput „crni pas“ ili „štene“."
+  },
+  {
+   "kennung": "haeufige-fragen",
+   "art": "fragen",
+   "titel": "Česta pitanja o tumačenju snova",
+   "fragen": [
+    {
+     "frage": "Imaju li snovi fiksno značenje?",
+     "antwort": [
+      "Nemaju. Sanjarice za svaku sliku navode tradicionalno tumačenje, no kako se ono odnosi na tebe, ovisi o tebi i tvom snu. Zato Tarot Cup pita za tvoj osjećaj i područje života."
+     ]
+    },
+    {
+     "frage": "Predviđa li san budućnost?",
+     "antwort": [
+      "Za to nema dokaza. U predaji su se snovi često smatrali znakovima onoga što dolazi, a tumačenje u aplikaciji prenosi što o tome govore sanjarice."
+     ]
+    },
+    {
+     "frage": "Zašto stalno sanjam isto?",
+     "antwort": [
+      "Snovi koji se ponavljaju često govore o nečemu što te duže zaokuplja, primjerice o nekoj brizi ili otvorenom pitanju. Zapiši ih čim se probudiš; nakon nekoliko tjedana vidjet ćeš što se ponavlja."
+     ]
+    },
+    {
+     "frage": "Moram li se sjećati cijelog sna?",
+     "antwort": [
+      "Ne moraš. Za tumačenje u aplikaciji Tarot Cup dovoljan je jedan simbol kojeg se sjećaš, primjerice životinja ili mjesto, te osjećaj s kojim si se probudio. Što više zapišeš, to više simbola aplikacija pronalazi u tvom tekstu, a do pet njih ulazi u tumačenje."
+     ]
+    }
+   ]
+  },
+  {
+   "kennung": "traum-deuten-in-der-app",
+   "art": "app",
+   "knopf": true,
+   "titel": "Protumači svoj san uz Tarot Cup",
+   "absaetze": [
+    "Tarot Cup je aplikacija za Android na njemačkom, turskom i još deset jezika. Osim tumačenja snova, u njoj možeš otvarati tarot i gledati u šalicu."
+   ]
+  }
+ ],
+ "howto": {
+  "name": "Tumačenje sna u aplikaciji Tarot Cup",
+  "beschreibung": "Ovako možeš ispričati svoj san vlastitim riječima i pročitati što predaja kaže o njegovim simbolima."
+ },
+ "tuerkischeBegriffe": [],
+ "suchbegriffe": {
+  "haupt": [
+   "tumačenje snova"
+  ],
+  "neben": [
+   "sanjarica",
+   "sanjati zmiju",
+   "sanjati ispadanje zuba",
+   "protumači san",
+   "aplikacija za tumačenje snova"
+  ]
+ }
+}

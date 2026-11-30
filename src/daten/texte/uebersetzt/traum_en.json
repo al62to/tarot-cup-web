@@ -1,0 +1,184 @@
+{
+ "metaTitel": "Dream Interpretation: Common Dream Meanings | Tarot Cup",
+ "metaBeschreibung": "Traditional dream interpretation: what snakes, falling teeth, water, and other common symbols mean, and how Tarot Cup interprets your dream.",
+ "titel": "Dream interpretation",
+ "vorspann": "With dream interpretation, you read the images in your dream the way old dream books and folklore do. Here you will find where the tradition comes from, how to describe your dream in Tarot Cup in your own words, and what 16 common symbols mean.",
+ "ogTitel": "Dream Interpretation: Common Symbols",
+ "brotkrume": "Dream interpretation",
+ "inhaltTitel": "Contents",
+ "uebersichtLink": "Dream interpretation guide",
+ "abschnitte": [
+  {
+   "kennung": "was-ist-traumdeutung",
+   "titel": "What is dream interpretation, and how old is it?",
+   "absaetze": [
+    "Dream interpretation means reading the images of a dream and asking what they could mean for your own life. A snake, a fall, a house: for many such images, dream books have recorded ways to understand them over centuries.",
+    "The custom is very old. Its traces go back to Mesopotamia and ancient Egypt. In the 2nd century, Artemidorus of Daldis wrote the oldest surviving Greek dream book, and in the Islamic world, dream books became famous under the name of the scholar Ibn Sirin. At the end of 1899, Sigmund Freud’s “The Interpretation of Dreams” appeared, bringing dreams into psychology as well. Read more in the [history of dream interpretation](/en/history-of-dream-interpretation/).",
+    "As early as Artemidorus, the meaning of an image was said to depend on the dreamer: the same dream could mean different things for two people. Psychology also asks how the dream felt to you. Therefore, an interpretation is not a fixed prediction; take it as an occasion to reflect on what is currently on your mind."
+   ]
+  },
+  {
+   "kennung": "traum-deuten-mit-tarot-cup",
+   "art": "schritte",
+   "titel": "How does Tarot Cup interpret your dream?",
+   "absaetze": [
+    "In the app, you describe your dream the way you remember it. Tarot Cup recognizes over 400 dream symbols, from animals and places to colors and actions, and reads each one according to tradition. This is how it works:"
+   ],
+   "schritte": [
+    {
+     "titel": "Describe the dream in your own words",
+     "text": "Type what you dreamed into the “Describe your dream” field. A few words are enough."
+    },
+    {
+     "titel": "Review identified symbols",
+     "text": "As you type, the app recognizes the symbols in your text and displays them below the field. If one does not fit, remove it with a tap. If one is missing, you can find it under “All symbols”."
+    },
+    {
+     "titel": "Choose a feeling",
+     "text": "How did the dream feel? Often the app has already preselected the feeling from your words. You can change it at any time."
+    },
+    {
+     "titel": "Choose an area of life",
+     "text": "Under “What should the reading focus on?”, you can choose an area of life, such as “For love” or “For work”. The interpretation then focuses on it."
+    },
+    {
+     "titel": "Read the interpretation",
+     "text": "Tap on “Interpret dream”. The reading explains what tradition says about your symbols and offers some advice at the end. You can add a note and keep the reading with “Save to History”."
+    }
+   ],
+   "nachsatz": "Symbol recognition and traditional interpretations run directly on your phone, even without an internet connection. Only if you use the automated interpretation and have given consent is the dream you write down sent encrypted to the server in Germany, and from there to a service provider; read more under [FAQ](/en/faq/)."
+  },
+  {
+   "kennung": "haeufige-traumsymbole",
+   "art": "symbole",
+   "titel": "What do common dream symbols mean?",
+   "absaetze": [
+    "People look up these 16 images especially often. The sentences briefly summarize how old dream books and folklore read them. What your own dream might mean depends on what happened in it and how you felt during the dream."
+   ],
+   "symbole": [
+    {
+     "id": "tr_schlange",
+     "text": "Tradition usually sees it as a hidden opponent. If you defeat it in the dream, old interpretations promise victory over that adversary."
+    },
+    {
+     "id": "tr_zaehne",
+     "text": "Artemidorus compared teeth to the members of a household. When they fall out, tradition reads it as concern for family or a turning point."
+    },
+    {
+     "id": "tr_fallen",
+     "text": "A fall is seen as an image of a sudden change or the feeling of losing your footing."
+    },
+    {
+     "id": "tr_verfolgt",
+     "text": "Today, fleeing in a dream is often understood as evading a task or a feeling. Old dream books view a successful escape as protection from danger."
+    },
+    {
+     "id": "tr_tod",
+     "text": "Old dream books interpret death in a dream as a change, such as a journey or a new chapter in life."
+    },
+    {
+     "id": "tr_verstorbene",
+     "text": "An encounter with the deceased is considered an image of connection. Artemidorus and Islamic dream books already noted whether the deceased person gave you something; that is seen as a good sign."
+    },
+    {
+     "id": "tr_ex",
+     "text": "An ex in a dream usually stands for unfinished business: a longing or an open question."
+    },
+    {
+     "id": "tr_hochzeit",
+     "text": "A wedding is considered a turning point. Something new begins, and it brings responsibility."
+    },
+    {
+     "id": "tr_schwangerschaft",
+     "text": "Tradition sees this as something growing inside you, a plan or a hope that will soon become visible."
+    },
+    {
+     "id": "tr_baby",
+     "text": "A baby stands for a delicate beginning that needs care, sometimes also for new effort."
+    },
+    {
+     "id": "tr_hund",
+     "text": "The dog stands for loyalty and protection. According to tradition, a biting dog points to a dispute with someone around you."
+    },
+    {
+     "id": "tr_katze",
+     "text": "Old dream books often see cunning or a secret opponent in the cat. A calm cat, on the other hand, is considered a sign of a peaceful period."
+    },
+    {
+     "id": "tr_wasser",
+     "text": "Clear water is considered a sign of joy and good days, cloudy water of sorrow."
+    },
+    {
+     "id": "tr_fliegen",
+     "text": "Tradition sees flying as a sign of freedom, a journey, or the desire to rise higher."
+    },
+    {
+     "id": "tr_geld",
+     "text": "Found money is viewed in old dream books as a fortunate turn of events, often after a period of minor worries."
+    },
+    {
+     "id": "tr_haus",
+     "text": "The house stands for yourself and your life. In old dream books, it often also stands for the family living in it."
+    }
+   ],
+   "nachsatz": "The rest of the more than 400 symbols can be found in the app, each with its traditional interpretation and variations such as “black dog” or “puppy”."
+  },
+  {
+   "kennung": "haeufige-fragen",
+   "art": "fragen",
+   "titel": "Frequently asked questions about dream interpretation",
+   "fragen": [
+    {
+     "frage": "Do dreams have a fixed meaning?",
+     "antwort": [
+      "No. Dream books provide a traditional reading for each image, but how it applies to you depends on you and your dream. That is why Tarot Cup asks about your feeling and the area of life."
+     ]
+    },
+    {
+     "frage": "Does a dream predict the future?",
+     "antwort": [
+      "There is no evidence for this. In folklore, dreams were often considered hints of what is to come, and the interpretation in the app explains what dream books say about them."
+     ]
+    },
+    {
+     "frage": "Why do I keep having the same dream?",
+     "antwort": [
+      "Recurring dreams often deal with something that has been on your mind for a while, such as a worry or an unresolved question. Write them down when you wake up; after a few weeks, you will see what repeats itself. Learn how to do this best in [how to remember dreams](/en/how-to-remember-dreams/)."
+     ]
+    },
+    {
+     "frage": "Do I need to remember the whole dream?",
+     "antwort": [
+      "No. For an interpretation in Tarot Cup, one symbol you remember, such as an animal or a place, and the feeling you woke up with are enough. The more you write down, the more symbols the app finds in your text, and up to five of them are used in the reading."
+     ]
+    }
+   ]
+  },
+  {
+   "kennung": "traum-deuten-in-der-app",
+   "art": "app",
+   "knopf": true,
+   "titel": "Interpret your dream with Tarot Cup",
+   "absaetze": [
+    "Tarot Cup is an app for Android in German, Turkish, and ten other languages. In addition to dream interpretation, you can read tarot and coffee grounds."
+   ]
+  }
+ ],
+ "howto": {
+  "name": "Interpret a dream in Tarot Cup",
+  "beschreibung": "Here is how to describe your dream in your own words and read what tradition says about its symbols."
+ },
+ "tuerkischeBegriffe": [],
+ "suchbegriffe": {
+  "haupt": [
+   "dream interpretation"
+  ],
+  "neben": [
+   "dream meaning",
+   "dreaming about snakes",
+   "dreaming about teeth falling out",
+   "interpret dream",
+   "dream interpretation app"
+  ]
+ }
+}

@@ -39,8 +39,10 @@ export const ADRESSEN = {
     bs: '/bs/gledanje-u-soljicu/', hr: '/hr/gledanje-u-salicu/', sr: '/sr/gledanje-u-solju/', ro: '/ro/ghicit-in-cafea/', pt: '/pt/leitura-da-borra-de-cafe/', fr: '/fr/lire-le-marc-de-cafe/', id: '/id/membaca-ampas-kopi/', hi: '/hi/coffee-reading/',
   },
   // Themenseite Traumdeutung (AP-WT2): Knoten für alle Traum-Seiten, wie Tarot und Kaffeesatz lesen. Die Adresse trägt
-  // den Hauptbegriff des Landes; weitere Sprachen kommen mit ihren Texten (src/daten/texte/traum.mjs).
-  traum: { de: '/traumdeutung/', tr: '/tr/ruya-tabirleri/' },
+  // den Hauptbegriff des Landes (Texte in src/daten/texte/traum.mjs).
+  traum: { de: '/traumdeutung/', tr: '/tr/ruya-tabirleri/', en: '/en/dream-interpretation/', es: '/es/significado-de-los-suenos/',
+    bs: '/bs/tumacenje-snova/', hr: '/hr/tumacenje-snova/', sr: '/sr/tumacenje-snova/', ro: '/ro/interpretarea-viselor/', pt: '/pt/significado-dos-sonhos/', fr: '/fr/interpretation-des-reves/', id: '/id/arti-mimpi/', hi: '/hi/dream-interpretation/',
+  },
   sogehts: { de: '/so-gehts/', tr: '/tr/nasil-kullanilir/', en: '/en/how-it-works/', es: '/es/como-funciona/',
     bs: '/bs/kako-funkcionise/', hr: '/hr/kako-funkcionira/', sr: '/sr/kako-funkcionise/', ro: '/ro/cum-functioneaza/', pt: '/pt/como-funciona/', fr: '/fr/comment-ca-marche/', id: '/id/cara-kerja/', hi: '/hi/how-it-works/',
   },

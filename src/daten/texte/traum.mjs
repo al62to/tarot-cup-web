@@ -1,7 +1,7 @@
 // Themenseite Traumdeutung (AP-WT2), Aufbau wie die Ratgeber Tarot und Kaffeesatz (src/components/Ratgeber.astro).
 // Deutsch geschrieben, Türkisch von Gemini Pro eigenständig aus dem Deutschen (Nachtrag PL 30.11.2026, 12:40;
-// deutung-unterlagen/arbeit/apwt2/wt2.py), muttersprachlich ungeprüft. Weitere Sprachen kommen nach
-// Alis Ja aus Halt 1; bis dahin gibt es die Seite nur in den Sprachen, die hier stehen (src/daten/seiten.mjs).
+// deutung-unterlagen/arbeit/apwt2/wt2.py), muttersprachlich ungeprüft. Die übrigen 10 Sprachen nach
+// Alis Ja aus Halt 1 (30.11.2026) über Gemini, siehe unten.
 // Abschnitt "symbole": je Symbol die Kennung aus der App (Name und Linienform aus src/daten/traum_symbole.json, erzeugt
 // mit tools/traumsymbole_holen.mjs) und ein eigener kurzer Satz, wie die Überlieferung das Bild liest. Bewusst nur ein
 // Teil der über 400 Symbole der App. Abschnitt "fragen": häufige Fragen, zugleich FAQPage.
@@ -319,3 +319,26 @@ export const traum = {
     },
   },
 };
+
+// Übrige Sprachen (AP-WT2, nach Alis Ja zu Halt 1): von Gemini geschrieben, durchgesehen und eingespielt mit
+// tools/texte_einspielen.mjs aus deutung-unterlagen/uebersetzung/<sprache>/website/traum_<sprache>.json (nicht von Hand).
+import traumEn from './uebersetzt/traum_en.json' with { type: 'json' };
+import traumEs from './uebersetzt/traum_es.json' with { type: 'json' };
+import traumBs from './uebersetzt/traum_bs.json' with { type: 'json' };
+import traumHr from './uebersetzt/traum_hr.json' with { type: 'json' };
+import traumSr from './uebersetzt/traum_sr.json' with { type: 'json' };
+import traumRo from './uebersetzt/traum_ro.json' with { type: 'json' };
+import traumPt from './uebersetzt/traum_pt.json' with { type: 'json' };
+import traumFr from './uebersetzt/traum_fr.json' with { type: 'json' };
+import traumId from './uebersetzt/traum_id.json' with { type: 'json' };
+import traumHi from './uebersetzt/traum_hi.json' with { type: 'json' };
+traum.en = traumEn;
+traum.es = traumEs;
+traum.bs = traumBs;
+traum.hr = traumHr;
+traum.sr = traumSr;
+traum.ro = traumRo;
+traum.pt = traumPt;
+traum.fr = traumFr;
+traum.id = traumId;
+traum.hi = traumHi;

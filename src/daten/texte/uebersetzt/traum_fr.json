@@ -1,0 +1,184 @@
+{
+ "metaTitel": "Interprétation des rêves : symboles fréquents | Tarot Cup",
+ "metaBeschreibung": "Interprétation des rêves selon la tradition : ce que signifient le serpent, les dents qui tombent ou l’eau, et comment Tarot Cup lit ton rêve.",
+ "titel": "Interprétation des rêves",
+ "vorspann": "Dans l’interprétation des rêves, tu lis les images de ton rêve comme le font les anciens recueils et la tradition populaire. Voici d’où vient cet usage, comment raconter ton rêve avec tes propres mots dans Tarot Cup et ce que signifient 16 symboles fréquents.",
+ "ogTitel": "Interprétation des rêves : symboles fréquents",
+ "brotkrume": "Interprétation des rêves",
+ "inhaltTitel": "Sommaire",
+ "uebersichtLink": "Interprétation des rêves",
+ "abschnitte": [
+  {
+   "kennung": "was-ist-traumdeutung",
+   "titel": "Qu’est-ce que l’interprétation des rêves et quelle est son histoire ?",
+   "absaetze": [
+    "L’interprétation des rêves consiste à lire les images d’un rêve et à s’interroger sur ce qu’elles pourraient signifier dans ta vie. Un serpent, une chute, une maison : au fil des siècles, les recueils de rêves ont consigné la signification attribuée à de nombreuses images de ce genre.",
+    "Cet usage est très ancien. Ses traces remontent jusqu’à la Mésopotamie et à l’Égypte ancienne. Au IIe siècle, Artémidore de Daldis a rédigé le plus ancien livre de rêves grec parvenu jusqu’à nous, et dans le monde islamique, les recueils de rêves se sont répandus sous le nom de l’érudit Ibn Sîrîn. À la fin de 1899 est paru l’ouvrage de Sigmund Freud, « L’Interprétation des rêves », avec lequel la psychologie s’est elle aussi tournée vers les rêves.",
+    "Dès Artémidore, le sens d’une image dépend de la personne qui rêve : le même rêve pourrait signifier des choses différentes pour deux personnes. La psychologie s’intéresse quant à elle à ce que tu as ressenti dans le rêve. Une interprétation ne constitue donc pas une prédiction immuable ; prends-la plutôt comme une occasion de réfléchir à ce qui t’occupe en ce moment."
+   ]
+  },
+  {
+   "kennung": "traum-deuten-mit-tarot-cup",
+   "art": "schritte",
+   "titel": "Comment Tarot Cup interprète-t-il ton rêve ?",
+   "absaetze": [
+    "Dans l’application, tu racontes ton rêve tel que tu t’en souviens. Tarot Cup connaît plus de 400 symboles de rêves, des animaux aux lieux en passant par les couleurs et les actions, et interprète chacun selon la tradition. Voici comment cela fonctionne :"
+   ],
+   "schritte": [
+    {
+     "titel": "Raconter ton rêve avec tes propres mots",
+     "text": "Écris ce dont tu as rêvé dans le champ « Raconte ton rêve ». Quelques mots suffisent."
+    },
+    {
+     "titel": "Vérifier les symboles trouvés",
+     "text": "Dès que tu tapes ton texte, l’application reconnaît les symboles et les affiche sous le champ. Si l’un d’eux ne convient pas, tu le retires d’un simple geste. S’il en manque un, tu le trouveras dans « Tous les symboles »."
+    },
+    {
+     "titel": "Choisir l’émotion",
+     "text": "Qu’as-tu ressenti dans ton rêve ? L’application présélectionne souvent l’émotion d’après tes mots. Tu peux la modifier à tout moment."
+    },
+    {
+     "titel": "Choisir un domaine de vie",
+     "text": "Sous « Sur quoi la lecture doit-elle porter ? », tu peux choisir un domaine précis, par exemple « En amour » ou « Au travail ». L’interprétation s’oriente alors sur ce domaine."
+    },
+    {
+     "titel": "Lire l’interprétation",
+     "text": "Appuie sur « Interpréter le rêve ». La lecture t’explique ce que la tradition dit de tes symboles et te donne un conseil pour finir. Tu peux ajouter une note et conserver l’interprétation avec « Enregistrer dans l’Historique »."
+    }
+   ],
+   "nachsatz": "La détection des symboles et l’interprétation traditionnelle se déroulent sur ton téléphone, même sans connexion. Le rêve que tu écris est envoyé de façon chiffrée au serveur en Allemagne, puis à un prestataire, uniquement si tu utilises l’interprétation automatique et que tu y as consenti ; plus d’informations sous [Questions](/fr/questions/)."
+  },
+  {
+   "kennung": "haeufige-traumsymbole",
+   "art": "symbole",
+   "titel": "Que signifient les symboles de rêves fréquents ?",
+   "absaetze": [
+    "Voici 16 images que l’on consulte particulièrement souvent. Ces phrases résument la façon dont les anciens recueils et la tradition populaire les interprètent. Le sens de ton propre rêve dépend de ce qu’il s’y est passé et de ce que tu as ressenti."
+   ],
+   "symbole": [
+    {
+     "id": "tr_schlange",
+     "text": "La tradition y voit le plus souvent un adversaire dissimulé. Si on le terrasse dans le rêve, l’ancienne interprétation promet une victoire sur cet adversaire."
+    },
+    {
+     "id": "tr_zaehne",
+     "text": "Artémidore comparait les dents aux personnes d’une maisonnée. Si elles tombent, la tradition y lit une inquiétude pour la famille ou une rupture."
+    },
+    {
+     "id": "tr_fallen",
+     "text": "Une chute est vue comme l’image d’un tournant soudain ou du sentiment de perdre pied."
+    },
+    {
+     "id": "tr_verfolgt",
+     "text": "On interprète souvent la fuite dans un rêve comme une façon d’esquiver une tâche ou une émotion. Les anciens recueils voient dans une fuite réussie une protection face au danger."
+    },
+    {
+     "id": "tr_tod",
+     "text": "Les anciens recueils lisent une mort dans un rêve comme un changement, par exemple comme un voyage ou une nouvelle étape de vie."
+    },
+    {
+     "id": "tr_verstorbene",
+     "text": "Une rencontre avec des défunts est perçue comme une image d’attachement. Dès Artémidore et dans les traités islamiques, on observe si la personne défunte te donne quelque chose ; cela passe pour un signe favorable."
+    },
+    {
+     "id": "tr_ex",
+     "text": "Un ex dans un rêve représente le plus souvent quelque chose d’inachevé : une nostalgie ou une question encore en suspens."
+    },
+    {
+     "id": "tr_hochzeit",
+     "text": "Un mariage est considéré comme un tournant. Quelque chose de neuf commence, et cela s’accompagne de responsabilités."
+    },
+    {
+     "id": "tr_schwangerschaft",
+     "text": "La tradition y voit quelque chose qui grandit en toi, un projet ou un espoir qui sera bientôt visible."
+    },
+    {
+     "id": "tr_baby",
+     "text": "Un bébé incarne un commencement délicat qui demande des soins, parfois aussi de nouveaux efforts."
+    },
+    {
+     "id": "tr_hund",
+     "text": "Le chien représente la fidélité et la protection. Selon la tradition, un chien qui mord laisse présager une dispute avec une personne de ton entourage."
+    },
+    {
+     "id": "tr_katze",
+     "text": "Les anciens recueils voient souvent dans le chat la ruse ou un rival secret. Un chat calme est en revanche considéré comme le signe d’une période paisible."
+    },
+    {
+     "id": "tr_wasser",
+     "text": "Une eau claire est vue comme un signe de joie et de jours heureux, tandis qu’une eau trouble évoque le chagrin."
+    },
+    {
+     "id": "tr_fliegen",
+     "text": "Voler dans les airs évoque pour la tradition la liberté, un voyage ou le désir de s’élever."
+    },
+    {
+     "id": "tr_geld",
+     "text": "De l’argent trouvé passe dans les anciens recueils pour un heureux hasard, souvent après une période de petits tracas."
+    },
+    {
+     "id": "tr_haus",
+     "text": "La maison te représente, toi et ta vie. Dans les anciens recueils, elle figure aussi souvent la famille qui y vit."
+    }
+   ],
+   "nachsatz": "Le reste des plus de 400 symboles figure dans l’application, chacun avec sa lecture issue de la tradition et des variantes telles que « chien noir » ou « chiot »."
+  },
+  {
+   "kennung": "haeufige-fragen",
+   "art": "fragen",
+   "titel": "Questions fréquentes sur l’interprétation des rêves",
+   "fragen": [
+    {
+     "frage": "Les rêves ont-ils une signification fixe ?",
+     "antwort": [
+      "Non. Les recueils indiquent une lecture traditionnelle pour chaque image, mais la façon dont elle s’applique à ton cas dépend de toi et de ton rêve. C’est pourquoi Tarot Cup te demande ce que tu as ressenti et quel domaine de vie t’intéresse."
+     ]
+    },
+    {
+     "frage": "Un rêve prédit-il l’avenir ?",
+     "antwort": [
+      "Rien ne permet de l’affirmer. Dans la tradition, les rêves étaient souvent vus comme des indications sur l’avenir, et l’interprétation dans l’application relate ce que les recueils de rêves en disent."
+     ]
+    },
+    {
+     "frage": "Pourquoi fais-je toujours le même rêve ?",
+     "antwort": [
+      "Les rêves récurrents touchent souvent à ce qui te préoccupe depuis un moment, par exemple un souci ou une question ouverte. Note-les à ton réveil ; après quelques semaines, tu verras ce qui se répète."
+     ]
+    },
+    {
+     "frage": "Dois-je me souvenir de tout le rêve ?",
+     "antwort": [
+      "Non. Pour une interprétation dans Tarot Cup, un symbole dont tu te souviens, comme un animal ou un lieu, et l’émotion ressentie au réveil suffisent. Plus tu écris, plus l’application trouve de symboles dans ton texte, et jusqu’à cinq d’entre eux sont pris en compte dans la lecture."
+     ]
+    }
+   ]
+  },
+  {
+   "kennung": "traum-deuten-in-der-app",
+   "art": "app",
+   "knopf": true,
+   "titel": "Interpréter ton rêve avec Tarot Cup",
+   "absaetze": [
+    "Tarot Cup est une application Android disponible en allemand, en turc et dans dix autres langues. En plus de l’interprétation des rêves, tu peux y tirer le tarot et lire dans le marc de café."
+   ]
+  }
+ ],
+ "howto": {
+  "name": "Interpréter un rêve dans Tarot Cup",
+  "beschreibung": "Voici comment raconter ton rêve avec tes propres mots et lire ce que la tradition dit de ses symboles."
+ },
+ "tuerkischeBegriffe": [],
+ "suchbegriffe": {
+  "haupt": [
+   "interprétation des rêves"
+  ],
+  "neben": [
+   "signification des rêves",
+   "rêver de serpent",
+   "rêver de perdre ses dents",
+   "rêver de",
+   "application interprétation des rêves"
+  ]
+ }
+}

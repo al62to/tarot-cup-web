@@ -1,0 +1,184 @@
+{
+ "metaTitel": "Interpretarea viselor: ce înseamnă simbolurile | Tarot Cup",
+ "metaBeschreibung": "Interpretarea viselor din tradiție: ce înseamnă când visezi șarpe, dinți care cad, apă și alte simboluri frecvente și cum îți interpretează Tarot Cup visul.",
+ "titel": "Interpretarea viselor",
+ "vorspann": "Prin interpretarea viselor citești imaginile din vis așa cum o fac vechile cărți de vise și tradiția populară. Aici găsești de unde vine obiceiul, cum să-ți povestești visul în propriile cuvinte în Tarot Cup și ce înseamnă 16 simboluri des întâlnite.",
+ "ogTitel": "Interpretarea viselor: simboluri frecvente",
+ "brotkrume": "Interpretarea viselor",
+ "inhaltTitel": "Cuprins",
+ "uebersichtLink": "Spre interpretarea viselor",
+ "abschnitte": [
+  {
+   "kennung": "was-ist-traumdeutung",
+   "titel": "Ce este interpretarea viselor și cât de veche este?",
+   "absaetze": [
+    "Interpretarea viselor înseamnă să citești imaginile dintr-un vis și să te întrebi ce ar putea însemna ele pentru propria viață. Un șarpe, o cădere, o casă: pentru multe astfel de imagini, cărțile de vise au adunat de-a lungul secolelor felul în care pot fi înțelese.",
+    "Obiceiul este foarte vechi. Urmele lui ajung până în Mesopotamia și în Egiptul antic. În secolul al II-lea, Artemidor din Daldis a scris cea mai veche carte grecească de vise păstrată până astăzi, iar în lumea islamică astfel de culegeri au devenit cunoscute sub numele învățatului Ibn Sirin. La sfârșitul anului 1899 a apărut lucrarea lui Sigmund Freud, „Interpretarea viselor”, prin care și psihologia s-a aplecat asupra viselor.",
+    "Ce înseamnă o imagine depindea încă de la Artemidor de persoana care visează: același vis ar putea însemna lucruri diferite pentru doi oameni. Psihologia întreabă, în plus, cum te-ai simțit în vis. O interpretare nu este așadar o prezicere sigură; ia-o ca pe un prilej de a reflecta la ceea ce te preocupă în prezent."
+   ]
+  },
+  {
+   "kennung": "traum-deuten-mit-tarot-cup",
+   "art": "schritte",
+   "titel": "Cum îți interpretează Tarot Cup visul?",
+   "absaetze": [
+    "În aplicație îți povestești visul așa cum ți-l amintești. Tarot Cup cunoaște peste 400 de simboluri din vise, de la animale și locuri până la culori și acțiuni, citindu-l pe fiecare așa cum o face tradiția. Iată cum funcționează:"
+   ],
+   "schritte": [
+    {
+     "titel": "Povestește visul în propriile cuvinte",
+     "text": "Scrie în câmpul „Povestește-ți visul” ce ai visat. Câteva cuvinte sunt suficiente."
+    },
+    {
+     "titel": "Verifică simbolurile găsite",
+     "text": "Chiar în timp ce tastezi, aplicația recunoaște simbolurile din text și le afișează sub câmp. Dacă unul nu se potrivește, îl poți elimina printr-o atingere. Dacă lipsește vreunul, îl găsești la „Toate simbolurile”."
+    },
+    {
+     "titel": "Alege emoția",
+     "text": "Cum te-ai simțit în vis? De multe ori, aplicația a preselectat deja starea din cuvintele tale. O poți schimba oricând."
+    },
+    {
+     "titel": "Alege domeniul vieții",
+     "text": "La „Pe ce să se concentreze interpretarea?” poți alege o sferă a vieții, cum ar fi „În dragoste” sau „În carieră”. Interpretarea se va orienta apoi după această alegere."
+    },
+    {
+     "titel": "Citește interpretarea",
+     "text": "Apasă pe „Interpretează visul”. Interpretarea redă ce spune tradiția despre simbolurile tale și îți oferă un sfat la final. Poți adăuga o notiță și poți păstra interpretarea apăsând pe „Salvează în Istoric”."
+    }
+   ],
+   "nachsatz": "Recunoașterea simbolurilor și interpretarea conform tradiției au loc direct pe telefonul tău, chiar și fără conexiune la internet. Doar dacă folosești interpretarea automată și ți-ai dat acordul, visul pe care îl notezi este trimis criptat către serverul din Germania și de acolo către un furnizor de servicii; poți citi mai multe la [Întrebări](/ro/intrebari/)."
+  },
+  {
+   "kennung": "haeufige-traumsymbole",
+   "art": "symbole",
+   "titel": "Ce înseamnă simbolurile frecvente din vise?",
+   "absaetze": [
+    "Aceste 16 imagini sunt căutate cel mai des. Frazele de mai jos redau pe scurt felul în care le interpretează vechile cărți de vise și tradiția populară. Ce ar putea însemna propriul tău vis depinde de ceea ce s-a petrecut în el și de cum te-ai simțit."
+   ],
+   "symbole": [
+    {
+     "id": "tr_schlange",
+     "text": "Tradiția vede în el de obicei un adversar ascuns. Pentru cel care îl învinge în vis, vechea interpretare vestește o izbândă asupra acestui rival."
+    },
+    {
+     "id": "tr_zaehne",
+     "text": "Artemidor compara dinții cu membrii unei case. Când cad, tradiția citește în această imagine o grijă legată de familie sau o schimbare bruscă."
+    },
+    {
+     "id": "tr_fallen",
+     "text": "O cădere este privită ca o imagine a unei cotituri neașteptate sau a sentimentului că pierzi sprijinul."
+    },
+    {
+     "id": "tr_verfolgt",
+     "text": "În zilele noastre, fuga în vis este privită adesea ca o evitare a unei sarcini sau a unei stări. Vechile cărți de vise văd într-o scăpare reușită o protecție în fața unei primejdii."
+    },
+    {
+     "id": "tr_tod",
+     "text": "Vechile cărți de vise citesc moartea unei persoane în vis ca pe o schimbare, cum ar fi o călătorie sau o nouă etapă a vieții."
+    },
+    {
+     "id": "tr_verstorbene",
+     "text": "O întâlnire cu persoane decedate este considerată o imagine a legăturii. Încă de la Artemidor și în cărțile de vise islamice se urmărește dacă persoana decedată îți dăruiește ceva; acest gest este privit ca un semn bun."
+    },
+    {
+     "id": "tr_ex",
+     "text": "O fostă parteneră sau un fost partener în vis indică de regulă ceva neterminat: o nostalgie ori o întrebare rămasă deschisă."
+    },
+    {
+     "id": "tr_hochzeit",
+     "text": "O nuntă este privită ca un punct de cotitură. Ceva nou începe și aduce cu sine responsabilitate."
+    },
+    {
+     "id": "tr_schwangerschaft",
+     "text": "Tradiția vede în sarcină ceva ce prinde contur în tine, un plan sau o speranță care se va face curând văzută."
+    },
+    {
+     "id": "tr_baby",
+     "text": "Un bebeluș reprezintă un început fragil, care cere grijă, iar uneori și o nouă osteneală."
+    },
+    {
+     "id": "tr_hund",
+     "text": "Câinele simbolizează loialitatea și ocrotirea. Un câine care mușcă anunță, conform tradiției, o ceartă cu cineva din apropierea ta."
+    },
+    {
+     "id": "tr_katze",
+     "text": "Vechile cărți de vise asociază adesea pisica cu viclenia sau cu un rival tainic. O pisică liniștită este privită, în schimb, ca un semn al unei perioade tihnite."
+    },
+    {
+     "id": "tr_wasser",
+     "text": "O apă limpede este considerată un semn de bucurie și zile senine; o apă tulbure arată amărăciune."
+    },
+    {
+     "id": "tr_fliegen",
+     "text": "În zbor, tradiția vede libertate, o călătorie sau dorința de a urca mai sus."
+    },
+    {
+     "id": "tr_geld",
+     "text": "Banii găsiți sunt priviți în vechile cărți de vise ca o întâmplare norocoasă, apărută de multe ori după o perioadă de mici griji."
+    },
+    {
+     "id": "tr_haus",
+     "text": "Casa te reprezintă pe tine și viața ta. În vechile cărți de vise, ea desemnează adesea și familia care trăiește acolo."
+    }
+   ],
+   "nachsatz": "Celelalte simboluri, din cele peste 400, se găsesc în aplicație, fiecare cu interpretarea sa din tradiție și cu forme secundare precum „câine negru” sau „cățel”."
+  },
+  {
+   "kennung": "haeufige-fragen",
+   "art": "fragen",
+   "titel": "Întrebări frecvente despre interpretarea viselor",
+   "fragen": [
+    {
+     "frage": "Au visele o semnificație fixă?",
+     "antwort": [
+      "Nu. Cărțile de vise oferă pentru fiecare imagine o lectură transmisă prin tradiție, însă modul în care ți se potrivește depinde de tine și de visul tău. De aceea, Tarot Cup te întreabă cum te-ai simțit și care este sfera vieții care te interesează."
+     ]
+    },
+    {
+     "frage": "Prezice un vis viitorul?",
+     "antwort": [
+      "Nu există dovezi în acest sens. În tradiție, visele erau privite adesea ca indicii despre cele ce vor veni, iar interpretarea din aplicație redă ce consemnează cărțile de vise despre ele."
+     ]
+    },
+    {
+     "frage": "De ce visez mereu același lucru?",
+     "antwort": [
+      "Visele repetitive vorbesc adesea despre ceva ce te preocupă de mai mult timp, cum ar fi o grijă sau o întrebare deschisă. Notează-le când te trezești; după câteva săptămâni vei observa ceea ce se repetă."
+     ]
+    },
+    {
+     "frage": "Trebuie să-mi amintesc întregul vis?",
+     "antwort": [
+      "Nu. Pentru o interpretare în Tarot Cup sunt suficiente un simbol de care îți amintești, cum ar fi un animal sau un loc, și starea cu care te-ai trezit. Cu cât scrii mai mult, cu atât aplicația identifică mai multe simboluri în textul tău, iar până la cinci dintre ele sunt luate în calcul pentru interpretare."
+     ]
+    }
+   ]
+  },
+  {
+   "kennung": "traum-deuten-in-der-app",
+   "art": "app",
+   "knopf": true,
+   "titel": "Interpretează-ți visul cu Tarot Cup",
+   "absaetze": [
+    "Tarot Cup este o aplicație pentru Android disponibilă în germană, turcă și alte zece limbi. Pe lângă interpretarea viselor, poți etala cărți de tarot și poți citi în cafea."
+   ]
+  }
+ ],
+ "howto": {
+  "name": "Cum să interpretezi un vis în Tarot Cup",
+  "beschreibung": "Iată cum îți povestești visul în propriile cuvinte și citești ce spune tradiția despre simbolurile sale."
+ },
+ "tuerkischeBegriffe": [],
+ "suchbegriffe": {
+  "haupt": [
+   "interpretarea viselor"
+  ],
+  "neben": [
+   "ce înseamnă când visezi",
+   "ce înseamnă când visezi șerpi",
+   "ce înseamnă când visezi că îți cad dinții",
+   "tâlcul viselor",
+   "aplicatie interpretare vise"
+  ]
+ }
+}
