@@ -168,10 +168,10 @@
  ],
  "traum": {
   "titel": "Protumači svoj san",
-  "text": "Kakav je osećaj ostavio tvoj san i šta se u njemu pojavilo? U aplikaciji Tarot Cup biraš taj osećaj, oblast života i najviše pet od 124 simbola iz snova, na primer mačku, vodu ili most. Iz toga nastaje tumačenje koje kaže šta tradicija govori o svakom simbolu i na kraju ti daje savet."
+  "text": "Kakav je osećaj ostavio tvoj san i šta se u njemu pojavilo? U aplikaciji Tarot Cup biraš taj osećaj, oblast života i najviše pet od preko 400 simbola iz snova, na primer mačku, vodu ili most. Iz toga nastaje tumačenje koje kaže šta tradicija govori o svakom simbolu i na kraju ti daje savet."
  },
  "ratgeber": {
-  "titel": "Tarot i talog kafe *razumeti*",
+  "titel": "Tarot, talog kafe i snove *razumeti*",
   "zeile": "Vodič",
   "eintraege": [
    {
@@ -185,6 +185,12 @@
     "text": "Od turske kafe do pročitane šoljice: ritual, oblasti šoljice i česti znaci.",
     "link": "Ka vodiču za talog kafe",
     "ziel": "/sr/gledanje-u-solju/"
+   },
+   {
+    "titel": "Šta znači moj san?",
+    "text": "Šta stari sanovnici govore o čestim simbolima i kako da svoj san ispričaš sopstvenim rečima.",
+    "link": "Ka vodiču za tumačenje snova",
+    "ziel": "/sr/tumacenje-snova/"
    }
   ]
  },

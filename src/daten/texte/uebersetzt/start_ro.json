@@ -168,10 +168,10 @@
  ],
  "traum": {
   "titel": "Interpretează-ți visul",
-  "text": "Ce senzație ți-a lăsat visul și ce a apărut în el? În aplicația Tarot Cup alegi senzația, un domeniu al vieții și până la cinci din cele 124 de simboluri din vise, de exemplu o pisică, apa sau un pod. Din ele rezultă o interpretare care arată ce spune tradiția despre fiecare simbol și se încheie cu un sfat."
+  "text": "Ce senzație ți-a lăsat visul și ce a apărut în el? În aplicația Tarot Cup alegi senzația, un domeniu al vieții și până la cinci din peste 400 de simboluri din vise, de exemplu o pisică, apa sau un pod. Din ele rezultă o interpretare care arată ce spune tradiția despre fiecare simbol și se încheie cu un sfat."
  },
  "ratgeber": {
-  "titel": "*Înțelege* tarotul și zațul de cafea",
+  "titel": "*Înțelege* tarotul, zațul de cafea și visele",
   "zeile": "Ghid",
   "eintraege": [
    {
@@ -185,6 +185,12 @@
     "text": "De la cafeaua turcească până la ceașca citită: ritualul, zonele ceștii și simbolurile frecvente.",
     "link": "Către ghidul zațului de cafea",
     "ziel": "/ro/ghicit-in-cafea/"
+   },
+   {
+    "titel": "Ce înseamnă visul meu?",
+    "text": "Ce spun vechile cărți de vise despre simbolurile frecvente și cum îți povestești visul în propriile cuvinte.",
+    "link": "Către ghidul interpretării viselor",
+    "ziel": "/ro/interpretarea-viselor/"
    }
   ]
  },

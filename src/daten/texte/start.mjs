@@ -101,10 +101,10 @@ export const start = {
     // deutung-unterlagen/arbeit/apt2/store_web_texte.json (web_titel, web_text), nicht umformulieren.
     traum: {
       titel: 'Deinen Traum deuten',
-      text: 'Wie hat sich dein Traum angefühlt, und was kam darin vor? In der App Tarot Cup wählst du das Gefühl, einen Lebensbereich und bis zu fünf von 124 Traumsymbolen, etwa Katze, Wasser oder Brücke. Daraus entsteht eine Deutung, die erzählt, was die Überlieferung zu jedem Symbol sagt, und dir zum Schluss einen Rat mitgibt.',
+      text: 'Wie hat sich dein Traum angefühlt, und was kam darin vor? In der App Tarot Cup wählst du das Gefühl, einen Lebensbereich und bis zu fünf von über 400 Traumsymbolen, etwa Katze, Wasser oder Brücke. Daraus entsteht eine Deutung, die erzählt, was die Überlieferung zu jedem Symbol sagt, und dir zum Schluss einen Rat mitgibt.',
     },
     ratgeber: {
-      titel: 'Tarot und Kaffeesatz *verstehen*',
+      titel: 'Tarot, Kaffeesatz und Träume *verstehen*',
       zeile: 'Ratgeber',
       eintraege: [
         {
@@ -118,6 +118,12 @@ export const start = {
           text: 'Vom Mokka bis zur gelesenen Tasse: das Ritual, die Bereiche der Tasse und häufige Zeichen.',
           link: 'Zum Ratgeber Kaffeesatz',
           ziel: '/kaffeesatz-lesen/',
+        },
+        {
+          titel: 'Was bedeutet mein Traum?',
+          text: 'Was alte Traumbücher über häufige Symbole sagen und wie du deinen Traum in eigenen Worten erzählst.',
+          link: 'Zur Traumdeutung',
+          ziel: '/traumdeutung/',
         },
       ],
     },
@@ -220,10 +226,10 @@ export const start = {
     ],
     traum: {
       titel: 'Rüyanı simgeleriyle yorumla',
-      text: 'Rüyan sende nasıl bir his bıraktı, içinde neler vardı? Tarot Cup uygulamasında bu hissi, bir hayat alanını ve 124 rüya simgesinden en fazla beşini seçersin: kedi, su ya da köprü gibi. Karşına her simgenin gelenekte neye yorulduğunu anlatan ve sonunda küçük bir tavsiye de veren bir yorum çıkar.',
+      text: 'Rüyan sende nasıl bir his bıraktı, içinde neler vardı? Tarot Cup uygulamasında bu hissi, bir hayat alanını ve 400’den fazla rüya simgesinden en fazla beşini seçersin: kedi, su ya da köprü gibi. Karşına her simgenin gelenekte neye yorulduğunu anlatan ve sonunda küçük bir tavsiye de veren bir yorum çıkar.',
     },
     ratgeber: {
-      titel: 'Tarotu ve kahve falını *yakından* tanı',
+      titel: 'Tarotu, kahve falını ve rüyaları *yakından* tanı',
       zeile: 'Rehber',
       eintraege: [
         {
@@ -237,6 +243,12 @@ export const start = {
           text: 'Kahvenin pişirilmesinden fincanın okunmasına kadar ritüel, fincanın bölgeleri ve sık görülen işaretler.',
           link: 'Kahve falı rehberine git',
           ziel: '/tr/kahve-fali/',
+        },
+        {
+          titel: 'Rüyam ne anlama geliyor?',
+          text: 'Eski rüya tabirleri kitaplarının sık görülen simgeler hakkında söyledikleri ve rüyanı kendi kelimelerinle nasıl anlatacağın.',
+          link: 'Rüya tabiri rehberine git',
+          ziel: '/tr/ruya-tabirleri/',
         },
       ],
     },

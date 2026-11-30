@@ -347,8 +347,8 @@
     ]
   },
   "symbole": {
-    "metaTitel": "Símbolos dos sonhos mais comuns: oito áreas | Tarot Cup",
-    "metaBeschreibung": "Animais, natureza, pessoas, lugares, ações, objetos, corpo e cores: uma visão geral das oito áreas dos símbolos dos sonhos no Tarot Cup.",
+    "metaTitel": "Símbolos dos sonhos mais comuns: doze áreas | Tarot Cup",
+    "metaBeschreibung": "De animais e natureza a pessoas, lugares e fé, até trabalho e cores: uma visão geral das doze áreas dos símbolos dos sonhos no Tarot Cup.",
     "titel": "Símbolos dos sonhos mais comuns",
     "brotkrume": "Símbolos dos sonhos",
     "tuerkischeBegriffe": [
@@ -356,7 +356,7 @@
       "rüya tabiri"
     ],
     "kurzantwort": [
-      "Os símbolos dos sonhos são as imagens em que uma leitura se apoia: um animal, um lugar, uma ação, uma cor. O Tarot Cup organiza 124 símbolos comuns em oito áreas, dos animais às cores, passando por natureza e clima. A leitura no app conta para você o que um símbolo significa na tradição."
+      "Os símbolos dos sonhos são as imagens em que uma leitura se apoia: um animal, um lugar, uma ação, uma cor. O Tarot Cup organiza mais de 400 símbolos em doze áreas, dos animais às cores, passando por natureza e clima. A leitura no app conta para você o que um símbolo significa na tradição."
     ],
     "inhaltTitel": "Conteúdo",
     "abschnitte": [
@@ -380,32 +380,40 @@
         "kennung": "animais-e-natureza",
         "titel": "Animais, natureza e clima",
         "absaetze": [
-          "A maior área, *Animais*, reúne 24 símbolos, do cachorro e do gato, passando pela cobra, pelo cavalo e pelo pássaro, até a abelha, a tartaruga e a formiga; em muitas tradições, os animais refletem qualidades que também conhecemos nas pessoas.",
-          "Em *Natureza e clima* estão 17 imagens como água, mar, rio, chuva, neve, fogo, sol, lua, estrelas, árvore, montanha e arco-íris, que muitas vezes dão o tom de um sonho inteiro."
+          "A área *Animais* reúne 61 símbolos, do cachorro e do gato, passando pela cobra, pelo cavalo e pelo pássaro, até a abelha, a tartaruga e a formiga; em muitas tradições, os animais refletem qualidades que também conhecemos nas pessoas.",
+          "*Natureza e clima* é a maior área, com 64 imagens: água, mar, rio, chuva, neve, fogo, sol, lua, estrelas, árvore, montanha e arco-íris muitas vezes dão o tom de um sonho inteiro, e a isso se juntam frutas e plantas como figo, romã e azeitona e oliveira."
         ]
       },
       {
         "kennung": "pessoas-e-lugares",
         "titel": "Pessoas e relacionamentos, lugares e construções",
         "absaetze": [
-          "A área *Pessoas e relacionamentos* reúne 18 símbolos, entre eles parceira ou parceiro, ex-namorada ou ex-namorado, mãe, pai, criança, avós, amiga ou amigo, casamento, beijo e briga, ou seja, as pessoas e os encontros que também no dia a dia estão mais perto de nós.",
-          "Em *Lugares e construções* há 15 símbolos como casa, escola, jardim, ponte, escada, elevador, janela, caminho e estrada, aeroporto e estação de trem, além de mesquita e igreja, espaços em que um sonho acontece e que muitas vezes contam algo por si mesmos."
+          "A área *Pessoas e relacionamentos* reúne 51 símbolos, entre eles parceira ou parceiro, ex-namorada ou ex-namorado, mãe, pai, criança, avós, amiga ou amigo, casamento, beijo e briga, ou seja, as pessoas e os encontros que também no dia a dia estão mais perto de nós.",
+          "Em *Lugares e construções* há 36 símbolos como casa, escola, jardim, ponte, escada, elevador, janela, caminho e estrada, aeroporto e estação de trem, além de feira e mercado, espaços em que um sonho acontece e que muitas vezes contam algo por si mesmos."
         ]
       },
       {
         "kennung": "acoes-e-objetos",
         "titel": "Ações e experiências, objetos",
         "absaetze": [
-          "Com 22 símbolos, *Ações e experiências* é a segunda maior área: queda, voar, perseguição, atraso, perder-se, nadar, mudança, viagem, dançar e rir descrevem o que acontece no sonho, não apenas o que aparece nele.",
-          "Em *Objetos* você encontra 18 itens como chave, espelho, anel, sapatos, bolsa, telefone, relógio, livro, pão, vela e porta, coisas do dia a dia que, no sonho, podem de repente se tornar importantes."
+          "Os 20 símbolos em *Ações e experiências* descrevem o que acontece no sonho: voar, perder-se, nadar, mudança, viagem, dançar e rir.",
+          "Em *Objetos* você encontra 53 itens como chave, espelho, anel, sapatos, bolsa, telefone, relógio, livro, vela e porta, coisas do dia a dia que, no sonho, podem de repente se tornar importantes."
         ]
       },
       {
         "kennung": "corpo-e-cores",
         "titel": "Corpo e cores",
         "absaetze": [
-          "A área *Corpo* é pequena, com sete símbolos, mas inclui uma das imagens de sonho mais conhecidas de todas, os dentes caindo; fazem parte dela também, por exemplo, cabelo e olhos.",
-          "As *Cores* branco, preto e vermelho formam a menor área e combinam bem com outros símbolos quando uma cor chamou especialmente a atenção no sonho."
+          "A área *Corpo* tem 34 símbolos e inclui uma das imagens de sonho mais conhecidas de todas, os dentes caindo; fazem parte dela também, por exemplo, cabelo, olhos e mãos.",
+          "As oito *Cores*, do branco, preto e vermelho até roxo e rosa, formam a menor área e combinam bem com outros símbolos quando uma cor chamou especialmente a atenção no sonho."
+        ]
+      },
+      {
+        "kennung": "comida-fe-perigo-trabalho",
+        "titel": "Comida e bebida, fé, perigo e trabalho",
+        "absaetze": [
+          "*Comida e bebida* reúne 26 símbolos como pão, mel, leite, café, chá e doces. Em *Fé e o sobrenatural* estão 30 imagens como mesquita e igreja, rezar, anjo, jejum e ramadã, mas também fantasmas e o mau-olhado.",
+          "Em *Perigo e medo* estão 24 imagens de sonho opressivas como queda, perseguição, afogamento e um acidente. Da área *Trabalho, dinheiro e escola* fazem parte 28 símbolos como prova, atraso, chefe, dinheiro e ouro."
         ]
       },
       {
@@ -422,7 +430,7 @@
       {
         "frage": "Quantos símbolos de sonho o app tem?",
         "antwort": [
-          "Atualmente 124, divididos em oito áreas: animais, natureza e clima, pessoas e relacionamentos, lugares e construções, ações e experiências, objetos, corpo e cores."
+          "Atualmente mais de 400, divididos em doze áreas: animais, natureza e clima, pessoas e relacionamentos, lugares e construções, ações e experiências, objetos, corpo, cores, comida e bebida, fé e o sobrenatural, perigo e medo, além de trabalho, dinheiro e escola."
         ]
       },
       {
@@ -447,7 +455,7 @@
     "app": {
       "titel": "Escolha os símbolos no app",
       "text": [
-        "No Tarot Cup, você escolhe os símbolos do seu sonho pelas oito categorias ou pela busca. A leitura os une ao sentimento do seu sonho em uma visão geral."
+        "No Tarot Cup, você escolhe os símbolos do seu sonho pelas doze categorias ou pela busca. A leitura os une ao sentimento do seu sonho em uma visão geral."
       ]
     },
     "quellenTitel": "Fontes",

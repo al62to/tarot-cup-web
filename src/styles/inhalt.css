@@ -26,7 +26,9 @@
 /* Bei großer Schrift höchstens 12vw (wie .traum-titel auf der Startseite), damit ein langes Titelwort wie
    „Traumdeutung“ am Handy nicht über den Rand ragt; bei normaler Schrift ändert sich nichts (AP-WT2). */
 .ratgeber-kopf .seitenkopf h1 { font-size: min(clamp(2.25rem, 1.55rem + 3vw, 3.5rem), 12vw); }
-.ratgeber-kopf h1::after { background: var(--gold); }
+/* Mit .seitenkopf im Wähler, damit die Regel .seitenkopf h1::after aus basis.css (steht im HTML später, gleiches
+   Gewicht) sie nicht auf das dunklere Gold zurücksetzt; greift nur in den Köpfen der Ratgeber. */
+.ratgeber-kopf .seitenkopf h1::after { background: var(--gold); }
 .ratgeber-kopf .vorspann { color: var(--hell-gedaempft); }
 .kopf-kaffee h1 { color: var(--kaffee-text); }
 .kopf-kaffee .vorspann { color: var(--hell-gedaempft); }

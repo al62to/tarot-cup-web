@@ -204,13 +204,13 @@ export const erklaerTraum = {
     },
 
     symbole: {
-      metaTitel: 'Häufige Traumsymbole: die acht Bereiche | Tarot Cup',
-      metaBeschreibung: 'Tiere, Natur, Menschen, Orte, Handlungen, Gegenstände, Körper und Farben: ein Überblick über die acht Bereiche der Traumsymbole in Tarot Cup.',
+      metaTitel: 'Häufige Traumsymbole: die zwölf Bereiche | Tarot Cup',
+      metaBeschreibung: 'Von Tieren und Natur über Menschen, Orte und Glauben bis zu Arbeit und Farben: ein Überblick über die zwölf Bereiche der Traumsymbole in Tarot Cup.',
       titel: 'Häufige Traumsymbole',
       brotkrume: 'Traumsymbole',
       tuerkischeBegriffe: ['tabirname', 'rüya tabiri'],
       kurzantwort: [
-        'Traumsymbole sind die Bilder, an denen eine Deutung ansetzt: ein Tier, ein Ort, eine Handlung, eine Farbe. Tarot Cup ordnet 124 häufige Symbole in acht Bereiche, von Tieren über Natur und Wetter bis zu Farben. Was ein Symbol in der Überlieferung bedeutet, erzählt dir die Deutung in der App.',
+        'Traumsymbole sind die Bilder, an denen eine Deutung ansetzt: ein Tier, ein Ort, eine Handlung, eine Farbe. Tarot Cup ordnet über 400 Symbole in zwölf Bereiche, von Tieren über Natur und Wetter bis zu Farben. Was ein Symbol in der Überlieferung bedeutet, erzählt dir die Deutung in der App.',
       ],
       inhaltTitel: 'Inhalt',
       abschnitte: [
@@ -234,32 +234,40 @@ export const erklaerTraum = {
           kennung: 'tiere-und-natur',
           titel: 'Tiere sowie Natur und Wetter',
           absaetze: [
-            'Der größte Bereich, *Tiere*, versammelt 24 Symbole vom Hund und der Katze über Schlange, Pferd und Vogel bis zu Biene, Schildkröte und Ameise, und in vielen Überlieferungen spiegeln Tiere Eigenschaften, die man auch an Menschen kennt.',
-            'Unter *Natur und Wetter* stehen 17 Bilder wie Wasser, Meer, Fluss, Regen, Schnee, Feuer, Sonne, Mond, Sterne, Baum, Berg und Regenbogen, die oft die Stimmung eines ganzen Traums tragen.',
+            'Der Bereich *Tiere* versammelt 61 Symbole vom Hund und der Katze über Schlange, Pferd und Vogel bis zu Biene, Schildkröte und Ameise, und in vielen Überlieferungen spiegeln Tiere Eigenschaften, die man auch an Menschen kennt.',
+            '*Natur und Wetter* ist mit 64 Bildern der größte Bereich: Wasser, Meer, Fluss, Regen, Schnee, Feuer, Sonne, Mond, Sterne, Baum, Berg und Regenbogen tragen oft die Stimmung eines ganzen Traums, dazu kommen Früchte und Pflanzen wie Feigen, Granatapfel und Oliven.',
           ],
         },
         {
           kennung: 'menschen-und-orte',
           titel: 'Menschen und Beziehungen, Orte und Gebäude',
           absaetze: [
-            'Der Bereich *Menschen und Beziehungen* umfasst 18 Symbole, darunter Partnerin oder Partner, Ex-Partnerin oder Ex-Partner, Mutter, Vater, Kind, Großeltern, Freundin oder Freund, Hochzeit, Kuss und Streit, also die Menschen und Begegnungen, die uns auch im Wachen am nächsten sind.',
-            'Zu *Orte und Gebäude* gehören 15 Symbole wie Haus, Schule, Garten, Brücke, Treppe, Aufzug, Fenster, Weg und Straße, Flughafen und Bahnhof sowie Moschee und Kirche, Räume, in denen sich ein Traum abspielt und die oft selbst etwas erzählen.',
+            'Der Bereich *Menschen und Beziehungen* umfasst 51 Symbole, darunter Partnerin oder Partner, Ex-Partnerin oder Ex-Partner, Mutter, Vater, Kind, Großeltern, Freundin oder Freund, Hochzeit, Kuss und Streit, also die Menschen und Begegnungen, die uns auch im Wachen am nächsten sind.',
+            'Zu *Orte und Gebäude* gehören 36 Symbole wie Haus, Schule, Garten, Brücke, Treppe, Aufzug, Fenster, Weg und Straße, Flughafen und Bahnhof sowie Markt und Basar, Räume, in denen sich ein Traum abspielt und die oft selbst etwas erzählen.',
           ],
         },
         {
           kennung: 'handlungen-und-gegenstaende',
           titel: 'Handlungen und Erlebnisse, Gegenstände',
           absaetze: [
-            'Mit 22 Symbolen ist *Handlungen und Erlebnisse* der zweitgrößte Bereich: Fallen, Fliegen, Verfolgtwerden, Zuspätkommen, sich Verlaufen, Schwimmen, Umzug, Reise, Tanzen und Lachen beschreiben, was im Traum geschieht, nicht nur, was darin vorkommt.',
-            'Unter *Gegenstände* findest du 18 Dinge wie Schlüssel, Spiegel, Ring, Schuhe, Tasche, Telefon, Uhr, Buch, Brot, Kerze und Tür, alltägliche Sachen, die im Traum plötzlich wichtig werden können.',
+            'Die 20 Symbole unter *Handlungen und Erlebnisse* beschreiben, was im Traum geschieht: Fliegen, sich Verlaufen, Schwimmen, Umzug, Reise, Tanzen und Lachen.',
+            'Unter *Gegenstände* findest du 53 Dinge wie Schlüssel, Spiegel, Ring, Schuhe, Tasche, Telefon, Uhr, Buch, Kerze und Tür, alltägliche Sachen, die im Traum plötzlich wichtig werden können.',
           ],
         },
         {
           kennung: 'koerper-und-farben',
           titel: 'Körper und Farben',
           absaetze: [
-            'Der Bereich *Körper* ist mit 7 Symbolen klein, enthält aber mit den ausfallenden Zähnen eines der bekanntesten Traumbilder überhaupt; dazu gehören etwa Haare und Augen.',
-            'Die *Farben* Weiß, Schwarz und Rot bilden den kleinsten Bereich und lassen sich gut mit anderen Symbolen verbinden, wenn eine Farbe im Traum besonders auffiel.',
+            'Der Bereich *Körper* hat 34 Symbole und enthält mit den ausfallenden Zähnen eines der bekanntesten Traumbilder überhaupt; dazu gehören etwa Haare, Augen und Hände.',
+            'Die acht *Farben* von Weiß, Schwarz und Rot bis Lila und Rosa bilden den kleinsten Bereich und lassen sich gut mit anderen Symbolen verbinden, wenn eine Farbe im Traum besonders auffiel.',
+          ],
+        },
+        {
+          kennung: 'essen-glaube-gefahr-arbeit',
+          titel: 'Essen und Trinken, Glaube, Gefahr und Arbeit',
+          absaetze: [
+            '*Essen und Trinken* umfasst 26 Symbole wie Brot, Honig, Milch, Kaffee, Tee und Süßigkeiten. Unter *Glaube und Übernatürliches* stehen 30 Bilder wie Moschee und Kirche, Beten, Engel, Fasten und Ramadan, aber auch Geister und der böse Blick.',
+            'In *Gefahr und Angst* stehen 24 bedrückende Traumbilder wie Fallen, Verfolgtwerden, Ertrinken und ein Unfall. Zu *Arbeit, Geld und Schule* gehören 28 Symbole wie Prüfung, Zuspätkommen, Chefin oder Chef, Geld und Gold.',
           ],
         },
         {
@@ -275,7 +283,7 @@ export const erklaerTraum = {
       fragen: [
         {
           frage: 'Wie viele Traumsymbole kennt die App?',
-          antwort: ['Derzeit 124, verteilt auf acht Bereiche: Tiere, Natur und Wetter, Menschen und Beziehungen, Orte und Gebäude, Handlungen und Erlebnisse, Gegenstände, Körper und Farben.'],
+          antwort: ['Derzeit über 400, verteilt auf zwölf Bereiche: Tiere, Natur und Wetter, Menschen und Beziehungen, Orte und Gebäude, Handlungen und Erlebnisse, Gegenstände, Körper, Farben, Essen und Trinken, Glaube und Übernatürliches, Gefahr und Angst sowie Arbeit, Geld und Schule.'],
         },
         {
           frage: 'Bedeutet ein Symbol immer dasselbe?',
@@ -292,7 +300,7 @@ export const erklaerTraum = {
       ],
       app: {
         titel: 'Symbole in der App wählen',
-        text: ['In Tarot Cup suchst du deine Traumsymbole über die acht Kategorien oder über die Suche aus. Die Deutung verbindet sie mit dem Gefühl deines Traums zu einem Gesamtbild.'],
+        text: ['In Tarot Cup suchst du deine Traumsymbole über die zwölf Kategorien oder über die Suche aus. Die Deutung verbindet sie mit dem Gefühl deines Traums zu einem Gesamtbild.'],
       },
       quellenTitel: 'Quellen',
       quellen: [
@@ -509,12 +517,12 @@ export const erklaerTraum = {
     },
 
     symbole: {
-      metaTitel: 'Rüya simgeleri: sekiz başlıkta genel bakış | Tarot Cup',
-      metaBeschreibung: 'Hayvanlar, doğa, insanlar, yerler, eylemler, eşyalar, beden ve renkler: Tarot Cup’taki rüya simgelerinin sekiz başlığına kısa bir genel bakış.',
+      metaTitel: 'Rüya simgeleri: on iki başlıkta genel bakış | Tarot Cup',
+      metaBeschreibung: 'Hayvanlardan ve doğadan insanlara, yerlere ve inanca, oradan işe ve renklere kadar: Tarot Cup’taki rüya simgelerinin on iki başlığına kısa bir genel bakış.',
       titel: 'Rüya simgeleri',
       brotkrume: 'Rüya simgeleri',
       kurzantwort: [
-        'Rüya simgeleri, bir yorumun yola çıktığı imgelerdir: bir hayvan, bir yer, bir eylem ya da bir renk. Tarot Cup, sık görülen 124 simgeyi hayvanlardan doğa ve havaya, oradan renklere kadar sekiz başlıkta toplar. Bir simgenin gelenekte neye yorulduğunu ise uygulamadaki yorum anlatır.',
+        'Rüya simgeleri, bir yorumun yola çıktığı imgelerdir: bir hayvan, bir yer, bir eylem ya da bir renk. Tarot Cup, 400’den fazla simgeyi hayvanlardan doğa ve havaya, oradan renklere kadar on iki başlıkta toplar. Bir simgenin gelenekte neye yorulduğunu ise uygulamadaki yorum anlatır.',
       ],
       inhaltTitel: 'İçindekiler',
       abschnitte: [
@@ -538,32 +546,40 @@ export const erklaerTraum = {
           kennung: 'hayvanlar-ve-doga',
           titel: 'Hayvanlar ile doğa ve hava',
           absaetze: [
-            'En kalabalık başlık olan *Hayvanlar*, köpek ve kediden yılana, ata, kuşa, arıya, kaplumbağaya ve karıncaya kadar 24 simgeyi bir araya getirir; birçok gelenekte hayvanlar, insanlarda da tanıdığımız huyları yansıtır.',
-            '*Doğa ve hava* başlığında su, deniz, nehir, yağmur, kar, ateş, güneş, ay, yıldızlar, ağaç, dağ ve gökkuşağı gibi 17 imge yer alır; bunlar çoğu zaman bütün rüyanın atmosferini belirler.',
+            '*Hayvanlar* başlığı, köpek ve kediden yılana, ata, kuşa, arıya, kaplumbağaya ve karıncaya kadar 61 simgeyi bir araya getirir; birçok gelenekte hayvanlar, insanlarda da tanıdığımız huyları yansıtır.',
+            '*Doğa ve hava* 64 imgeyle en büyük başlıktır: Su, deniz, nehir, yağmur, kar, ateş, güneş, ay, yıldızlar, ağaç, dağ ve gökkuşağı çoğu zaman bütün rüyanın atmosferini belirler, bunlara ayrıca incir, nar ve zeytin gibi meyveler ve bitkiler de eklenir.',
           ],
         },
         {
           kennung: 'insanlar-ve-yerler',
           titel: 'İnsanlar ve ilişkiler, yerler ve yapılar',
           absaetze: [
-            '*İnsanlar ve ilişkiler* başlığı sevgili ya da eş, eski sevgili, anne, baba, çocuk, büyükanne ve büyükbaba, arkadaş, düğün, öpücük ve kavga gibi 18 simgeyi kapsar; yani uyanıkken de bize en yakın olan insanları ve karşılaşmaları.',
-            '*Yerler ve yapılar* başlığında ev, okul, bahçe, köprü, merdiven, asansör, pencere, yol, havalimanı ve istasyon, cami ve kilise gibi 15 simge bulunur; rüyanın geçtiği bu mekânlar çoğu zaman kendileri de bir şey anlatır.',
+            '*İnsanlar ve ilişkiler* başlığı sevgili ya da eş, eski sevgili, anne, baba, çocuk, büyükanne ve büyükbaba, arkadaş, düğün, öpücük ve kavga gibi 51 simgeyi kapsar; yani uyanıkken de bize en yakın olan insanları ve karşılaşmaları.',
+            '*Yerler ve yapılar* başlığında ev, okul, bahçe, köprü, merdiven, asansör, pencere, yol, havalimanı ve istasyon, pazar ve çarşı gibi 36 simge bulunur; rüyanın geçtiği bu mekânlar çoğu zaman kendileri de bir şey anlatır.',
           ],
         },
         {
           kennung: 'eylemler-ve-esyalar',
           titel: 'Eylemler ve yaşananlar, eşyalar',
           absaetze: [
-            '22 simgeyle ikinci büyük başlık olan *Eylemler ve yaşananlar*, düşmek, uçmak, kovalanmak, geç kalmak, kaybolmak, yüzmek, taşınmak, yolculuk, dans etmek ve gülmek gibi rüyada neyin olup bittiğini anlatan imgeleri toplar.',
-            '*Eşyalar* başlığında anahtar, ayna, yüzük, ayakkabı, çanta, telefon, saat, kitap, ekmek, mum ve kapı gibi 18 nesne yer alır; gündelik hayatın sıradan eşyaları rüyada birden önem kazanabilir.',
+            '*Eylemler ve yaşananlar* başlığındaki 20 simge, rüyada neyin olup bittiğini anlatır: uçmak, kaybolmak, yüzmek, taşınmak, yolculuk, dans etmek ve gülmek.',
+            '*Eşyalar* başlığında anahtar, ayna, yüzük, ayakkabı, çanta, telefon, saat, kitap, mum ve kapı gibi 53 nesne yer alır; gündelik hayatın sıradan eşyaları rüyada birden önem kazanabilir.',
           ],
         },
         {
           kennung: 'beden-ve-renkler',
           titel: 'Beden ve renkler',
           absaetze: [
-            '*Beden* başlığı 7 simgeyle küçüktür, ama en bilinen rüya imgelerinden biri olan diş dökülmesini içerir; saç ve göz de bu başlıktadır.',
-            'Beyaz, siyah ve kırmızıdan oluşan *Renkler* en küçük başlıktır; rüyada bir renk özellikle göze çarptıysa, o renk diğer simgelerle kolayca birleştirilebilir.',
+            '*Beden* başlığı 34 simgeye sahiptir ve en bilinen rüya imgelerinden biri olan diş dökülmesini içerir; saç, göz ve el de bu başlıktadır.',
+            'Beyaz, siyah ve kırmızıdan mor ve pembeye kadar sekiz rengin yer aldığı *Renkler* en küçük başlıktır; rüyada bir renk özellikle göze çarptıysa, o renk diğer simgelerle kolayca birleştirilebilir.',
+          ],
+        },
+        {
+          kennung: 'yiyecek-inanc-tehlike-is',
+          titel: 'Yiyecek ve içecek, inanç, tehlike ve iş',
+          absaetze: [
+            '*Yiyecek ve içecek* başlığı ekmek, bal, süt, kahve, çay ve tatlı gibi 26 simgeyi kapsar. *İnanç ve doğaüstü* başlığında cami ve kilise, namaz kılmak ve dua etmek, melek, oruç ve ramazan gibi 30 imgenin yanı sıra hayalet ve nazar da yer alır.',
+            '*Tehlike ve korku* başlığında düşmek, kovalanmak, boğulmak ve kaza gibi 24 bunaltıcı rüya imgesi bulunur. *İş, para ve okul* başlığına sınav, geç kalmak, patron ya da müdür, para ve altın gibi 28 simge dâhildir.',
           ],
         },
         {
@@ -579,7 +595,7 @@ export const erklaerTraum = {
       fragen: [
         {
           frage: 'Uygulamada kaç rüya simgesi var?',
-          antwort: ['Şu anda 124 simge var; hayvanlar, doğa ve hava, insanlar ve ilişkiler, yerler ve yapılar, eylemler ve yaşananlar, eşyalar, beden ve renkler olmak üzere sekiz başlıkta.'],
+          antwort: ['Şu anda 400’den fazla simge var; hayvanlar, doğa ve hava, insanlar ve ilişkiler, yerler ve yapılar, eylemler ve yaşananlar, eşyalar, beden, renkler, yiyecek ve içecek, inanç ve doğaüstü, tehlike ve korku ile iş, para ve okul olmak üzere on iki başlıkta.'],
         },
         {
           frage: 'Bir simge her zaman aynı anlama mı gelir?',
@@ -596,7 +612,7 @@ export const erklaerTraum = {
       ],
       app: {
         titel: 'Simgeleri uygulamada seç',
-        text: ['Tarot Cup’ta rüya simgelerini kategorilere (bu sayfadaki sekiz başlığa) göre ya da aramayla seçersin. Yorum, bunları rüyanın bıraktığı hisle birleştirip bir genel tablo hâline getirir.'],
+        text: ['Tarot Cup’ta rüya simgelerini on iki kategoriye göre ya da aramayla seçersin. Yorum, bunları rüyanın bıraktığı hisle birleştirip bir genel tablo hâline getirir.'],
       },
       quellenTitel: 'Kaynaklar',
       quellen: [

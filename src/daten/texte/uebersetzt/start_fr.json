@@ -168,10 +168,10 @@
  ],
  "traum": {
   "titel": "Interprète ton rêve",
-  "text": "Quelle impression t’a laissée ton rêve, et qu’y as-tu vu ? Dans l’application Tarot Cup, tu choisis cette impression, un domaine de la vie et jusqu’à cinq des 124 symboles de rêve, comme un chat, l’eau ou un pont. Il en résulte une lecture qui raconte ce que la tradition dit de chaque symbole et se termine par un conseil."
+  "text": "Quelle impression t’a laissée ton rêve, et qu’y as-tu vu ? Dans l’application Tarot Cup, tu choisis cette impression, un domaine de la vie et jusqu’à cinq des plus de 400 symboles de rêve, comme un chat, l’eau ou un pont. Il en résulte une lecture qui raconte ce que la tradition dit de chaque symbole et se termine par un conseil."
  },
  "ratgeber": {
-  "titel": "*Comprendre* le tarot et le marc de café",
+  "titel": "*Comprendre* le tarot, le marc de café et les rêves",
   "zeile": "Guide",
   "eintraege": [
    {
@@ -185,6 +185,12 @@
     "text": "Du café turc jusqu’à la lecture de la tasse : le rituel, les zones de la tasse et les symboles fréquents.",
     "link": "Vers le guide du marc de café",
     "ziel": "/fr/lire-le-marc-de-cafe/"
+   },
+   {
+    "titel": "Que signifie mon rêve ?",
+    "text": "Ce que les anciens livres des rêves disent des symboles fréquents et comment raconter ton rêve avec tes propres mots.",
+    "link": "Vers le guide de l’interprétation des rêves",
+    "ziel": "/fr/interpretation-des-reves/"
    }
   ]
  },

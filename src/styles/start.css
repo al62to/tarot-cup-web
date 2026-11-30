@@ -245,7 +245,9 @@ button.schau-eintrag:hover { border-color: var(--gold-mittel); }
   .traum-himmel { max-width: 180px; }
 }
 
-/* ---------- Ratgeber: zwei Kacheln, die ganze Kachel ist der Link; Bild oben in eigenem Bereich, Text darunter ---------- */
+/* ---------- Ratgeber: zwei oder drei Kacheln, die ganze Kachel ist der Link; Bild oben in eigenem Bereich, Text darunter ---------- */
+/* Mit zwei Kacheln: nebeneinander, sobald zwei mal 26,25rem passen. Mit drei (.rk-drei, AP-WT2): untereinander bis 64rem,
+   darüber drei gleich breite Spalten mit etwas kleinerem Titel; die Links stehen dann auf einer Linie unten. */
 .ratgeber-teil { display: flex; flex-direction: column; gap: 32px; padding-top: clamp(40px, 5vw, 56px); padding-bottom: clamp(64px, 8vw, 96px); }
 .rk-raster { display: flex; flex-wrap: wrap; gap: 16px; }
 .rk { flex: 1 1 26.25rem; min-width: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: 28px; color: var(--creme); text-decoration: none; }
@@ -277,6 +279,37 @@ button.schau-eintrag:hover { border-color: var(--gold-mittel); }
 .rk-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 0.9375rem; font-weight: 600; color: var(--kupfer-hell); }
 .rk-link::after { content: ""; flex: none; width: 7px; height: 7px; border-top: 2px solid var(--gold); border-right: 2px solid var(--gold); transform: rotate(45deg); }
 .rk:hover .rk-link { text-decoration: underline; text-underline-offset: 0.2em; }
+.rk-drei { display: grid; grid-template-columns: minmax(0, 1fr); }
+/* In schmalen Spalten (große Schrift) kann der Link umbrechen: der Winkel folgt dann dem letzten Wort, statt rechts
+   am Rand zu stehen. */
+.rk-drei .rk-link { display: block; }
+.rk-drei .rk-link::after { display: inline-block; margin-left: 8px; vertical-align: 0.12em; }
+@media (min-width: 64rem) {
+  .rk-drei { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rk-drei .rk-text { flex: 1 1 auto; }
+  .rk-drei .rk-titel { font-size: clamp(1.75rem, 1.2rem + 1vw, 2.125rem); }
+  .rk-drei .rk-link { margin-top: auto; padding-top: 4px; }
+}
+/* Traum-Kachel (AP-WT2): Nachtviolett und Lavendel wie der Kopf von /traumdeutung/, dasselbe Mondmotiv (Sichel, Wolke,
+   Kreise, Funkelsterne) als kleines SVG ohne Filter im eigenen Bildbereich, nie hinter dem Text. */
+.rk-traum { background: var(--traum-nacht); --fokus: var(--lavendel); }
+.rk-traum:hover { color: var(--traum-text); }
+.rk-traum:focus-visible { outline-color: var(--lavendel); }
+.rk-traum .rk-bild { border-bottom-color: var(--lavendel-fein); }
+.rk-mond { position: absolute; left: 50%; top: 50%; width: 250px; height: 234px; max-width: none; transform: translate(-50%, -50%); }
+.rk-mond-kreise { fill: none; stroke: var(--lavendel); stroke-width: 1; opacity: 0.24; }
+.rk-mond-schein { fill: var(--lavendel); opacity: 0.06; }
+.rk-mond-sichel { fill: var(--traum-text); }
+.rk-mond-wolke { fill: var(--traum-flaeche); stroke: var(--lavendel); stroke-width: 1.4; stroke-linejoin: round; }
+.rk-mond-wolke-linie { fill: none; stroke: var(--lavendel); stroke-width: 1.4; stroke-linecap: round; opacity: 0.55; }
+.rk-mond-stern { fill: var(--lavendel); }
+.rk-mond-stern-leise { fill: var(--lavendel); opacity: 0.5; }
+.rk-mond-punkt { fill: var(--lavendel); opacity: 0.7; }
+.rk-traum .rk-titel { color: var(--traum-text); }
+.rk-traum .rk-zeile { color: var(--lavendel); }
+.rk-traum .rk-absatz { color: var(--lavendel-hell); }
+.rk-traum .rk-link { color: var(--traum-text); }
+.rk-traum .rk-link::after { border-color: var(--lavendel); }
 
 /* ---------- Häufige Fragen: zweispaltig, Trennlinien statt Kästen ---------- */
 .fragen-teil { border-top: 1px solid var(--linie); }

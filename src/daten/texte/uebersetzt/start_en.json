@@ -168,10 +168,10 @@
  ],
  "traum": {
   "titel": "Interpret your dream",
-  "text": "How did your dream feel, and what appeared in it? In the Tarot Cup app, you choose the feeling, an area of life, and up to five of 124 dream symbols, such as a cat, water, or a bridge. This creates a reading that tells you what tradition says about each symbol and ends with a piece of advice."
+  "text": "How did your dream feel, and what appeared in it? In the Tarot Cup app, you choose the feeling, an area of life, and up to five of over 400 dream symbols, such as a cat, water, or a bridge. This creates a reading that tells you what tradition says about each symbol and ends with a piece of advice."
  },
  "ratgeber": {
-  "titel": "*Understanding* tarot and coffee cup reading",
+  "titel": "*Understanding* tarot, coffee cup reading, and dreams",
   "zeile": "Guide",
   "eintraege": [
    {
@@ -185,6 +185,12 @@
     "text": "From the Turkish coffee to the read cup: the ritual, the areas of the cup, and common symbols.",
     "link": "To the coffee cup reading guide",
     "ziel": "/en/coffee-cup-reading/"
+   },
+   {
+    "titel": "What does my dream mean?",
+    "text": "What old dream books say about common symbols and how you tell your dream in your own words.",
+    "link": "To the dream interpretation guide",
+    "ziel": "/en/dream-interpretation/"
    }
   ]
  },

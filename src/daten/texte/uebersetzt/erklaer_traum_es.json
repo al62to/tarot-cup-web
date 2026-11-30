@@ -355,8 +355,8 @@
     ]
   },
   "symbole": {
-    "metaTitel": "Símbolos de los sueños: las ocho categorías | Tarot Cup",
-    "metaBeschreibung": "Animales, naturaleza, personas, lugares, acciones, objetos, cuerpo y colores: un panorama de las ocho categorías de símbolos de los sueños en Tarot Cup.",
+    "metaTitel": "Símbolos de los sueños: las doce categorías | Tarot Cup",
+    "metaBeschreibung": "Desde animales y naturaleza, pasando por personas, lugares y fe, hasta el trabajo y los colores: un panorama de las doce categorías de símbolos de los sueños en Tarot Cup.",
     "titel": "Símbolos de los sueños más comunes",
     "brotkrume": "Símbolos de sueños",
     "tuerkischeBegriffe": [
@@ -364,7 +364,7 @@
       "rüya tabiri"
     ],
     "kurzantwort": [
-      "Los símbolos de los sueños son las imágenes en las que se apoya una lectura: un animal, un lugar, una acción, un color. Tarot Cup ordena 124 símbolos frecuentes en ocho categorías, desde los animales, pasando por la naturaleza y el clima, hasta los colores. Lo que un símbolo significa en la tradición te lo cuenta la lectura dentro de la app."
+      "Los símbolos de los sueños son las imágenes en las que se apoya una lectura: un animal, un lugar, una acción, un color. Tarot Cup ordena más de 400 símbolos en doce categorías, desde los animales, pasando por la naturaleza y el clima, hasta los colores. Lo que un símbolo significa en la tradición te lo cuenta la lectura dentro de la app."
     ],
     "inhaltTitel": "Contenido",
     "abschnitte": [
@@ -388,32 +388,40 @@
         "kennung": "animales-y-naturaleza",
         "titel": "Animales, naturaleza y clima",
         "absaetze": [
-          "La categoría más grande, *Animales*, reúne 24 símbolos, desde el perro y el gato, pasando por la serpiente, el caballo y el pájaro, hasta la abeja, la tortuga y la hormiga. En muchas tradiciones, los animales reflejan cualidades que también conocemos en las personas.",
-          "En *Naturaleza y clima* hay 17 imágenes como agua, mar, río, lluvia, nieve, fuego, sol, luna, estrellas, árbol, montaña y arcoíris, que a menudo marcan el tono de todo un sueño."
+          "La categoría *Animales* reúne 61 símbolos, desde el perro y el gato, pasando por la serpiente, el caballo y el pájaro, hasta la abeja, la tortuga y la hormiga. En muchas tradiciones, los animales reflejan cualidades que también conocemos en las personas.",
+          "*Naturaleza y clima* es con 64 imágenes la categoría más grande: agua, mar, río, lluvia, nieve, fuego, sol, luna, estrellas, árbol, montaña y arcoíris a menudo marcan el tono de todo un sueño; a esto se añaden frutas y plantas como higos, granada fruta, aceitunas y olivo."
         ]
       },
       {
         "kennung": "personas-y-lugares",
         "titel": "Personas y relaciones, lugares y edificios",
         "absaetze": [
-          "La categoría *Personas y relaciones* incluye 18 símbolos, entre ellos pareja, expareja, madre, padre, niño o niña, abuelos, amiga o amigo, boda, beso y discusión: las personas y los encuentros que también en la vigilia nos quedan más cerca.",
-          "En *Lugares y edificios* hay 15 símbolos como casa, escuela, jardín, puente, escalera, ascensor, ventana, camino y calle, aeropuerto y estación de tren, además de mezquita e iglesia: espacios en los que transcurre un sueño y que a menudo dicen algo por sí mismos."
+          "La categoría *Personas y relaciones* incluye 51 símbolos, entre ellos pareja, expareja, madre, padre, niño o niña, abuelos, amiga o amigo, boda y compromiso, beso y discusión: las personas y los encuentros que también en la vigilia nos quedan más cerca.",
+          "En *Lugares y edificios* hay 36 símbolos como casa, escuela, jardín, puente, escalera, ascensor, ventana, camino y calle, aeropuerto y estación, además de mercado y tianguis: espacios en los que transcurre un sueño y que a menudo dicen algo por sí mismos."
         ]
       },
       {
         "kennung": "acciones-y-objetos",
         "titel": "Acciones y vivencias, objetos",
         "absaetze": [
-          "Con 22 símbolos, *Acciones y vivencias* es la segunda categoría más grande: caer, volar, que te persigan, llegar tarde, perderse, nadar, mudanza, viaje, bailar y reír describen lo que sucede en el sueño, no solo lo que aparece en él.",
-          "En *Objetos* encuentras 18 cosas como llave, espejo, anillo, zapatos, bolso, teléfono, reloj, libro, pan, vela y puerta: cosas cotidianas que en un sueño pueden volverse de pronto importantes."
+          "Los 20 símbolos en *Acciones y vivencias* describen lo que sucede en el sueño: volar, perderse, nadar, mudanza, viaje, bailar y reír.",
+          "En *Objetos* encuentras 53 cosas como llave, espejo, anillo, zapatos, bolso, teléfono, reloj, libro, vela y puerta: cosas cotidianas que en un sueño pueden volverse de pronto importantes."
         ]
       },
       {
         "kennung": "cuerpo-y-colores",
         "titel": "Cuerpo y colores",
         "absaetze": [
-          "La categoría *Cuerpo* es pequeña, con 7 símbolos, pero incluye una de las imágenes más conocidas de los sueños, los dientes que se caen; también pertenecen a ella, por ejemplo, el cabello y los ojos.",
-          "Los *Colores* blanco, negro y rojo forman la categoría más pequeña y se combinan bien con otros símbolos cuando un color llamó la atención en el sueño."
+          "La categoría *Cuerpo* tiene 34 símbolos e incluye una de las imágenes más conocidas de los sueños, los dientes que se caen; también pertenecen a ella, por ejemplo, el cabello, los ojos y las manos.",
+          "Los ocho *Colores*, desde blanco, negro y rojo hasta morado y rosa, forman la categoría más pequeña y se combinan bien con otros símbolos cuando un color llamó la atención en el sueño."
+        ]
+      },
+      {
+        "kennung": "comida-fe-peligro-trabajo",
+        "titel": "Comida y bebida, fe, peligro y trabajo",
+        "absaetze": [
+          "*Comida y bebida* incluye 26 símbolos como pan, miel, leche, café, té y dulces. En *Fe y lo sobrenatural* hay 30 imágenes como mezquita e iglesia, rezar, ángel, ayuno y ramadán, pero también fantasmas y el mal de ojo.",
+          "En *Peligro y miedo* hay 24 imágenes agobiantes de sueños como caer, persecución, ahogarse y un accidente. A *Trabajo, dinero y escuela* pertenecen 28 símbolos como examen, llegar tarde, jefa o jefe, dinero y oro."
         ]
       },
       {
@@ -430,7 +438,7 @@
       {
         "frage": "¿Cuántos símbolos de los sueños conoce la app?",
         "antwort": [
-          "Por ahora 124, repartidos en ocho categorías: animales, naturaleza y clima, personas y relaciones, lugares y edificios, acciones y vivencias, objetos, cuerpo y colores."
+          "Por ahora más de 400, repartidos en doce categorías: animales, naturaleza y clima, personas y relaciones, lugares y edificios, acciones y vivencias, objetos, cuerpo, colores, comida y bebida, fe y lo sobrenatural, peligro y miedo, así como trabajo, dinero y escuela."
         ]
       },
       {
@@ -455,7 +463,7 @@
     "app": {
       "titel": "Elige los símbolos en la app",
       "text": [
-        "En Tarot Cup eliges tus símbolos de los sueños a través de las ocho categorías o con la búsqueda. La lectura los une con la sensación de tu sueño en una visión de conjunto."
+        "En Tarot Cup eliges tus símbolos de los sueños a través de las doce categorías o con la búsqueda. La lectura los une con la sensación de tu sueño en una visión de conjunto."
       ]
     },
     "quellenTitel": "Fuentes",

@@ -347,8 +347,8 @@
     ]
   },
   "symbole": {
-    "metaTitel": "Common Dream Symbols: The Eight Areas | Tarot Cup",
-    "metaBeschreibung": "Animals, nature, people, places, actions, objects, body, and colors: an overview of the eight areas of common dream symbols in Tarot Cup.",
+    "metaTitel": "Common Dream Symbols: The Twelve Areas | Tarot Cup",
+    "metaBeschreibung": "From animals and nature through people, places, and faith to work and colors: an overview of the twelve areas of common dream symbols in Tarot Cup.",
     "titel": "Common dream symbols",
     "brotkrume": "Dream symbols",
     "tuerkischeBegriffe": [
@@ -356,7 +356,7 @@
       "rüya tabiri"
     ],
     "kurzantwort": [
-      "Dream symbols are the images a reading starts from: an animal, a place, an action, a color. Tarot Cup sorts 124 common symbols into eight areas, ranging from animals through nature and weather to colors. The reading in the app tells you what a symbol means in the tradition."
+      "Dream symbols are the images a reading starts from: an animal, a place, an action, a color. Tarot Cup sorts over 400 symbols into twelve areas, ranging from animals through nature and weather to colors. The reading in the app tells you what a symbol means in the tradition."
     ],
     "inhaltTitel": "Contents",
     "abschnitte": [
@@ -380,32 +380,40 @@
         "kennung": "animals-and-nature",
         "titel": "Animals, nature and weather",
         "absaetze": [
-          "The largest area, *Animals*, brings together 24 symbols, from the dog and the cat through snake, horse, and bird to bee, turtle, and ant, and in many traditions, animals reflect qualities we also know in people.",
-          "*Nature and weather* has 17 images such as water, sea, river, rain, snow, fire, sun, moon, stars, tree, mountain, and rainbow, which often carry the mood of an entire dream."
+          "The area *Animals* brings together 61 symbols, from the dog and the cat through snake, horse, and bird to bee, turtle, and ant, and in many traditions, animals reflect qualities we also know in people.",
+          "*Nature and weather* is the largest area with 64 images: water, sea, river, rain, snow, fire, sun, moon, stars, tree, mountain, and rainbow often carry the mood of an entire dream, along with fruits and plants such as figs, pomegranate, and olives."
         ]
       },
       {
         "kennung": "people-and-places",
         "titel": "People and relationships, places and buildings",
         "absaetze": [
-          "The area *People and relationships* includes 18 symbols, among them partner, ex-partner, mother, father, child, grandparents, friend, wedding, kiss, and argument: the people and encounters that are closest to us in waking life, too.",
-          "*Places and buildings* includes 15 symbols such as house, school, garden, bridge, stairs, elevator, window, path and street, airport and train station, as well as mosque and church: the spaces where a dream takes place, which often tell a story of their own."
+          "The area *People and relationships* includes 51 symbols, among them partner, ex-partner, mother, father, child, grandparents, friend, wedding, kiss, and argument: the people and encounters that are closest to us in waking life, too.",
+          "*Places and buildings* includes 36 symbols such as house, school, garden, bridge, stairs, elevator, window, path and street, airport and train station, as well as market and bazaar: the spaces where a dream takes place, which often tell a story of their own."
         ]
       },
       {
         "kennung": "actions-and-objects",
         "titel": "Actions and experiences, objects",
         "absaetze": [
-          "With 22 symbols, *Actions and experiences* is the second-largest area: falling, flying, being chased, being late, getting lost, swimming, moving home, a journey, dancing, and laughing describe what happens in the dream, not just what appears in it.",
-          "Under *Objects*, you will find 18 things such as key, mirror, ring, shoes, bag, phone, clock, book, bread, candle, and door: everyday things that can suddenly become important in a dream."
+          "The 20 symbols under *Actions and experiences* describe what happens in the dream: flying, getting lost, swimming, moving home, a journey, dancing, and laughing.",
+          "Under *Objects*, you will find 53 things such as key, mirror, ring, shoes, bag, phone, clock, book, candle, and door: everyday things that can suddenly become important in a dream."
         ]
       },
       {
         "kennung": "body-and-colors",
         "titel": "Body and colors",
         "absaetze": [
-          "The *Body* area is small, with seven symbols, but it includes one of the best-known dream images of all, teeth falling out; hair and eyes, for example, belong here too.",
-          "The *Colors* white, black, and red form the smallest area and combine well with other symbols when a color stood out in the dream."
+          "The *Body* area has 34 symbols and includes one of the best-known dream images of all, teeth falling out; hair, eyes, and hands, for example, belong here too.",
+          "The eight *Colors* from white, black, and red to purple and pink form the smallest area and combine well with other symbols when a color stood out in the dream."
+        ]
+      },
+      {
+        "kennung": "food-faith-danger-work",
+        "titel": "Food and drink, faith, danger, and work",
+        "absaetze": [
+          "*Food and drink* includes 26 symbols such as bread, honey, milk, coffee, tea, and sweets. Under *Faith and supernatural*, there are 30 images such as mosque and church, praying, angel, fasting and Ramadan, but also ghosts and the evil eye.",
+          "In *Danger and fear*, there are 24 distressing dream images such as falling, being chased, drowning, and an accident. *Work, money, and school* includes 28 symbols such as exam, being late, boss, money, and gold."
         ]
       },
       {
@@ -422,7 +430,7 @@
       {
         "frage": "How many dream symbols does the app include?",
         "antwort": [
-          "Currently 124, divided into eight areas: animals, nature and weather, people and relationships, places and buildings, actions and experiences, objects, body, and colors."
+          "Currently over 400, divided into twelve areas: animals, nature and weather, people and relationships, places and buildings, actions and experiences, objects, body, colors, food and drink, faith and supernatural, danger and fear, as well as work, money, and school."
         ]
       },
       {
@@ -447,7 +455,7 @@
     "app": {
       "titel": "Choose your symbols in the app",
       "text": [
-        "In Tarot Cup, you choose your dream symbols from the eight categories or with the search. The reading brings them together with the feeling of your dream into the whole picture."
+        "In Tarot Cup, you choose your dream symbols from the twelve categories or with the search. The reading brings them together with the feeling of your dream into the whole picture."
       ]
     },
     "quellenTitel": "Sources",

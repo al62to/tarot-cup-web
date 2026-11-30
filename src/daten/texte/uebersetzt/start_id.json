@@ -168,10 +168,10 @@
  ],
  "traum": {
   "titel": "Tafsirkan mimpimu",
-  "text": "Bagaimana rasanya mimpimu, dan apa saja yang muncul di dalamnya? Di aplikasi Tarot Cup, kamu memilih perasaan itu, satu bidang kehidupan, dan hingga lima dari 124 simbol mimpi, misalnya kucing, air, atau jembatan. Dari situ tersusun pembacaan yang menceritakan apa kata tradisi tentang setiap simbol dan ditutup dengan saran."
+  "text": "Bagaimana rasanya mimpimu, dan apa saja yang muncul di dalamnya? Di aplikasi Tarot Cup, kamu memilih perasaan itu, satu bidang kehidupan, dan hingga lima dari lebih dari 400 simbol mimpi, misalnya kucing, air, atau jembatan. Dari situ tersusun pembacaan yang menceritakan apa kata tradisi tentang setiap simbol dan ditutup dengan saran."
  },
  "ratgeber": {
-  "titel": "*Pahami* tarot dan ampas kopi",
+  "titel": "*Pahami* tarot, ampas kopi, dan mimpi",
   "zeile": "Panduan",
   "eintraege": [
    {
@@ -185,6 +185,12 @@
     "text": "Dari kopi Turki hingga cangkir yang dibaca: ritualnya, bagian-bagian cangkir, dan simbol yang sering muncul.",
     "link": "Ke panduan ampas kopi",
     "ziel": "/id/membaca-ampas-kopi/"
+   },
+   {
+    "titel": "Apa arti mimpiku?",
+    "text": "Apa yang dikatakan buku tafsir mimpi kuno tentang simbol yang sering muncul dan bagaimana kamu menceritakan mimpimu dengan kata-kata sendiri.",
+    "link": "Ke panduan tafsir mimpi",
+    "ziel": "/id/arti-mimpi/"
    }
   ]
  },

@@ -168,10 +168,10 @@
  ],
  "traum": {
   "titel": "Interprete seu sonho",
-  "text": "Que sensação o sonho deixou e o que apareceu nele? No app Tarot Cup, você escolhe a sensação, uma área da vida e até cinco dos 124 símbolos de sonhos, como um gato, a água ou uma ponte. A partir disso surge uma leitura que conta o que a tradição diz sobre cada símbolo e termina com um conselho."
+  "text": "Que sensação o sonho deixou e o que apareceu nele? No app Tarot Cup, você escolhe a sensação, uma área da vida e até cinco de mais de 400 símbolos de sonhos, como um gato, a água ou uma ponte. A partir disso surge uma leitura que conta o que a tradição diz sobre cada símbolo e termina com um conselho."
  },
  "ratgeber": {
-  "titel": "*Entender* o tarô e a borra de café",
+  "titel": "*Entender* o tarô, a borra de café e os sonhos",
   "zeile": "Guia",
   "eintraege": [
    {
@@ -185,6 +185,12 @@
     "text": "Do café turco à xícara lida: o ritual, as áreas da xícara e os símbolos mais frequentes.",
     "link": "Ir para o guia da borra de café",
     "ziel": "/pt/leitura-da-borra-de-cafe/"
+   },
+   {
+    "titel": "Qual o significado do meu sonho?",
+    "text": "O que os antigos livros de sonhos dizem sobre os símbolos mais frequentes e como você conta o seu sonho com as suas próprias palavras.",
+    "link": "Ir para a interpretação dos sonhos",
+    "ziel": "/pt/significado-dos-sonhos/"
    }
   ]
  },
