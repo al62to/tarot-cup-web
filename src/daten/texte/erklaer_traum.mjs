@@ -305,6 +305,737 @@ export const erklaerTraum = {
         { angabe: 'Özder, Deva: İbn Sîrîn’den Tercüme Edilen Bir Rüya Tabirnamesi: „Hacı Muhammed Mostârî’nin Tabirnamesi“. Akademik Dil ve Edebiyat Dergisi 8 (1), 2024, S. 76–96. DOI 10.34083/akaded.1444029.', url: 'https://dergipark.org.tr/tr/download/article-file/3759037' },
       ],
     },
+    // AP-BL1 (30.11.2026): „Wovon die Welt träumt“. Text der Hauptsitzung aus der Recherche
+    // (deutung-unterlagen/berichte/apbl1/), geprüft gegen die Recherche; Ranglisten aus der eigenen Auswertung der
+    // Google-Suchvorschläge vom 30.11.2026. Erzeugt mit deutung-unterlagen/arbeit/apbl1/einbauen.py, nicht von Hand ändern.
+    welt: {
+      "metaTitel": "Wovon die Welt träumt: Traumsymbole in sechs Ländern | Tarot Cup",
+      "metaBeschreibung": "Die Schlange ist der meistgesuchte Traum in sechs Ländern. Was Mexiko, Brasilien, Indonesien, die Türkei und Deutschland in denselben Bildern lesen.",
+      "titel": "Wovon die Welt träumt",
+      "brotkrume": "Wovon die Welt träumt",
+      "tuerkischeBegriffe": [
+        "rüyada yılan görmek",
+        "rüyada … görmek",
+        "gündüz niyetine",
+        "hayır olsun",
+        "Hürriyet",
+        "Zurna"
+      ],
+      "fremdeBegriffe": [
+        {
+          "text": "o que significa sonhar com",
+          "lang": "pt"
+        },
+        {
+          "text": "sonhar com cobra",
+          "lang": "pt"
+        },
+        {
+          "text": "soñar con piojos",
+          "lang": "es"
+        },
+        {
+          "text": "Día de Muertos",
+          "lang": "es"
+        },
+        {
+          "text": "dream about …",
+          "lang": "en"
+        },
+        {
+          "text": "Oneirokritika",
+          "lang": "grc"
+        },
+        {
+          "text": "sonhar com …",
+          "lang": "pt"
+        },
+        {
+          "text": "Iškar Zaqīqu",
+          "lang": "akk"
+        },
+        {
+          "text": "soñar con …",
+          "lang": "es"
+        },
+        {
+          "text": "sonhar com",
+          "lang": "pt"
+        },
+        {
+          "text": "serpientes",
+          "lang": "es"
+        },
+        {
+          "text": "mimpi ular",
+          "lang": "id"
+        },
+        {
+          "text": "sonhei com",
+          "lang": "pt"
+        },
+        {
+          "text": "soñar con",
+          "lang": "es"
+        },
+        {
+          "text": "mimpi …",
+          "lang": "id"
+        },
+        {
+          "text": "víboras",
+          "lang": "es"
+        },
+        {
+          "text": "šāʾilu",
+          "lang": "akk"
+        },
+        {
+          "text": "jodoh",
+          "lang": "id"
+        }
+      ],
+      "kurzantwort": [
+        "Die Schlange ist der Traum, den Menschen in Brasilien, Mexiko, Indonesien, der Türkei, Deutschland und den USA am häufigsten nachschlagen. Das zeigt unsere Auswertung von 3.950 Google-Suchvorschlägen vom 30. November 2026: In vier der sechs Länder steht sie auf Platz 1, in den beiden anderen unter den ersten drei. Gedeutet wird sie überall anders. In Mexiko steht sie für Neid, in der Türkei für einen Feind, und nach der javanischen Überlieferung Indonesiens kündigt ihr Biss den künftigen Partner an."
+      ],
+      "inhaltTitel": "Inhalt",
+      "abschnitte": [
+        {
+          "kennung": "schlange",
+          "titel": "Welcher Traum wird am häufigsten gesucht?",
+          "absaetze": [
+            "Wer wissen will, was ein Traum bedeutet, fragt heute meist eine Suchmaschine. In Brasilien ist „sonhar com cobra“, von einer Schlange träumen, der erste Vorschlag, den Google zu „sonhar com“ macht. In der Türkei beginnt die Liste mit „rüyada yılan görmek“, in Indonesien mit „mimpi ular“. In Mexiko liegt die Schlange nach unserer Punktzählung ebenfalls vorn, in den USA auf Platz 2 und in Deutschland auf Platz 3.",
+            "Was die Schlange bedeutet, beantwortet jedes Land auf seine Weise. Mexikanische Portale lesen sie als Neid, Klatsch und Verrat aus dem nahen Umfeld. In Brasilien warnt sie im Volksglauben vor falschen Freunden, während psychologische Seiten darin Erneuerung sehen, weil sich die Schlange häutet. Deutsche Magazine deuten sie meist als verborgene Angst oder anstehende Veränderung. Türkische Seiten sehen in ihr einen versteckten Feind, je größer die Schlange, desto mächtiger der Gegner. Das steht schon im Traumbuch des Damaszener Gelehrten an-Nabulusi (1641 bis 1731), samt der Regel, dass schwarze Schlangen gefährlicher sind als weiße.",
+            "Den schärfsten Gegensatz gibt es innerhalb Indonesiens. Nach dem javanischen Primbon, einer Sammlung von Volksweisheit, kündigt ein Schlangenbiss Ledigen den künftigen Partner an, den *jodoh*. Die islamische Lesart, die indonesische Seiten nach dem Gelehrten Ibn Sirin wiedergeben, sieht in derselben Schlange einen Feind. Und in Mexiko galt sie im 16. Jahrhundert noch als Vorzeichen einer tödlichen Krankheit, so steht es in einer Liste von Nahua-Vorzeichen, die der Franziskaner Bernardino de Sahagún aufgezeichnet hat."
+          ]
+        },
+        {
+          "kennung": "meistgesucht",
+          "titel": "Was suchen die Menschen in jedem Land?",
+          "absaetze": [
+            "Nach der Schlange gehen die Länder eigene Wege. Läuse und Skorpione stehen nur in Brasilien und Mexiko weit vorn, und in Mexiko ist „soñar con piojos“, von Läusen träumen, sogar der allererste Vorschlag zu „soñar con“. Gold gehört nur in der Türkei zu den häufigsten Suchen, Hochzeit und Regen nur in Indonesien. In den USA tauchen Tornado und Alligator schon in der ersten Liste auf. In Deutschland beginnt die Liste zu „träumen von“ mit Verstorbenen.",
+            "Die Türkei fällt noch auf andere Weise auf: Fast jeder fünfte türkische Vorschlag nennt Trauben, Feigen, Walnüsse, Oliven oder etwas anderes zum Essen. Die Rangfolge passt zu dem, was große Portale selbst beobachten. Hürriyet nennt Schlange, Katze, Gold und Maus als die Träume, die in der Türkei am häufigsten gesehen werden, und in einer Liste der brasilianischen Plattform Personare stand die Schlange 2023 auf Platz 1. Hier die ersten fünf je Land:"
+          ],
+          "ranglisten": [
+            {
+              "land": "Brasilien",
+              "suchform": {
+                "text": "sonhar com …",
+                "lang": "pt"
+              },
+              "eintraege": [
+                "Schlange",
+                "Zähne",
+                "Ratten und Mäuse",
+                "Läuse",
+                "Geld"
+              ]
+            },
+            {
+              "land": "Mexiko",
+              "suchform": {
+                "text": "soñar con …",
+                "lang": "es"
+              },
+              "eintraege": [
+                "Schlange",
+                "Spinnen",
+                "Läuse",
+                "Ratten und Mäuse",
+                "Skorpione"
+              ]
+            },
+            {
+              "land": "Indonesien",
+              "suchform": {
+                "text": "mimpi …",
+                "lang": "id"
+              },
+              "eintraege": [
+                "Schlange",
+                "Hochzeit",
+                "Tod und Sterben",
+                "Baby und Geburt",
+                "Regen"
+              ]
+            },
+            {
+              "land": "Türkei",
+              "suchform": {
+                "text": "rüyada … görmek",
+                "lang": "tr"
+              },
+              "eintraege": [
+                "Schlange",
+                "Gold",
+                "Katze",
+                "Ratten und Mäuse",
+                "Meer"
+              ]
+            },
+            {
+              "land": "Deutschland",
+              "suchform": {
+                "text": "träumen von …",
+                "lang": "de"
+              },
+              "eintraege": [
+                "Schwangerschaft",
+                "Zähne",
+                "Schlange",
+                "Spinnen",
+                "Verstorbene"
+              ]
+            },
+            {
+              "land": "USA",
+              "suchform": {
+                "text": "dream about …",
+                "lang": "en"
+              },
+              "eintraege": [
+                "Zähne",
+                "Schlange",
+                "Schwangerschaft",
+                "Spinnen",
+                "Tornado"
+              ]
+            }
+          ]
+        },
+        {
+          "kennung": "ein-bild-fuenf-laender",
+          "titel": "Ein Bild, fünf Länder: Wie wird dasselbe Traumbild gedeutet?",
+          "absaetze": [
+            "Für die Bilder, die in mehreren Ländern oft gesucht werden, haben wir nachgelesen, was die großen Traumdeutungsseiten und die Volksüberlieferung in Mexiko, Brasilien, Indonesien, Deutschland und der Türkei heute dazu sagen. Jede Zeile fasst die verbreitete Lesart in eigenen Worten zusammen. Sie beschreibt, was die Überlieferung in dem Bild sieht, und ist keine Vorhersage."
+          ],
+          "vergleich": [
+            {
+              "bild": "Ausfallende Zähne",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Der bekannteste Volksglaube sieht den Verlust eines nahen Menschen, obere Zähne für wichtige, untere für fernere Personen; Portale lesen eher Stress."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Krankheit oder Tod in der Familie, sagt der Volksglaube; fällt der Zahn ohne Blut in die Hand, lesen manche Traumbücher Nachwuchs daraus."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Jeder Zahn steht für einen Angehörigen, obere für Männer, untere für Frauen; fällt er aus, wird jemand krank oder geht fort."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Fast nur psychologisch: Unsicherheit, Sorge um das eigene Ansehen oder die Angst, die Kontrolle zu verlieren."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Uneinheitlich: Sorgen, Verlust oder Abschied von einem nahen Menschen, auf anderen Seiten Gesundheit und langes Leben."
+                }
+              ],
+              "hinweis": "Diese Ordnung steht schon bei Artemidor im 2. Jahrhundert: Der Mund ist ein Haus, die Zähne sind seine Bewohner, oben die wichtigeren Angehörigen, unten die geringeren, rechts die Männer, links die Frauen (Buch I, Kapitel 31)."
+            },
+            {
+              "bild": "Hochzeit",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Ein bekannter Aberglaube dreht es um: Eine Hochzeit im Traum kündigt einen Todesfall an, ein Begräbnis eine Hochzeit."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Veränderung, gute Neuigkeiten und Wünsche, die sich erfüllen."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Gespalten: Bindung und Verantwortung in der islamischen Lesart, im javanischen Primbon teils eine Mahnung, auf die Gesundheit zu achten."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Ein Neuanfang, ein Übergang im Leben oder der Wunsch nach einer festen Bindung."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Eine stille Hochzeit oder ein Brautkleid gilt als frohe Nachricht, ein lautes Fest mit Trommel und Zurna als traurige."
+                }
+              ],
+              "hinweis": "Die Nähe von Hochzeit und Tod ist alt. Artemidor schrieb, beide drückten im Traum dasselbe aus, weil die Feierlichkeiten einander gleichen (Buch IV, Kapitel 30), und an-Nabulusi las eine Hochzeit mit Musik als Todesfall."
+            },
+            {
+              "bild": "Tod und Sterben",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Wandel, das Ende einer Lebensphase oder eine offene Frage in einer Beziehung."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Ein Abschnitt endet und ein neuer beginnt; stirbt ein lebender Mensch im Traum, geht es um die Beziehung zu ihm."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Im Primbon oft ein Zeichen für langes Leben oder das Ende von Sorgen."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Abschied von alten Gewohnheiten und Platz für etwas Neues."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Den eigenen Tod oder den eines Verwandten zu sehen, gilt als Zeichen für ein langes Leben."
+                }
+              ],
+              "hinweis": "Die türkische Lesart folgt dem Traumbuch, das Ibn Sirin zugeschrieben wird: Ein Tod ohne Krankheit und Vorzeichen bedeutet dort ein langes Leben."
+            },
+            {
+              "bild": "Verstorbene",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Der Tote gilt als Beschützer; manche raten danach zu weißer Kerze, einem Glas Wasser und einem Gebet, wie auf dem Altar zum Día de Muertos."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Trauer und Sehnsucht; im Spiritismus nach Allan Kardec auch ein echter Besuch, weil sich der Geist im Schlaf vom Körper lösen könne."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Vor allem ein Anstoß, für den Verstorbenen zu beten."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Meist ein Teil der Trauer: Sehnsucht, Trost oder etwas, das noch nicht ausgesprochen ist."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Meist günstig; spricht oder weint der Tote, soll man für ihn beten, Almosen geben und das Grab besuchen."
+                }
+              ],
+              "hinweis": "In Mexiko, Indonesien und der Türkei folgt auf diesen Traum oft ein Gebet oder eine Gabe für den Toten."
+            },
+            {
+              "bild": "Schwangerschaft und Baby",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Ein neues Vorhaben oder ein neuer Anfang, ausdrücklich keine Ankündigung einer echten Schwangerschaft."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Etwas Neues wächst. Eine echte Schwangerschaft kündigt im Volksglauben ein anderes Bild an, der Fisch."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Im Primbon Auskommen und Erfolg, für Ledige eine baldige Heirat."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Eine neue Lebensphase oder ein kreatives Vorhaben; nur bei echtem Kinderwunsch auch die Sehnsucht danach."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Glück und Segen; ein Mädchen gilt als noch günstiger als ein Junge."
+                }
+              ],
+              "hinweis": "Früher las man das Baby anders: an-Nabulusi sah in einem Säugling Sorge und Mühe, Artemidor in eigenen kleinen Kindern die Sorgen der Erziehung."
+            },
+            {
+              "bild": "Wasser",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Klares Wasser bedeutet Ruhe, trübes Probleme, eine Flut Gefühle, die einen überrollen."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Klares Wasser ist günstig, trübes deutet auf Sorgen oder Streit."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Klares Wasser ist ein Segen, trübes kündigt Schwierigkeiten an; bei der Flut sind sich die Seiten uneins."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Wasser spiegelt die Gefühle: klar heißt ausgeglichen, trüb belastet, eine Überschwemmung überfordert."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Klares Wasser verspricht Ruhe und eine bessere Lage, trübes Sorgen; eine Flut warnt vor Verlust oder Streit in der Familie."
+                }
+              ],
+              "hinweis": "Bei diesem Bild sind sich alle fünf Länder einig. Bei Sahagún war ein reißender Fluss, der einen fortträgt, noch ein Vorzeichen des Todes."
+            },
+            {
+              "bild": "Läuse",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Kleine, zähe Lasten und Menschen, die einem Kraft rauben; gut ist nur, sie im Traum zu töten."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Menschen oder Sorgen, die an einem zehren; einzelne Traumbücher lesen manche Varianten als unerwartetes Geld."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Im Primbon überraschend ein Glückszeichen für unerwartetes Einkommen, in der islamischen Lesart schädliche Menschen."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Hartnäckige Sorgen, die sich im Kopf festgesetzt haben, oder Menschen, die einem Energie rauben."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Selbst verlaust zu sein gilt als wachsender Wohlstand, Läuse im Haar eher als Sorgen."
+                }
+              ],
+              "hinweis": "Die türkische Geldlesart stammt von an-Nabulusi, der Läuse mit Geld gleichsetzte. In Mexiko hat sich diese Lesart nicht durchgesetzt."
+            },
+            {
+              "bild": "Kot",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Esoterische Seiten, allen voran die Fernsehwahrsagerin Mhoni Vidente, lesen viel Geld, psychologische etwas, das man loswerden will."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Die Traumbücher sehen fast durchweg Geld und Glück, am stärksten, wenn man hineintritt."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Im Primbon Geld und Auskommen: je mehr, desto mehr Glück."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Trotz des Ekels meist ein gutes Zeichen für Erfolg und Geld, psychologisch das Loslassen von Ballast."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Fremder Kot steht für unrechtes Geld, eigenen wegzuputzen für Erleichterung und Gewinn."
+                }
+              ],
+              "hinweis": "Kot als Geld steht schon bei an-Nabulusi, und mit ihm die Warnung vor unrechtem Geld."
+            },
+            {
+              "bild": "Hund",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Treue und Schutz; ein beißender Hund steht für Streit oder Verrat."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Meist gut: Treue und Freundschaft. Ein Biss oder ein schwarzer Hund mahnt zur Vorsicht."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "Eher ein Warnbild für Ärger und Missgunst; die klassisch-islamische Lesart sieht im Hund einen Menschen mit schlechtem Charakter."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Treue, Schutz und Freundschaft; ein beißender Hund zeigt Streit oder ein schlechtes Gewissen."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Eher ein Gegner oder ein unzuverlässiger Mensch als ein Freund; ein Biss bedeutet Schaden durch Nahestehende."
+                }
+              ],
+              "hinweis": "Beim Hund verläuft eine Grenze zwischen den Überlieferungen. Wo die islamische Traumliteratur die Lesart prägt, ist er ein Gegner, in Mexiko, Brasilien und Deutschland ein Freund."
+            },
+            {
+              "bild": "Gold",
+              "zeilen": [
+                {
+                  "land": "Mexiko",
+                  "text": "Glück und Wohlstand."
+                },
+                {
+                  "land": "Brasilien",
+                  "text": "Wohlstand und Fülle, je nach Bild auch eine Warnung vor Gier."
+                },
+                {
+                  "land": "Indonesien",
+                  "text": "In allen Lesarten ein gutes Zeichen für Auskommen und Segen."
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Reichtum, Sicherheit und Selbstwert, volkstümlich ein Glückssymbol."
+                },
+                {
+                  "land": "Türkei",
+                  "text": "Auf den großen Seiten meist Wohlstand und erfüllte Wünsche; ältere Lesarten sehen Kummer, und ein goldener Armreif gilt für Männer als ungünstig."
+                }
+              ],
+              "hinweis": "Das Traumbuch, das Ibn Sirin zugeschrieben wird, nennt Gold im Traum unerwünscht und begründet das mit dem Klang des Wortes und der gelben Farbe."
+            }
+          ]
+        },
+        {
+          "kennung": "gemeinsam",
+          "titel": "Was haben die Länder gemeinsam?",
+          "absaetze": [
+            "Drei Lesarten verbinden alle fünf Länder. Klares Wasser gilt überall als gut, trübes als schlecht. Den eigenen Tod lesen die großen Seiten nirgends als Ankündigung, in Indonesien und der Türkei steht er sogar für ein langes Leben. Und Kot bedeutet in Brasilien, Indonesien, der Türkei und auf vielen deutschen Seiten Geld.",
+            "Manche Lesarten reichen weit zurück. Die Ordnung der Zähne als Familie steht bei Artemidor im 2. Jahrhundert und bei an-Nabulusi (1641 bis 1731); die indonesische Fassung mit den Männern oben und den Frauen unten entspricht fast genau an-Nabulusi. Ob diese Lesarten jeweils direkt weitergegeben wurden, ist nicht belegt. Belegt ist, dass Artemidors Traumbuch im 9. Jahrhundert in Bagdad ins Arabische übersetzt wurde. Auch die Nähe von Hochzeit und Tod findet sich bei Artemidor, bei an-Nabulusi, im amerikanischen Traumbuch von Gustavus Hindman Miller aus dem Jahr 1901 und heute im mexikanischen Aberglauben."
+          ]
+        },
+        {
+          "kennung": "wie-alt",
+          "titel": "Wie alt ist die Traumdeutung?",
+          "absaetze": [
+            "Die Fragen, die heute in Suchmaschinen landen, haben Menschen schon vor fast 4.000 Jahren gestellt. Die Traumdeutung hatte eigene Bücher, Ämter und Orte. Hier die Stationen in Kürze; mehr zu Artemidor, Ibn Sirin, Freud und Jung steht in der [Geschichte der Traumdeutung](/traumdeutung-geschichte/)."
+          ],
+          "zeitstrahl": [
+            {
+              "zeit": "frühes 2. Jahrtausend v. Chr.",
+              "ort": "Mesopotamien",
+              "text": "Aus altbabylonischer Zeit stammen die ersten Sammlungen von Traumvorzeichen nach dem Muster „Wenn jemand im Traum … sieht, dann …“."
+            },
+            {
+              "zeit": "um 1220 v. Chr.",
+              "ort": "Deir el-Medina, Ägypten",
+              "text": "Ein Schreiber im Dorf der Arbeiter an den Königsgräbern besitzt ein Traumbuch, das jeden Traum als gut oder schlecht einstuft und das Wort „schlecht“ rot schreibt. Der Papyrus liegt heute im British Museum."
+            },
+            {
+              "zeit": "7. Jh. v. Chr.",
+              "ort": "Ninive, Assyrien",
+              "text": "In der Bibliothek des Königs Assurbanipal steht das Traumbuch *Iškar Zaqīqu*, elf Tafeln, drei davon mit Ritualen gegen böse Träume."
+            },
+            {
+              "zeit": "375 v. Chr.",
+              "ort": "Epidauros, Griechenland",
+              "text": "Im Heiligtum des Heilgottes Asklepios entsteht eine rund 74 Meter lange Schlafhalle, in der Kranke auf einen heilenden Traum warten."
+            },
+            {
+              "zeit": "um das 3. Jh. v. Chr.",
+              "ort": "China",
+              "text": "Die „Riten der Zhou“ beschreiben ein Amt für Traumdeutung mit zwei Beamten, zwei Schreibern und vier Gehilfen. Wie alt der Text genau ist, ist umstritten."
+            },
+            {
+              "zeit": "2. Jahrhundert",
+              "ort": "Kleinasien",
+              "text": "Artemidor von Daldis schreibt die *Oneirokritika*, das älteste erhaltene griechische Traumbuch."
+            },
+            {
+              "zeit": "7. Jahrhundert",
+              "ort": "Arabische Halbinsel",
+              "text": "Die Sure Yusuf des Korans erzählt von Josefs Träumen und vom Traum des Königs mit den sieben fetten und sieben mageren Kühen."
+            },
+            {
+              "zeit": "9. Jahrhundert",
+              "ort": "Bagdad",
+              "text": "Der Übersetzer Ḥunayn ibn Isḥāq überträgt Artemidors Traumbuch ins Arabische."
+            },
+            {
+              "zeit": "1641 bis 1731",
+              "ort": "Damaskus",
+              "text": "Der Gelehrte Abd al-Ghani an-Nabulusi schreibt ein Traumbuch, dem türkische Traumseiten bis heute folgen."
+            },
+            {
+              "zeit": "heute",
+              "ort": "Anatolien",
+              "text": "Wer niemanden hat, der einen Traum zum Guten deutet, erzählt ihn nach altem Brauch dem fließenden Wasser."
+            }
+          ]
+        },
+        {
+          "kennung": "rituale",
+          "titel": "Welche Rituale gehörten zum Träumen?",
+          "absaetze": [
+            "Wer in Epidauros auf einen Heiltraum hoffte, musste sich zuerst reinigen. Nach Bädern, Opfern und gemeinsamen Mahlzeiten schliefen die Kranken auf dem Boden der Schlafhalle, dem Abaton, und warteten darauf, dass Asklepios ihnen im Traum erschien. In der zweiten Hälfte des 4. Jahrhunderts v. Chr. ließ die Tempelverwaltung rund siebzig Heilungsgeschichten auf vier Steinstelen schreiben. In einer davon lachen Umstehende über einen Mann, der auf ein neues Auge hofft. Zweifel gehörten also schon damals dazu.",
+            "Traumdeuten war ein Beruf. In Mesopotamien hieß der Deuter *šāʾilu*, „der Fragende“. Aristandros von Telmessos deutete am Hof Philipps von Makedonien Träume und begleitete später Alexander den Großen auf seinen Feldzügen; Artemidor nennt ihn als einen seiner Vorgänger. In China führen die „Riten der Zhou“ ein eigenes Amt mit festem Personal.",
+            "Viele Überlieferungen regeln, wem man einen Traum erzählt. In der Sure Yusuf rät Jakob seinem Sohn, den Brüdern nichts von seinem Traum zu sagen, weil sie neidisch werden könnten (Koran 12:5). Nach einer Überlieferung bei al-Buchari erzählt man einen schönen Traum nur einem Menschen, der einen liebt, und einen schlechten niemandem. Der Babylonische Talmud kennt das „Verbessern“ eines Traums: Wer bedrückt aufwacht, erzählt ihn drei Freunden, und sie antworten ihm, der Traum sei gut (Berachot 55b). Das islamische Istichara-Gebet, die Bitte um Hilfe bei einer Entscheidung, ist im Hadith überliefert. Dass man danach schläft und auf ein Zeichen im Traum wartet, steht dort nicht; die Islam-Enzyklopädie der türkischen Diyanet-Stiftung nennt diese verbreitete Erwartung ohne religiöse Grundlage.",
+            "Einen schlechten Traum vergaß man nicht einfach, man gab ihn ab. In Assur erzählte man ihn einem Klumpen Ton oder Salz, sprach eine Beschwörung und warf den Klumpen ins Wasser: So wie er sich auflöst, sollte sich das Übel auflösen. In China schickte der Traumdeuter des Königs am Ende des Winters die schlechten Träume mit Gaben in alle vier Himmelsrichtungen.",
+            "In Anatolien hat die Volkskundlerin Ayşe Duvarcı festgehalten, wie man einen Traum erzählt. Man erzählt ihn nicht in der Nacht, beginnt mit der Formel *gündüz niyetine* und wartet auf die Antwort *hayır olsun*, „möge es gut sein“. Ist niemand da, der ihn zum Guten deutet, erzählt man ihn einem Brunnen, einer Quelle, einem Bach oder dem Meer. Dass dieser Brauch auf den assyrischen zurückgeht, ist nicht belegt, die Ähnlichkeit fällt trotzdem auf.",
+            "Auch das Traumtagebuch ist alt. Der griechische Redner Aelius Aristides schrieb, Asklepios habe ihm befohlen, seine Träume aufzuschreiben; das erste Buch seiner „Heiligen Berichte“ hält Träume aus einigen Wochen des Jahres 166 n. Chr. fest, jeden mit Datum. In der Spätantike riet Synesios von Kyrene, neben Tagebüchern auch „Nachtbücher“ zu führen. Die Schlafforschung bestätigt heute, dass sich Menschen an mehr Träume erinnern, wenn sie sie aufschreiben. Wie das geht, steht unter [Träume besser erinnern und aufschreiben](/traeume-erinnern/).",
+            "Belegt ist damit, wie alt und ernsthaft die Traumdeutung ist: Sie hatte Bücher, Ämter, Orte und feste Regeln. Ob ein Traum etwas über die Zukunft weiß, beweist das nicht. Die Überlieferung liest in Träumen Zeichen, die Psychologie eher Gefühle, Sorgen und Erinnerungen."
+          ]
+        },
+        {
+          "kennung": "methode",
+          "titel": "Wie sind die Zahlen entstanden?",
+          "absaetze": [
+            "Am 30. November 2026 haben wir die Suchvorschläge von Google für sechs Länder abgefragt, in der Landessprache, ohne Anmeldung und mit dem jeweiligen Land als Standort. Jedes Land hatte drei übliche Anfänge, etwa „sonhar com“, „sonhei com“ und „o que significa sonhar com“ für Brasilien, die Türkei zwei. Jeden Anfang haben wir einmal allein und einmal mit jedem Buchstaben dahinter abgefragt. Das ergab 444 Anfragen und 3.950 verschiedene Vorschläge.",
+            "Jeden Vorschlag haben wir einem Traumbild zugeordnet, sodass zum Beispiel „serpientes“ und „víboras“ zusammen als Schlange zählen. Für die Rangfolge zählt die Liste, die Google zu einem Anfang ohne weiteren Buchstaben zeigt: Platz 1 bringt zehn Punkte, Platz 10 einen. Vorschläge, die nach Glücksspielzahlen zu Träumen fragen, haben wir nicht gewertet.",
+            "Suchvorschläge zeigen eine Reihenfolge, keine Zahl der Suchen, und sie gelten für einen Tag. Die Liste sagt also, was in einem Land oft nachgeschlagen wird, nicht, wie oft Menschen etwas träumen. Die Lesarten stammen von den großen Traumdeutungsseiten und Magazinen des jeweiligen Landes, die wir am selben Tag gelesen haben."
+          ]
+        }
+      ],
+      "fragenTitel": "Häufige Fragen",
+      "fragen": [
+        {
+          "frage": "Welcher Traum wird am häufigsten gesucht?",
+          "antwort": [
+            "Die Schlange. In unserer Auswertung von 3.950 Google-Suchvorschlägen vom 30. November 2026 steht sie in allen sechs Ländern unter den ersten drei, in Brasilien, Mexiko, Indonesien und der Türkei auf Platz 1."
+          ]
+        },
+        {
+          "frage": "Was bedeutet es, von ausfallenden Zähnen zu träumen?",
+          "antwort": [
+            "Die Überlieferung bezieht jeden Zahn auf einen Angehörigen, so schon Artemidor im 2. Jahrhundert und heute viele Seiten in Mexiko, Brasilien und Indonesien. Deutsche Seiten lesen den Traum fast nur psychologisch, als Unsicherheit oder Angst vor Kontrollverlust."
+          ]
+        },
+        {
+          "frage": "Wie alt ist die Traumdeutung?",
+          "antwort": [
+            "Die ersten Sammlungen von Traumvorzeichen stammen aus Mesopotamien, aus dem frühen 2. Jahrtausend v. Chr. Das älteste erhaltene ägyptische Traumbuch ist über 3.200 Jahre alt."
+          ]
+        },
+        {
+          "frage": "Warum erzählt man in der Türkei einen Traum dem Wasser?",
+          "antwort": [
+            "Nach altem Brauch erzählt man einen Traum fließendem Wasser, wenn niemand da ist, der ihn zum Guten deutet. Einen ähnlichen Gedanken kannte schon Assyrien: Dort erzählte man einen bösen Traum einem Klumpen Ton, der dann ins Wasser kam."
+          ]
+        },
+        {
+          "frage": "Sagen Träume die Zukunft voraus?",
+          "antwort": [
+            "Dafür gibt es keinen Beleg. Belegt ist, wie lange und wie ernsthaft Menschen ihre Träume gedeutet haben. Die Überlieferung liest darin Zeichen, die Psychologie Gefühle, Sorgen und Erinnerungen."
+          ]
+        }
+      ],
+      "app": {
+        "titel": "Deinen eigenen Traum deuten",
+        "text": [
+          "In Tarot Cup erzählst du deinen Traum in eigenen Worten oder wählst aus über 400 Symbolen, von der Schlange bis zur Laus. Die Deutung erzählt, was die Überlieferung zu jedem Bild sagt."
+        ]
+      },
+      "quellenTitel": "Quellen",
+      "quellen": [
+        {
+          "angabe": "Eigene Auswertung: Google-Suchvorschläge für Brasilien, Mexiko, Indonesien, Türkei, Deutschland und USA, abgefragt am 30.11.2026 (444 Anfragen, 3.950 Vorschläge)."
+        },
+        {
+          "angabe": "Artemidoros aus Daldis: Symbolik der Träume. Übersetzt von Friedrich S. Krauss. A. Hartleben, Wien, Pest, Leipzig 1881, Buch I, Kap. 31 und Buch IV, Kap. 30 (Digitalisat der Bibliothèque interuniversitaire de santé, Paris).",
+          "url": "https://archive.org/details/BIUSante_55615"
+        },
+        {
+          "angabe": "an-Nābulusī, ʿAbd al-Ġanī: Taʿṭīr al-anām fī taʿbīr al-manām (Textausgabe OpenITI nach Shamela 1217).",
+          "url": "https://raw.githubusercontent.com/OpenITI/1150AH/master/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.TactirAnam/1143CabdGhaniNabulusi.TactirAnam.Shamela0001217-ara1"
+        },
+        {
+          "angabe": "Ibn Sīrīn (zugeschrieben): Muntaḫab al-kalām fī tafsīr al-aḥlām, Kap. 40 (al-Maktaba aš-Šāmila 21615, S. 550 f.).",
+          "url": "https://shamela.ws/book/21615/550"
+        },
+        {
+          "angabe": "Miller, Gustavus Hindman: Ten Thousand Dreams Interpreted. New York 1901, Eintrag „Wedding“ (Project Gutenberg #926).",
+          "url": "https://www.gutenberg.org/ebooks/926"
+        },
+        {
+          "angabe": "López Austin, Alfredo (Hg.): Augurios y abusiones (nach Bernardino de Sahagún). UNAM, Instituto de Investigaciones Históricas, S. 98 bis 103.",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/augurios/124_04_04_ListaAugurios.pdf"
+        },
+        {
+          "angabe": "Hürriyet Mahmure: Rüya Tabirleri, Rüyada yılan görmek ne anlama gelir? 2026.",
+          "url": "https://www.hurriyet.com.tr/mahmure/ruya-tabirleri/ruyada-yilan-gormek-ne-anlama-gelir-ruyada-siyah-yesil-sari-beyaz-kirmizi-ve-mavi-evde-yilan-gormek-ne-demek-41391472"
+        },
+        {
+          "angabe": "Hürriyet Mahmure: Rüya Tabirleri (mit der Liste der am häufigsten gesehenen Träume).",
+          "url": "https://www.hurriyet.com.tr/mahmure/ruya-tabirleri/"
+        },
+        {
+          "angabe": "NU Online: Tafsir mimpi tentang ular, 12.11.2023.",
+          "url": "https://nu.or.id/tafsir-mimpi/tafsir-mimpi-tentang-ular-dari-musuh-anak-hingga-kekayaan-Of1j4"
+        },
+        {
+          "angabe": "NU Online: Arti mimpi gigi copot atau goyang, 23.05.2021.",
+          "url": "https://nu.or.id/tafsir-mimpi/arti-mimpi-gigi-copot-atau-goyang-gBQmI"
+        },
+        {
+          "angabe": "Excélsior: Significado de soñar que se me caen los dientes.",
+          "url": "https://www.excelsior.com.mx/estilo-de-vida/significado-sonar-que-me-caen-dientes"
+        },
+        {
+          "angabe": "SDP Noticias: ¿Qué significa soñar con boda? 31.08.2023.",
+          "url": "https://www.sdpnoticias.com/estilo-de-vida/que-significa-sonar-con-boda-es-muerte-6-significados-ocultos-revelados/"
+        },
+        {
+          "angabe": "Publimetro México: Soñar con excremento, animales o muertos, 14.10.2025.",
+          "url": "https://www.publimetro.com.mx/entretenimiento/2025/10/14/sonar-con-excremento-animales-o-muertos-estas-predicciones-te-dicen-que-significan-tus-suenos/"
+        },
+        {
+          "angabe": "Personare: O que significa sonhar com cobra, aktualisiert 23.10.2026.",
+          "url": "https://www.personare.com.br/o-que-significa-sonhar-com-cobra-2-m6323"
+        },
+        {
+          "angabe": "A Gazeta: Quais são os sonhos mais pesquisados em 2023, 18.03.2023.",
+          "url": "https://www.agazeta.com.br/hz/viver-bem/quais-sao-os-sonhos-mais-pesquisados-em-2023-0323"
+        },
+        {
+          "angabe": "WeMystic Brasil: Sonhar com fezes.",
+          "url": "https://www.wemystic.com.br/sonhar-com-fezes/"
+        },
+        {
+          "angabe": "Kardecpedia: Allan Kardec, The Spirits' Book, Sleep and Dreams.",
+          "url": "https://kardecpedia.com/en/study-guide/2/the-spirits-book/152/book-two-the-spirit-world/chapter-viii-emancipation-of-the-soul/sleep-and-dreams"
+        },
+        {
+          "angabe": "Cosmopolitan: Traumdeutung Schlange.",
+          "url": "https://www.cosmopolitan.de/traumdeutung-schlange-was-will-sie-dir-sagen-126106.html"
+        },
+        {
+          "angabe": "Viabilia: Traumdeutung Zähne fallen aus.",
+          "url": "https://www.viabilia.de/traumdeutung/zaehne-fallen-aus/"
+        },
+        {
+          "angabe": "Bunte: Traumdeutung Kot.",
+          "url": "https://www.bunte.de/family/leben/traumdeutung-kot-so-deuten-sie-das-traumsymbol-richtig_9dd0f4f4-e861-4481-a5e7-ef2eaf99b7ea.html"
+        },
+        {
+          "angabe": "Oppenheim, A. Leo: The Interpretation of Dreams in the Ancient Near East. Transactions of the American Philosophical Society 46/3, 1956 (Eintrag CDLI).",
+          "url": "https://cdli.earth/artifacts/452625"
+        },
+        {
+          "angabe": "Butler, Sally A. L.: Mesopotamian Conceptions of Dreams and Dream Rituals. Ugarit-Verlag, Münster 1998.",
+          "url": "https://ccp.yale.edu/print/46316"
+        },
+        {
+          "angabe": "British Museum: The Dream Book (Papyrus Chester Beatty III, EA 10683), bei Google Arts and Culture.",
+          "url": "https://artsandculture.google.com/asset/the-dream-book/MwFiHsBS2T_Qug"
+        },
+        {
+          "angabe": "Promenade dans le sanctuaire d'Asklépios à Épidaure. Kulturportal der Argolis.",
+          "url": "https://www.argolisculture.gr/media/1594/promenade-dans-le-sanctuaire-d-askle-pios.pdf"
+        },
+        {
+          "angabe": "Gregis, G.: Healings by Asclepius in Epidaurus. Axon 1/2, 2017.",
+          "url": "https://edizionicafoscari.unive.it/en/edizioni/riviste/axon/2017/2/guarigioni-di-asclepio-a-epidauro/"
+        },
+        {
+          "angabe": "Zhouli, Chunguan zongbo (Wikisource, chinesisch).",
+          "url": "https://zh.wikisource.org/wiki/周禮/春官宗伯"
+        },
+        {
+          "angabe": "Fahd, Toufic (Hg.): Artémidore d'Éphèse, Le livre des songes, traduit du grec en arabe par Ḥunayn b. Isḥāq. Damaskus 1964.",
+          "url": "https://zenon.dainst.org/Record/003063339/Description"
+        },
+        {
+          "angabe": "Koran, Sure 12, Vers 5 (quran.com).",
+          "url": "https://quran.com/12/5"
+        },
+        {
+          "angabe": "Sahih al-Bukhari 7044 (sunnah.com).",
+          "url": "https://sunnah.com/bukhari:7044"
+        },
+        {
+          "angabe": "Babylonischer Talmud, Berachot 55b (Sefaria).",
+          "url": "https://www.sefaria.org/Berakhot.55b"
+        },
+        {
+          "angabe": "Öğüt, Salim: İstihâre. In: TDV İslâm Ansiklopedisi, Bd. 23, İstanbul 2001.",
+          "url": "https://islamansiklopedisi.org.tr/istihare"
+        },
+        {
+          "angabe": "Duvarcı, Ayşe: Uyku Folkloru. Beitrag zum Symposium zu Ehren von Mine Mengi, Çukurova Üniversitesi, S. 508.",
+          "url": "https://turkoloji.cu.edu.tr/mine_mengi_sempozyum/ayse_duvarci_uyku_folkloru.pdf"
+        },
+        {
+          "angabe": "Synesios von Kyrene: Über die Träume, Abschnitt 12 (Übersetzung A. Fitzgerald, Livius.org).",
+          "url": "https://livius.org/sources/content/synesius/synesius-dreams/synesius-dreams-12"
+        }
+      ]
+    },
   },
 
   tr: {
@@ -608,6 +1339,748 @@ export const erklaerTraum = {
         { angabe: 'Cleveland Clinic: What Can You Learn From Dream Journaling? with Alaina Tiani, PhD. Health Essentials Podcast, 08.05.2024.', url: 'https://my.clevelandclinic.org/podcasts/health-essentials/what-can-you-learn-from-dream-journaling-with-alaina-tiani' },
         { angabe: 'Özder, Deva: İbn Sîrîn’den Tercüme Edilen Bir Rüya Tabirnamesi: “Hacı Muhammed Mostârî’nin Tabirnamesi”. Akademik Dil ve Edebiyat Dergisi 8 (1), 2024, s. 76–96. DOI 10.34083/akaded.1444029.', url: 'https://dergipark.org.tr/tr/download/article-file/3759037' },
       ],
+    },
+    // AP-BL1 (30.11.2026): „Wovon die Welt träumt“, türkisch von Gemini 3.1 Pro aus dem Deutschen, geprüft (berichte/apbl1/pruefung_tr.md).
+    welt: {
+      "metaTitel": "Dünya Ne Rüya Görüyor: Altı Ülkede Rüya Sembolleri | Tarot Cup",
+      "metaBeschreibung": "Altı ülkede en çok aranan rüya sembolü yılan. Meksika, Brezilya, Endonezya, Türkiye ve Almanya'da rüyada yılan görmek ve diğer semboller ne anlama geliyor?",
+      "titel": "Dünya Ne Rüya Görüyor",
+      "brotkrume": "Dünya Ne Rüya Görüyor",
+      "tuerkischeBegriffe": [],
+      "fremdeBegriffe": [
+        {
+          "text": "o que significa sonhar com",
+          "lang": "pt"
+        },
+        {
+          "text": "soñar con piojos",
+          "lang": "es"
+        },
+        {
+          "text": "sonhar com cobra",
+          "lang": "pt"
+        },
+        {
+          "text": "Día de Muertos",
+          "lang": "es"
+        },
+        {
+          "text": "dream about …",
+          "lang": "en"
+        },
+        {
+          "text": "Oneirokritika",
+          "lang": "grc"
+        },
+        {
+          "text": "sonhar com …",
+          "lang": "pt"
+        },
+        {
+          "text": "Iškar Zaqīqu",
+          "lang": "akk"
+        },
+        {
+          "text": "soñar con …",
+          "lang": "es"
+        },
+        {
+          "text": "sonhei com",
+          "lang": "pt"
+        },
+        {
+          "text": "sonhar com",
+          "lang": "pt"
+        },
+        {
+          "text": "serpientes",
+          "lang": "es"
+        },
+        {
+          "text": "mimpi ular",
+          "lang": "id"
+        },
+        {
+          "text": "soñar con",
+          "lang": "es"
+        },
+        {
+          "text": "mimpi …",
+          "lang": "id"
+        },
+        {
+          "text": "víboras",
+          "lang": "es"
+        },
+        {
+          "text": "šāʾilu",
+          "lang": "akk"
+        },
+        {
+          "text": "jodoh",
+          "lang": "id"
+        },
+        {
+          "text": "Symbolik der Träume",
+          "lang": "de"
+        },
+        {
+          "text": "Primbon",
+          "lang": "id"
+        },
+        {
+          "text": "träumen von",
+          "lang": "de"
+        },
+        {
+          "text": "träumen von …",
+          "lang": "de"
+        },
+        {
+          "text": "Abaton",
+          "lang": "grc"
+        }
+      ],
+      "kurzantwort": [
+        "Yılan, Brezilya, Meksika, Endonezya, Türkiye, Almanya ve ABD'de insanların en çok aradığı rüya sembolü. 30 Kasım 2026 tarihli 3.950 Google arama önerisi incelememiz bunu gösteriyor: Yılan altı ülkenin dördünde birinci, diğer ikisinde ise ilk üçte yer alıyor. Ancak rüyada yılan görmek her yerde farklı yorumlanıyor. Meksika'da kıskançlık, Türkiye'de bir düşman anlamına gelirken, Endonezya'nın Cava geleneğine göre yılan ısırığı bekârlar için müstakbel eşi müjdeliyor."
+      ],
+      "inhaltTitel": "İçindekiler",
+      "abschnitte": [
+        {
+          "kennung": "schlange",
+          "titel": "Rüya Tabirinde En Çok Aranan Sembol Hangisi?",
+          "absaetze": [
+            "Bir rüyanın ne anlama geldiğini bilmek isteyenler bugün genellikle arama motorlarına başvuruyor. Brezilya'da Google'ın “sonhar com” (rüyada görmek) araması için sunduğu ilk öneri “sonhar com cobra”, yani rüyada yılan görmek. Liste Türkiye'de “rüyada yılan görmek”, Endonezya'da ise “mimpi ular” ile başlıyor. Puanlamamıza göre yılan Meksika'da da ilk sırada, ABD'de ikinci ve Almanya'da üçüncü sırada yer alıyor.",
+            "Yılanın ne anlama geldiğine her ülke kendi kültürüne göre cevap veriyor. Meksika'daki portallar bunu yakın çevreden gelen kıskançlık, dedikodu ve ihanet olarak okuyor. Brezilya'da halk inancı yılanı sahte dostlara karşı bir uyarı sayarken, psikolojik siteler yılan deri değiştirdiği için bunda bir yenilenme görüyor. Alman dergileri yılanı çoğunlukla gizli bir korku ya da yaklaşan bir değişim olarak yorumluyor. Türk siteleri ise rüyada yılan görmeyi gizli bir düşman olarak kabul ediyor; yılan ne kadar büyükse düşman da o kadar güçlü sayılıyor. Bu kural, siyah yılanların beyazlardan daha tehlikeli olduğu detayıyla birlikte, daha o dönemde Şamlı âlim Nablusî'nin (1641 ile 1731 yılları arasında yaşadı) rüya kitabında geçer.",
+            "En keskin zıtlık Endonezya'nın kendi içinde görülüyor. Bir halk bilgeliği derlemesi olan Cava *Primbon*'una göre, rüyada yılanın ısırması bekârlar için müstakbel eşi, yani *jodoh*'u müjdeliyor. Endonezyalı sitelerin âlim İbn Sîrîn'e dayandırdığı İslami yoruma göreyse aynı yılan bir düşman. Meksika'da ise 16. yüzyılda yılan ölümcül bir hastalığın habercisi sayılıyordu; Fransisken Bernardino de Sahagún'un kaydettiği Nahua alametleri listesinde böyle geçiyor."
+          ]
+        },
+        {
+          "kennung": "meistgesucht",
+          "titel": "Ülkelere Göre İnsanlar En Çok Hangi Rüyaları Arıyor?",
+          "absaetze": [
+            "Yılandan sonra ülkelerin arayışları farklılaşıyor. Bit ve akrep sadece Brezilya ve Meksika'da üst sıralarda; Meksika'da *soñar con piojos* (rüyada bit görmek), hatta *soñar con* yazınca çıkan ilk öneri. Altın sadece Türkiye'de en çok arananlar arasında yer alırken, düğün ve yağmur yalnızca Endonezya'da öne çıkıyor. ABD'de hortum ve timsah daha ilk listede karşımıza çıkıyor. Almanya'da ise *träumen von* (rüyada görmek) listesi ölülerle başlıyor.",
+            "Türkiye başka bir yönüyle daha dikkat çekiyor: Türkçe önerilerin neredeyse beşte biri üzüm, incir, ceviz, zeytin gibi yiyeceklerden oluşuyor. Bu sıralama, büyük portalların kendi gözlemleriyle de uyuşuyor. Hürriyet, Türkiye'de en çok görülen rüyalar olarak yılan, kedi, altın ve fareyi sayıyor; Brezilya platformu Personare'nin bir listesinde ise yılan 2023 yılında 1 numaraydı. Ülkelere göre ilk beş rüya sembolü şöyle:"
+          ],
+          "ranglisten": [
+            {
+              "land": "Brezilya",
+              "suchform": {
+                "text": "sonhar com …",
+                "lang": "pt"
+              },
+              "eintraege": [
+                "Yılan",
+                "Dişler",
+                "Fare",
+                "Bit",
+                "Para"
+              ]
+            },
+            {
+              "land": "Meksika",
+              "suchform": {
+                "text": "soñar con …",
+                "lang": "es"
+              },
+              "eintraege": [
+                "Yılan",
+                "Örümcek",
+                "Bit",
+                "Fare",
+                "Akrep"
+              ]
+            },
+            {
+              "land": "Endonezya",
+              "suchform": {
+                "text": "mimpi …",
+                "lang": "id"
+              },
+              "eintraege": [
+                "Yılan",
+                "Düğün",
+                "Ölüm",
+                "Bebek ve doğum",
+                "Yağmur"
+              ]
+            },
+            {
+              "land": "Türkiye",
+              "suchform": {
+                "text": "rüyada … görmek",
+                "lang": "tr"
+              },
+              "eintraege": [
+                "Yılan",
+                "Altın",
+                "Kedi",
+                "Fare",
+                "Deniz"
+              ]
+            },
+            {
+              "land": "Almanya",
+              "suchform": {
+                "text": "träumen von …",
+                "lang": "de"
+              },
+              "eintraege": [
+                "Hamilelik",
+                "Dişler",
+                "Yılan",
+                "Örümcek",
+                "Ölüler"
+              ]
+            },
+            {
+              "land": "ABD",
+              "suchform": {
+                "text": "dream about …",
+                "lang": "en"
+              },
+              "eintraege": [
+                "Dişler",
+                "Yılan",
+                "Hamilelik",
+                "Örümcek",
+                "Hortum"
+              ]
+            }
+          ]
+        },
+        {
+          "kennung": "ein-bild-fuenf-laender",
+          "titel": "Bir Sembol, Beş Ülke: Aynı Rüya Nasıl Yorumlanıyor?",
+          "absaetze": [
+            "Birden fazla ülkede sıkça aranan rüya sembolleri için Meksika, Brezilya, Endonezya, Almanya ve Türkiye'deki büyük rüya tabiri sitelerinin ve halk inançlarının bugün neler söylediğini inceledik. Her satır, yaygın yorumu kendi kelimelerimizle özetliyor. Bu satırlar o kültürün sembolde ne gördüğünü açıklıyor, geleceğe dair bir tahmin sunmuyor."
+          ],
+          "vergleich": [
+            {
+              "bild": "Diş dökülmesi",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "En bilinen halk inancı bunu yakın birinin kaybı sayıyor; üst dişler önemli, alt dişler daha uzak kişileri temsil ediyor. Siteler ise daha çok stres olarak okuyor."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Halk inancına göre ailede hastalık veya ölüm. Diş kanamadan ele düşerse, bazı rüya kitapları bunu yeni bir bebek olarak okuyor."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Her diş bir akrabayı simgeliyor; üsttekiler erkekleri, alttakiler kadınları. Diş düşerse biri hastalanır ya da uzağa gider."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Neredeyse tamamen psikolojik: Güvensizlik, itibar kaybetme endişesi ya da kontrolü yitirme korkusu."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Farklı yorumlanıyor: Endişe ya da yakın birini kaybetme, ondan ayrılma; başka sitelere göreyse sağlık ve uzun ömür."
+                }
+              ],
+              "hinweis": "Bu sıralama 2. yüzyılda Artemidoros'ta da geçiyor: Ağız bir evdir, dişler ev halkıdır; üsttekiler daha önemli akrabaları, alttakiler daha az önemli olanları, sağdakiler erkekleri, soldakiler kadınları temsil eder (Kitap I, Bölüm 31)."
+            },
+            {
+              "bild": "Düğün",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Bilinen bir batıl inanç bunu tersine çeviriyor: Rüyada düğün görmek bir ölümü, cenaze görmek ise düğünü haber veriyor."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Değişim, iyi haberler ve gerçekleşen dilekler."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "İkiye ayrılıyor: İslami yorumda bağ ve sorumluluk, Cava Primbon'unda ise kimi zaman sağlığa dikkat etme uyarısıdır."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Yeni bir başlangıç, hayatta bir geçiş dönemi veya ciddi bir ilişki arzusu."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Sessiz bir düğün veya gelinlik müjdeli bir haber, davullu zurnalı gürültülü bir düğün ise üzücü bir haber sayılıyor."
+                }
+              ],
+              "hinweis": "Düğün ile ölüm arasındaki yakınlık eski bir inanış. Artemidoros, kutlamalar birbirine benzediği için rüyada ikisinin de aynı anlama geldiğini yazmıştı (Kitap IV, Bölüm 30); Nablusî de müzikli bir düğünü ölüm olarak yorumlamıştı."
+            },
+            {
+              "bild": "Ölmek ve ölüm",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Değişim, hayatın bir döneminin bitişi veya bir ilişkideki çözülmemiş bir mesele."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Bir dönemin bitip yenisinin başlaması; rüyada yaşayan biri ölürse, mesele o kişiyle olan ilişkidir."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Primbon'da genellikle uzun ömür veya dertlerin bitmesi anlamına geliyor."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Eski alışkanlıkları bırakıp yeni bir şeye yer açmak."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Kendi ölümünü ya da bir akrabanın ölümünü görmek uzun bir ömrün işareti sayılıyor."
+                }
+              ],
+              "hinweis": "Türkiye'deki bu yorum, İbn Sîrîn'e atfedilen rüya kitabına dayanıyor: Hastalık ve başka bir alamet olmadan gerçekleşen ölüm, uzun bir ömür anlamına geliyor."
+            },
+            {
+              "bild": "Ölüler",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Ölü koruyucu kabul ediliyor; bazıları uyandıktan sonra Día de Muertos (Ölüler Günü) sunağında olduğu gibi beyaz bir mum yakıp bir bardak su koyarak dua etmeyi öneriyor."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Yas ve özlem. Allan Kardec'in spiritizm öğretisinde, ruh uykuda bedenden ayrılabildiği için bu aynı zamanda gerçek bir ziyarettir."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Her şeyden önce ölen kişi için dua etmeye bir çağrıdır."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Genelde yas sürecinin bir parçası: Özlem, teselli ya da henüz söylenmemiş sözler."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Çoğunlukla hayırlı sayılıyor. Ölü konuşur veya ağlarsa, onun için dua etmek, sadaka vermek ve kabrini ziyaret etmek tavsiye edilir."
+                }
+              ],
+              "hinweis": "Meksika, Endonezya ve Türkiye'de bu rüyanın ardından genellikle ölen kişi için dua edilir veya sadaka verilir."
+            },
+            {
+              "bild": "Hamilelik ve bebek",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Yeni bir proje veya başlangıç. Siteler bunun gerçek bir hamileliği haber vermediğini özellikle belirtir."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Yeni bir şeyin gelişmesi. Halk inancına göre gerçek bir hamileliği başka bir sembol haber verir: Balık."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Primbon'da rızık ve başarı, bekârlar içinse yakında evlilik."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Hayatta yeni bir dönem veya yaratıcı bir adım; sadece gerçekten çocuk isteyenlerde bu arzunun bir yansıması."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Mutluluk ve bereket; kız çocuğu görmek erkek çocuğundan bile daha hayırlı sayılıyor."
+                }
+              ],
+              "hinweis": "Eskiden bebek farklı okunurdu: Nablusî emzikteki bebekte dert ve yorgunluk görmüş, Artemidoros ise insanın kendi küçük çocuklarını görmesini yetiştirme zahmeti olarak yorumlamıştı."
+            },
+            {
+              "bild": "Su",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Berrak su huzur, bulanık su sorunlar; sel ise insanı ezip geçen duygular anlamına geliyor."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Berrak su hayırlıdır, bulanık su ise dert veya kavgaya işaret eder."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Berrak su berekettir, bulanık su zorlukları haber verir. Sel konusunda siteler farklı yorumlar yapar."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Su duyguları yansıtır: Berrak dengeli, bulanık yük altında, sel ise bunalmış hissetmektir."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Berrak su huzur ve iyi bir durum, bulanık su dert getirir; sel, ailede kayıp veya kavgaya karşı uyarır."
+                }
+              ],
+              "hinweis": "Bu sembolde beş ülkenin tamamı hemfikir. Sahagún'da ise insanı sürükleyen coşkun bir nehir o dönemde bir ölüm alameti sayılıyordu."
+            },
+            {
+              "bild": "Bit",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Küçük, inatçı dertler ve insanın enerjisini emen kişiler; iyi olan tek şey onları rüyada öldürmektir."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "İnsanı tüketen insanlar veya dertler; bazı rüya kitapları bazı türlerini beklenmedik para olarak yorumluyor."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Primbon'da şaşırtıcı şekilde beklenmedik kazanca işaret eden bir uğur sayılırken, İslami yorumda zarar veren insanları temsil ediyor."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Kafaya yerleşmiş inatçı dertler veya insanın enerjisini çalan kişiler."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Rüyada bitlendiğini görmek artan zenginlik sayılırken, saçta bit görmek daha çok dert anlamına geliyor."
+                }
+              ],
+              "hinweis": "Türkiye'medeki para yorumu, biti parayla bir tutan Nablusî'den geliyor. Meksika'da bu yorum yerleşmemiş."
+            },
+            {
+              "bild": "Dışkı",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Başta televizyon kâhini Mhoni Vidente olmak üzere ezoterik siteler çok para, psikolojik olanlar ise insanın kurtulmak istediği bir şey olarak okuyor."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Rüya kitapları bunu neredeyse tamamen para ve şans olarak görüyor, özellikle de üzerine basılırsa."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Primbon'da para ve geçim: Ne kadar çoksa o kadar büyük şans."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Tiksintiye rağmen genelde başarı ve para için iyi bir işaret, psikolojik olarak da bir yükten kurtulmak."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Başkasına ait olan haksız kazancı, kendininkini temizlemek ise rahatlama ve kârı temsil ediyor."
+                }
+              ],
+              "hinweis": "Dışkının para sayılması ve haksız kazanç uyarısı daha o dönemde Nablusî'nin rüya kitabında geçer."
+            },
+            {
+              "bild": "Köpek",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Sadakat ve koruma; ısıran bir köpek kavga veya ihaneti temsil ediyor."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Genelde iyi: Sadakat ve dostluk. Bir ısırık veya siyah bir köpek ise dikkatli olmaya çağırıyor."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Daha çok öfke ve kıskançlığa dair uyarıcı bir sembol; klasik İslami yorum köpekte kötü huylu bir insan görüyor."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Sadakat, koruma ve dostluk; ısıran köpek kavgayı veya kötü bir vicdanı gösteriyor."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Bir dosttan ziyade bir düşman veya güvenilmez bir kişi; ısırık, yakınlardan gelecek zarar anlamına geliyor."
+                }
+              ],
+              "hinweis": "Köpek söz konusu olduğunda gelenekler arasında belirgin bir sınır var. İslami rüya literatürünün şekillendirdiği yorumlarda o bir düşman iken, Meksika, Brezilya ve Almanya'da bir dosttur."
+            },
+            {
+              "bild": "Altın",
+              "zeilen": [
+                {
+                  "land": "Meksika",
+                  "text": "Şans ve refah."
+                },
+                {
+                  "land": "Brezilya",
+                  "text": "Rüyanın ayrıntısına göre refah ve bolluk ya da açgözlülük uyarısı."
+                },
+                {
+                  "land": "Endonezya",
+                  "text": "Tüm yorumlarda geçim ve bereket için iyi bir işaret."
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Zenginlik, güvenlik ve özdeğer, halk arasında bir şans sembolü."
+                },
+                {
+                  "land": "Türkiye",
+                  "text": "Büyük sitelerde genelde refah ve gerçekleşen dilekler; eski tabirler dert görür, ayrıca rüyada altın bilezik takmak erkekler için hayırsız sayılır."
+                }
+              ],
+              "hinweis": "İbn Sîrîn'e atfedilen rüya kitabı, kelimenin tınısı ve sarı renginden dolayı rüyada altını istenmeyen bir sembol olarak nitelendiriyor."
+            }
+          ]
+        },
+        {
+          "kennung": "gemeinsam",
+          "titel": "Hangi Konularda Ortak Düşünüyorlar?",
+          "absaetze": [
+            "Tüm ülkeleri birleştiren üç yorum var. Berrak su her yerde iyi, bulanık su ise kötü sayılıyor. Büyük sitelerin hiçbiri insanın kendi ölümünü gerçek bir ölümün habercisi olarak okumuyor; hatta Endonezya ve Türkiye'de bu, uzun ömür anlamına geliyor. Dışkı ise Brezilya, Endonezya, Türkiye ve birçok Alman sitesinde para demek.",
+            "Bazı yorumların kökleri çok eskiye uzanıyor. Dişlerin ev halkı olarak sıralanması 2. yüzyılda Artemidoros'ta ve Nablusî'de (1641 ile 1731 yılları arasında yaşadı) var; Endonezya'daki yorum erkeklerin üstte, kadınların altta olduğu haliyle Nablusî ile neredeyse tamamen aynı. Bu yorumların doğrudan aktarılıp aktarılmadığı belgelenmiş değil. Belgelenen ise Artemidoros'un rüya kitabının 9. yüzyılda Bağdat'ta Arapçaya çevrildiği. Düğün ve ölüm arasındaki yakınlık da Artemidoros'ta, Nablusî'de, Gustavus Hindman Miller'in 1901 tarihli Amerikan rüya kitabında ve bugün Meksika'daki batıl inançlarda görülüyor."
+          ]
+        },
+        {
+          "kennung": "wie-alt",
+          "titel": "Rüya Tabiri Ne Kadar Eski?",
+          "absaetze": [
+            "İnsanlar bugün arama motorlarına yazdıkları soruları neredeyse 4.000 yıl önce de soruyordu. Rüya tabirinin kendi kitapları, memuriyetleri ve mekânları vardı. Aşağıda önemli dönemleri kısaca bulabilirsin; Artemidoros, İbn Sîrîn, Freud ve Jung hakkında daha fazlası [Rüya Tabirinin Tarihi](/tr/ruya-tabirinin-tarihi/) sayfasında anlatılıyor."
+          ],
+          "zeitstrahl": [
+            {
+              "zeit": "MÖ 2. binyıl başı",
+              "ort": "Mezopotamya",
+              "text": "“Eğer bir kişi rüyasında … görürse, o zaman …” kalıbında yazılmış ilk rüya alametleri derlemeleri Eski Babil dönemine uzanır."
+            },
+            {
+              "zeit": "MÖ 1220 civarı",
+              "ort": "Deir el-Medine, Mısır",
+              "text": "Kral mezarlarında çalışan işçilerin köyündeki bir kâtip, her rüyayı iyi ya da kötü olarak sınıflandıran ve “kötü” kelimesini kırmızıyla yazan bir rüya kitabına sahipti. Bu papirüs bugün British Museum'da."
+            },
+            {
+              "zeit": "MÖ 7. yy",
+              "ort": "Ninova, Asur",
+              "text": "Kral Asurbanipal'in kütüphanesinde, üçü kötü rüyalara karşı ritüeller içeren on bir tabletlik Iškar Zaqīqu rüya kitabı bulunuyor."
+            },
+            {
+              "zeit": "MÖ 375",
+              "ort": "Epidauros, Yunanistan",
+              "text": "Sağlık tanrısı Asklepios'un tapınağında, hastaların iyileştirici bir rüya görmek için uyudukları yaklaşık 74 metre uzunluğunda bir uyku salonu inşa ediliyor."
+            },
+            {
+              "zeit": "MÖ 3. yy civarı",
+              "ort": "Çin",
+              "text": "“Zhou Ayinleri”, iki memur, iki kâtip ve dört yardımcıdan oluşan bir rüya tabiri dairesini anlatır. Metnin tam olarak ne kadar eski olduğu ise tartışmalı."
+            },
+            {
+              "zeit": "2. yüzyıl",
+              "ort": "Anadolu",
+              "text": "Daldisli Artemidoros, günümüze ulaşan en eski Yunanca rüya kitabı olan Oneirokritika'yı yazıyor."
+            },
+            {
+              "zeit": "7. yüzyıl",
+              "ort": "Arap Yarımadası",
+              "text": "Kur'an'daki Yusuf Suresi, Hz. Yusuf'un rüyalarını ve kralın yedi semiz ve yedi cılız inek rüyasını anlatır."
+            },
+            {
+              "zeit": "9. yüzyıl",
+              "ort": "Bağdat",
+              "text": "Mütercim Huneyn bin İshak, Artemidoros'un rüya kitabını Arapçaya çeviriyor."
+            },
+            {
+              "zeit": "1641 ile 1731 arası",
+              "ort": "Şam",
+              "text": "Âlim Abdülgani en-Nablusî, Türk rüya sitelerinin bugün hâlâ izinden gittiği rüya kitabını kaleme alıyor."
+            },
+            {
+              "zeit": "bugün",
+              "ort": "Anadolu",
+              "text": "Rüyayı hayra yoracak kimsesi olmayanlar, eski bir âdete uyarak onu akan suya anlatıyor."
+            }
+          ]
+        },
+        {
+          "kennung": "rituale",
+          "titel": "Rüyalarla İlgili Hangi Ritüeller Vardı?",
+          "absaetze": [
+            "Epidauros'ta şifalı bir rüya umut edenlerin önce arınması gerekiyordu. Hastalar banyolardan, adaklardan ve birlikte yenilen yemeklerden sonra Abaton adlı uyku salonunun zemininde yatarak Asklepios'un rüyalarında görünmesini bekliyordu. MÖ 4. yüzyılın ikinci yarısında tapınak yönetimi, yetmiş civarında şifa hikâyesini dört dikilitaşa yazdırdı. Bunlardan birinde, yeni bir göze kavuşmayı uman bir adama etraftakiler güler. Yani şüphe o dönemde de vardı.",
+            "Rüya tabirciliği bir meslekti. Mezopotamya'da tabirciye “soran kişi” anlamında šāʾilu denirdi. Telmessoslu Aristandros, Makedonya Kralı II. Filip'in sarayında rüyaları yorumladı ve daha sonra seferlerinde Büyük İskender'e eşlik etti; Artemidoros onu öncüllerinden biri olarak anar. Çin'de ise “Zhou Ayinleri” sabit personeli olan ayrı bir devlet dairesinden bahseder.",
+            "Birçok gelenek, rüyanın kime anlatılacağını kurallara bağlar. Yusuf Suresi'nde Hz. Yakup, kıskanabilecekleri için oğluna rüyasını kardeşlerine anlatmamasını öğütler (Kur'an 12:5). Buhârî'deki bir hadise göre güzel bir rüya sadece insanı seven birine anlatılır, kötü bir rüya ise kimseye anlatılmaz. Babil Talmudu'nda bir rüyayı “düzeltme” âdeti geçer: Sıkıntıyla uyanan kişi rüyasını üç arkadaşına anlatır, onlar da rüyanın hayırlı olduğunu söyler (Berahot 55b). Karar verirken Allah'tan hayırlısını istemek için yapılan istihare duası hadislerde yer alır. Duadan sonra uyuyup rüyada bir işaret beklemek ise hadislerde geçmez; TDV İslâm Ansiklopedisi yaygın olan bu beklentinin dini bir dayanağı olmadığını belirtir.",
+            "Kötü bir rüya öylece unutulmaz, devredilirdi. Asur'da insanlar rüyayı bir kil veya tuz topağına anlatır, bir efsun (büyü sözü) okur ve topağı suya atardı: Topak suda nasıl eriyip dağılıyorsa, kötülük de öyle dağılıp gitmeliydi. Çin'de ise kralın rüya tabircisi, kışın sonunda kötü rüyaları hediyelerle birlikte dört ana yöne gönderirdi.",
+            "Halkbilimci Ayşe Duvarcı, Anadolu'da bir rüyanın nasıl anlatıldığını kaydetti. Rüya gece vakti anlatılmaz, söze “gündüz niyetine” formülüyle başlanır ve “hayır olsun” cevabı beklenir. Rüyayı hayra yoracak kimse yoksa bir kuyuya, pınara, dereye veya denize anlatılır. Bu geleneğin Asurlulara dayanıp dayanmadığı belgelenmiş değil, ancak benzerlik dikkat çekicidir.",
+            "Rüya günlüğü de eskiye dayanır. Yunan hatip Aelius Aristides, Asklepios'un rüyalarını yazmasını emrettiğini belirtir; “Kutsal Hikâyeler”inin ilk kitabı, MS 166 yılının birkaç haftasına ait rüyaları tarihleriyle birlikte kaydeder. Geç Antik Çağ'da Kireneli Synesios, günlüklerin yanı sıra “gece defterleri” tutmayı önerdi. Günümüzde uyku araştırmaları, rüyalarını yazan insanların onları daha iyi hatırladığını doğruluyor. Bunun nasıl yapılacağı [Rüyaları Hatırlamak ve Yazmak](/tr/ruyalari-hatirlamak/) sayfasında anlatılıyor.",
+            "Tüm bunlar rüya tabirinin ne kadar eski ve ciddiye alınan bir iş olduğunu belgeliyor: Kitapları, memuriyetleri, mekânları ve kesin kuralları vardı. Ancak bir rüyanın geleceği bildiği kanıtlanmış değildir. Gelenek rüyalarda işaretler okurken, psikoloji daha çok duyguları, endişeleri ve anıları görür."
+          ]
+        },
+        {
+          "kennung": "methode",
+          "titel": "Sayılar Nasıl Ortaya Çıktı?",
+          "absaetze": [
+            "30 Kasım 2026 tarihinde, altı ülke için Google arama önerilerini yerel dilde, oturum açmadan ve ilgili ülkeyi konum olarak belirleyerek sorguladık. Her ülkenin üç arama başlangıcı vardı (örneğin Brezilya için “sonhar com”, “sonhei com” ve “o que significa sonhar com”); sadece Türkiye'nin iki başlangıç kalıbı vardı. Her kalıbı bir kez tek başına ve ardından her harfi ekleyerek aradık. Bu işlem 444 sorgu ve 3.950 farklı öneriyle sonuçlandı.",
+            "Her öneriyi bir rüya sembolüyle eşleştirdik, böylece örneğin “serpientes” ve “víboras” birlikte yılan olarak sayıldı. Sıralama için Google'ın harf eklemeden gösterdiği listeyi baz aldık: 1. sıra on puan, 10. sıra bir puan getirdi. Şans oyunu sayılarını soran rüya aramalarını değerlendirmeye almadık.",
+            "Arama önerileri arama sayısını değil, bir sıralama gösterir ve tek bir gün için geçerlidir. Yani liste insanların ne sıklıkla rüya gördüğünü değil, o ülkede nelerin sıkça arandığını söyler. Yorumları ise aynı gün okuduğumuz, ilgili ülkenin büyük rüya tabiri sitelerinden ve dergilerinden derledik."
+          ]
+        }
+      ],
+      "fragenTitel": "Sıkça Sorulan Sorular",
+      "fragen": [
+        {
+          "frage": "En çok aranan rüya sembolü hangisi?",
+          "antwort": [
+            "Yılan. 30 Kasım 2026 tarihli 3.950 Google arama önerisini kapsayan incelememize göre, altı ülkenin tamamında ilk üçte yer alıyor; Brezilya, Meksika, Endonezya ve Türkiye'de ise 1. sırada."
+          ]
+        },
+        {
+          "frage": "Rüyada dişlerin döküldüğünü görmek ne anlama gelir?",
+          "antwort": [
+            "Geleneksel tabirler her dişi bir akrabayla eşleştirir. Bu, 2. yüzyılda Artemidoros'ta da geçiyor; bugün Meksika, Brezilya ve Endonezya'daki birçok site de böyle yorumluyor. Alman siteleri ise rüyayı neredeyse sadece psikolojik olarak okuyor; bunu güvensizlik veya kontrolü kaybetme korkusu sayıyor."
+          ]
+        },
+        {
+          "frage": "Rüya tabiri ne kadar eski?",
+          "antwort": [
+            "İlk rüya alametleri derlemeleri MÖ 2. binyılın başlarında Mezopotamya'da ortaya çıktı. Günümüze ulaşan en eski Mısır rüya kitabı ise 3.200 yıldan daha eskidir."
+          ]
+        },
+        {
+          "frage": "Türkiye'de rüya neden suya anlatılır?",
+          "antwort": [
+            "Eski bir âdete göre rüyayı hayra yoracak kimse yoksa rüya akan suya anlatılır. Asurlular da buna benzer bir düşünceye sahipti: Orada kötü bir rüya bir kil topağına anlatılır, o topak daha sonra suya atılırdı."
+          ]
+        },
+        {
+          "frage": "Rüyalar geleceği söyler mi?",
+          "antwort": [
+            "Buna dair hiçbir kanıt yok. Kanıtlanan şey, insanların ne kadar zamandır ve ne kadar ciddiyetle rüyalarını yorumladıklarıdır. Gelenek rüyalarda işaretler okurken, psikoloji duyguları, endişeleri ve anıları görür."
+          ]
+        }
+      ],
+      "app": {
+        "titel": "Kendi Rüyanı Yorumla",
+        "text": [
+          "Tarot Cup'ta rüyanı kendi kelimelerinle anlatabilir veya yılandan bite kadar 400'ü aşkın sembol arasından seçim yapabilirsin. Tabir, geleneğin her bir sembol için ne söylediğini anlatır."
+        ]
+      },
+      "quellenTitel": "Kaynaklar",
+      "quellen": [
+        {
+          "angabe": "Kendi incelememiz: Brezilya, Meksika, Endonezya, Türkiye, Almanya ve ABD için Google arama önerileri, 30.11.2026 tarihinde sorgulandı (444 sorgu, 3.950 öneri)."
+        },
+        {
+          "angabe": "Daldisli Artemidoros: Symbolik der Träume. Çeviren: Friedrich S. Krauss. A. Hartleben, Viyana, Peşte, Leipzig 1881, Kitap I, Bölüm 31 ve Kitap IV, Bölüm 30 (Paris Üniversitelerarası Sağlık Kütüphanesi dijital arşivi).",
+          "url": "https://archive.org/details/BIUSante_55615"
+        },
+        {
+          "angabe": "en-Nablusî, Abdülgani: Taʿṭīr al-anām fī taʿbīr al-manām (Shamela 1217'ye dayanan OpenITI metin yayını).",
+          "url": "https://raw.githubusercontent.com/OpenITI/1150AH/master/data/1143CabdGhaniNabulusi/1143CabdGhaniNabulusi.TactirAnam/1143CabdGhaniNabulusi.TactirAnam.Shamela0001217-ara1"
+        },
+        {
+          "angabe": "İbn Sîrîn (atfedilen): Muntaḫab al-kalām fī tafsīr al-aḥlām, Bölüm 40 (el-Mektebetü'ş-Şamile 21615, s. 550 vd.).",
+          "url": "https://shamela.ws/book/21615/550"
+        },
+        {
+          "angabe": "Miller, Gustavus Hindman: Ten Thousand Dreams Interpreted. New York 1901, “Wedding” maddesi (Project Gutenberg #926).",
+          "url": "https://www.gutenberg.org/ebooks/926"
+        },
+        {
+          "angabe": "López Austin, Alfredo (Ed.): Augurios y abusiones (Bernardino de Sahagún'a göre). UNAM, Instituto de Investigaciones Históricas, s. 98-103.",
+          "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/augurios/124_04_04_ListaAugurios.pdf"
+        },
+        {
+          "angabe": "Hürriyet Mahmure: Rüya Tabirleri, Rüyada yılan görmek ne anlama gelir? 2026.",
+          "url": "https://www.hurriyet.com.tr/mahmure/ruya-tabirleri/ruyada-yilan-gormek-ne-anlama-gelir-ruyada-siyah-yesil-sari-beyaz-kirmizi-ve-mavi-evde-yilan-gormek-ne-demek-41391472"
+        },
+        {
+          "angabe": "Hürriyet Mahmure: Rüya Tabirleri (en sık görülen rüyalar listesi ile).",
+          "url": "https://www.hurriyet.com.tr/mahmure/ruya-tabirleri/"
+        },
+        {
+          "angabe": "NU Online: Tafsir mimpi tentang ular, 12.11.2023.",
+          "url": "https://nu.or.id/tafsir-mimpi/tafsir-mimpi-tentang-ular-dari-musuh-anak-hingga-kekayaan-Of1j4"
+        },
+        {
+          "angabe": "NU Online: Arti mimpi gigi copot atau goyang, 23.05.2021.",
+          "url": "https://nu.or.id/tafsir-mimpi/arti-mimpi-gigi-copot-atau-goyang-gBQmI"
+        },
+        {
+          "angabe": "Excélsior: Significado de soñar que se me caen los dientes.",
+          "url": "https://www.excelsior.com.mx/estilo-de-vida/significado-sonar-que-me-caen-dientes"
+        },
+        {
+          "angabe": "SDP Noticias: ¿Qué significa soñar con boda? 31.08.2023.",
+          "url": "https://www.sdpnoticias.com/estilo-de-vida/que-significa-sonar-con-boda-es-muerte-6-significados-ocultos-revelados/"
+        },
+        {
+          "angabe": "Publimetro México: Soñar con excremento, animales o muertos, 14.10.2025.",
+          "url": "https://www.publimetro.com.mx/entretenimiento/2025/10/14/sonar-con-excremento-animales-o-muertos-estas-predicciones-te-dicen-que-significan-tus-suenos/"
+        },
+        {
+          "angabe": "Personare: O que significa sonhar com cobra, güncellenme 23.10.2026.",
+          "url": "https://www.personare.com.br/o-que-significa-sonhar-com-cobra-2-m6323"
+        },
+        {
+          "angabe": "A Gazeta: Quais são os sonhos mais pesquisados em 2023, 18.03.2023.",
+          "url": "https://www.agazeta.com.br/hz/viver-bem/quais-sao-os-sonhos-mais-pesquisados-em-2023-0323"
+        },
+        {
+          "angabe": "WeMystic Brasil: Sonhar com fezes.",
+          "url": "https://www.wemystic.com.br/sonhar-com-fezes/"
+        },
+        {
+          "angabe": "Kardecpedia: Allan Kardec, The Spirits' Book, Sleep and Dreams.",
+          "url": "https://kardecpedia.com/en/study-guide/2/the-spirits-book/152/book-two-the-spirit-world/chapter-viii-emancipation-of-the-soul/sleep-and-dreams"
+        },
+        {
+          "angabe": "Cosmopolitan: Traumdeutung Schlange.",
+          "url": "https://www.cosmopolitan.de/traumdeutung-schlange-was-will-sie-dir-sagen-126106.html"
+        },
+        {
+          "angabe": "Viabilia: Traumdeutung Zähne fallen aus.",
+          "url": "https://www.viabilia.de/traumdeutung/zaehne-fallen-aus/"
+        },
+        {
+          "angabe": "Bunte: Traumdeutung Kot.",
+          "url": "https://www.bunte.de/family/leben/traumdeutung-kot-so-deuten-sie-das-traumsymbol-richtig_9dd0f4f4-e861-4481-a5e7-ef2eaf99b7ea.html"
+        },
+        {
+          "angabe": "Oppenheim, A. Leo: The Interpretation of Dreams in the Ancient Near East. Transactions of the American Philosophical Society 46/3, 1956 (CDLI kaydı).",
+          "url": "https://cdli.earth/artifacts/452625"
+        },
+        {
+          "angabe": "Butler, Sally A. L.: Mesopotamian Conceptions of Dreams and Dream Rituals. Ugarit-Verlag, Münster 1998.",
+          "url": "https://ccp.yale.edu/print/46316"
+        },
+        {
+          "angabe": "British Museum: The Dream Book (Papyrus Chester Beatty III, EA 10683), Google Arts and Culture üzerinden.",
+          "url": "https://artsandculture.google.com/asset/the-dream-book/MwFiHsBS2T_Qug"
+        },
+        {
+          "angabe": "Promenade dans le sanctuaire d'Asklépios à Épidaure. Argolis kültür portalı.",
+          "url": "https://www.argolisculture.gr/media/1594/promenade-dans-le-sanctuaire-d-askle-pios.pdf"
+        },
+        {
+          "angabe": "Gregis, G.: Healings by Asclepius in Epidaurus. Axon 1/2, 2017.",
+          "url": "https://edizionicafoscari.unive.it/en/edizioni/riviste/axon/2017/2/guarigioni-di-asclepio-a-epidauro/"
+        },
+        {
+          "angabe": "Zhouli, Chunguan zongbo (Vikikaynak, Çince).",
+          "url": "https://zh.wikisource.org/wiki/周禮/春官宗伯"
+        },
+        {
+          "angabe": "Fahd, Toufic (Ed.): Artémidore d'Éphèse, Le livre des songes, traduit du grec en arabe par Ḥunayn b. Isḥāq. Şam 1964.",
+          "url": "https://zenon.dainst.org/Record/003063339/Description"
+        },
+        {
+          "angabe": "Kur'an, Yusuf Suresi, 5. Ayet (quran.com).",
+          "url": "https://quran.com/12/5"
+        },
+        {
+          "angabe": "Sahih-i Buhârî 7044 (sunnah.com).",
+          "url": "https://sunnah.com/bukhari:7044"
+        },
+        {
+          "angabe": "Babil Talmudu, Berahot 55b (Sefaria).",
+          "url": "https://www.sefaria.org/Berakhot.55b"
+        },
+        {
+          "angabe": "Öğüt, Salim: İstihâre. TDV İslâm Ansiklopedisi, c. 23, İstanbul 2001.",
+          "url": "https://islamansiklopedisi.org.tr/istihare"
+        },
+        {
+          "angabe": "Duvarcı, Ayşe: Uyku Folkloru. Mine Mengi Onuruna Sempozyum bildirisi, Çukurova Üniversitesi, s. 508.",
+          "url": "https://turkoloji.cu.edu.tr/mine_mengi_sempozyum/ayse_duvarci_uyku_folkloru.pdf"
+        },
+        {
+          "angabe": "Kireneli Synesios: Rüyalar Üzerine, 12. Bölüm (Çeviri: A. Fitzgerald, Livius.org).",
+          "url": "https://livius.org/sources/content/synesius/synesius-dreams/synesius-dreams-12"
+        }
+      ]
     },
   },
 };

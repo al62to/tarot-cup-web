@@ -55,7 +55,7 @@ export const store = {
 // (Weiterleitung auf /app/) ohne hl, dann zeigt Google Play die Sprache des Geräts.
 // Dazu je Erklärseite ein eigener Ort wissen_<nr> (AP-25, src/daten/erklaer.mjs, Nummer aus dem Auftrag).
 export const STORE_ORTE = ['kopf', 'start', 'kurzlink', 'fuss', 'traum'];
-const istStoreOrt = (ort) => STORE_ORTE.includes(ort) || /^wissen_([1-9]|1[0-9]|20)$/.test(ort);
+const istStoreOrt = (ort) => STORE_ORTE.includes(ort) || /^wissen_([1-9]|1[0-9]|2[01])$/.test(ort);
 const STORE_HL = {
   de: 'de', tr: 'tr', en: 'en', es: 'es', bs: 'bs', hr: 'hr', sr: 'sr', ro: 'ro', pt: 'pt-BR', fr: 'fr', id: 'id', hi: 'hi',
 };

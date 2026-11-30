@@ -35,6 +35,7 @@ export const ERKLAERSEITEN = [
   { schluessel: 'traumGeschichte', nr: 13, bereich: 'traum', text: 'geschichte', serie: 'woher', figur: 'erzaehler', pose: 'mond', eltern: null, verwandt: ['traumErinnern', 'traumSymbole', 'vergleich'] },
   { schluessel: 'traumErinnern', nr: 14, bereich: 'traum', text: 'erinnern', serie: 'sogehts', figur: 'erzaehlerin', pose: 'mond', eltern: null, verwandt: ['traumSymbole', 'traumGeschichte', 'mondPhasen'] },
   { schluessel: 'traumSymbole', nr: 15, bereich: 'traum', text: 'symbole', serie: 'sogehts', figur: 'erzaehler', pose: 'mond', eltern: null, verwandt: ['traumGeschichte', 'traumErinnern', 'kaffeeZeichen'] },
+  { schluessel: 'traumWelt', nr: 21, bereich: 'traum', text: 'welt', serie: 'woher', figur: 'erzaehlerin', pose: 'mond', eltern: null, verwandt: ['traumSymbole', 'traumGeschichte', 'traumErinnern'] },
   { schluessel: 'mondPhasen', nr: 16, bereich: 'mond', text: 'phasen', serie: 'sogehts', figur: 'erzaehlerin', pose: 'mond', eltern: null, verwandt: ['mondBrauchtum', 'traumErinnern', 'frageStellen'] },
   { schluessel: 'mondBrauchtum', nr: 17, bereich: 'mond', text: 'brauchtum', serie: 'woher', figur: 'erzaehler', pose: 'mond', eltern: null, verwandt: ['mondPhasen', 'kaffeeBrauchtum', 'traumGeschichte'] },
   { schluessel: 'frageStellen', nr: 18, bereich: 'allgemein', text: 'frage', serie: 'sogehts', figur: 'erzaehlerin', pose: 'schreibt', eltern: null, verwandt: ['deutungKann', 'tarot', 'kaffeesatz'] },

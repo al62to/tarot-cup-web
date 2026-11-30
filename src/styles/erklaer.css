@@ -1,5 +1,6 @@
 /* Erklärseiten (AP-25, components/Erklaerseite.astro). Raster, Inhaltsverzeichnis und Abschnitte kommen aus inhalt.css;
-   hier stehen Kopf, Kurzantwort, Figur, Fragen, Hinweis auf die App und Quellen.
+   hier stehen Kopf, Kurzantwort, Figur, Zusatzblöcke der Abschnitte (Ranglisten, Vergleich, Zeitstrahl), Fragen,
+   Hinweis auf die App und Quellen.
    Farben je Bereich wie die Ratgeber und die Startseite: Kaffeesatz Kaffeebraun, Tarot Nachtblau, Traum und Mond der
    Nachthimmel des Traum-Abschnitts (Lavendel statt Gold für Linien), Allgemein Sand mit dunkler Schrift.
    Die Stile stehen im HTML vor basis.css; Regeln mit Gegenstück dort tragen darum .seite-erklaer davor. */
@@ -109,6 +110,69 @@
 .quellen-liste li:has(a) { padding-block: 0; }
 
 .erklaer-weiter { padding-top: 56px; }
+
+/* Zusatzblöcke eines Abschnitts (AP-BL1, optional, nach den Absätzen): Ranglisten je Land, Vergleich eines Bildes über
+   mehrere Länder und Zeitstrahl. Sie stehen auf der hellen Lesespalte; Linien, Punkte und kleine Etiketten nehmen die
+   Farbe des Bereichs (Traum und Mond Lavendel mit Nachthimmel, sonst Gold mit Tinte). Etiketten in --erklaer-lese-marke
+   erreichen auf Papier mindestens 6 : 1. */
+.seite-erklaer {
+  --erklaer-lese-akzent: var(--gold-linie);
+  --erklaer-lese-marke: var(--gold-text);
+  --erklaer-lese-tief: var(--tinte);
+  --erklaer-lese-zahl: var(--gold);
+  --erklaer-lese-hauch: color-mix(in srgb, var(--gold) 12%, var(--karte));
+}
+.erklaer-traum, .erklaer-mond {
+  --erklaer-lese-akzent: var(--lavendel);
+  --erklaer-lese-marke: color-mix(in srgb, var(--lavendel) 45%, var(--traum-nacht));
+  --erklaer-lese-tief: var(--traum-nacht);
+  --erklaer-lese-zahl: var(--lavendel-hell);
+  --erklaer-lese-hauch: color-mix(in srgb, var(--lavendel) 14%, var(--karte));
+}
+
+/* Ranglisten: kleine Karten je Land, am Laptop drei nebeneinander, am Handy (und bei großer Schrift) untereinander. */
+.ranglisten { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 12px; margin: 28px 0 0; padding: 0; }
+.rangliste { padding: 18px 18px 16px; background: var(--karte); border: 1px solid var(--rand); border-top: 3px solid var(--erklaer-lese-akzent); border-radius: 18px; }
+.rangliste-land { font-size: 1.375rem; }
+.rangliste-suchform { margin: 4px 0 12px; font: italic 400 0.875rem/1.4 var(--sans); color: var(--gedaempft); }
+.rangliste-eintraege { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--rand); counter-reset: rang; }
+.rangliste-eintraege li { counter-increment: rang; position: relative; min-height: 24px; margin: 0 0 6px; padding-left: 34px; font-size: 0.96875rem; line-height: 1.55; }
+.rangliste-eintraege li:last-child { margin-bottom: 0; }
+.rangliste-eintraege li::before { content: counter(rang); content: counter(rang) / ""; position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--erklaer-lese-tief); color: var(--erklaer-lese-zahl); font: 600 0.75rem/1 var(--sans); }
+
+/* Vergleich: je Bild ein ruhiger Block, das Land als kleines Etikett über dem Satz; ist der Block breit genug, steht
+   das Land links in einer eigenen Spalte (Containerabfrage, damit große Schrift wieder untereinander setzt). */
+.vergleiche { display: grid; gap: 18px; margin-top: 28px; }
+.vergleich { container-type: inline-size; padding: 22px 20px 20px; background: var(--karte); border: 1px solid var(--rand); border-radius: 22px; }
+.vergleich-bild { font-size: clamp(1.5rem, 1.35rem + 0.6vw, 1.75rem); }
+.vergleich-bild::after { content: ""; display: block; width: 40px; height: 2px; margin-top: 10px; border-radius: 2px; background: var(--erklaer-lese-akzent); }
+.vergleich-zeilen { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid var(--rand); }
+.vergleich-zeile { display: grid; gap: 3px; padding: 12px 0; border-bottom: 1px solid var(--rand); }
+.vergleich-land { font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--erklaer-lese-marke); }
+.vergleich-text { font-size: 1rem; line-height: 1.6; }
+.vergleich-hinweis { margin: 16px 0 0; padding: 12px 16px; background: var(--erklaer-lese-hauch); border-left: 3px solid var(--erklaer-lese-akzent); border-radius: 0 12px 12px 0; font-size: 0.9375rem; line-height: 1.6; }
+@container (min-width: 32rem) {
+  .vergleich-zeile { grid-template-columns: 9rem minmax(0, 1fr); gap: 20px; align-items: baseline; }
+}
+@media (min-width: 48rem) { .vergleich { padding: 26px 28px 24px; } }
+
+/* Zeitstrahl: senkrechte Linie mit Punkten; Zeit und Ort oben, der Satz darunter. Ist die Liste breit genug, stehen
+   Zeit und Ort links neben dem Satz. */
+.zeitstrahl { container-type: inline-size; list-style: none; margin: 28px 0 0; padding: 0; }
+.zeitpunkt { position: relative; padding: 0 0 26px 34px; }
+.zeitpunkt:last-child { padding-bottom: 0; }
+.zeitpunkt::before { content: ""; position: absolute; left: 7px; top: 24px; bottom: -4px; width: 2px; border-radius: 2px; background: color-mix(in srgb, var(--erklaer-lese-akzent) 55%, transparent); }
+.zeitpunkt:last-child::before { display: none; }
+.zeitpunkt::after { content: ""; position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--erklaer-lese-tief); box-shadow: 0 0 0 3px color-mix(in srgb, var(--erklaer-lese-akzent) 45%, var(--grund)); }
+.zeitpunkt-kopf { display: flex; flex-direction: column; gap: 2px; margin: 0 0 6px; }
+.zeitpunkt-zeit { font: 600 1.375rem/1.2 var(--serif); color: var(--tinte); }
+.zeitpunkt-ort { font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--erklaer-lese-marke); }
+.zeitpunkt-text { margin: 0; font-size: 1rem; line-height: 1.65; }
+@container (min-width: 34rem) {
+  .zeitpunkt { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 24px; align-items: start; }
+  .zeitpunkt-kopf { margin: 0; }
+  .zeitpunkt-text { padding-top: 2px; }
+}
 
 @media print {
   .erklaer-kopf, .seite-erklaer .krumen { background: none; color: #000; }

@@ -8,6 +8,9 @@
 // Breite fest, Höhe aus width und height des Bildes. Das Motiv mit den Kreisen steht nur in der Spalte der Figur, nie
 // hinter Text. Texte: src/daten/erklaer.mjs (Verzeichnis) und src/daten/texte/erklaer_<bereich>.mjs; Stile in
 // src/styles/erklaer.css, Raster und Abschnitte aus src/styles/inhalt.css.
+// Ein Abschnitt kann nach seinen Absätzen drei Zusatzblöcke tragen (AP-BL1, alle optional): ranglisten (je Land Name,
+// Suchform mit lang und eine nummerierte Liste), vergleich (je Bild eine Überschrift h3 und Zeilen „Land: Satz“, dazu
+// ein Hinweis) und zeitstrahl (Zeit, Ort, Satz). Ohne diese Felder bleibt die Seite unverändert.
 import '../styles/inhalt.css';
 import '../styles/erklaer.css';
 import Basis from '../layouts/Basis.astro';
@@ -92,6 +95,54 @@ const hell = eintrag.bereich === 'allgemein';
           <section class="abschnitt" id={abschnitt.kennung} aria-labelledby={`${abschnitt.kennung}-titel`}>
             <h2 id={`${abschnitt.kennung}-titel`}><Text text={abschnitt.titel} ohne /></h2>
             {abschnitt.absaetze.map((absatz) => <Text text={absatz} />)}
+
+            {abschnitt.ranglisten?.length > 0 && (
+              <ul class="ranglisten" role="list">
+                {abschnitt.ranglisten.map((liste) => (
+                  <li class="rangliste">
+                    <h3 class="rangliste-land"><Text text={liste.land} ohne /></h3>
+                    {liste.suchform && <p class="rangliste-suchform"><span lang={liste.suchform.lang}>{liste.suchform.text}</span></p>}
+                    <ol class="rangliste-eintraege" role="list">
+                      {liste.eintraege.map((wort) => <Text text={wort} als="li" />)}
+                    </ol>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {abschnitt.vergleich?.length > 0 && (
+              <div class="vergleiche">
+                {abschnitt.vergleich.map((block) => (
+                  <div class="vergleich">
+                    <h3 class="vergleich-bild"><Text text={block.bild} ohne /></h3>
+                    <ul class="vergleich-zeilen" role="list">
+                      {block.zeilen.map((zeile) => (
+                        <li class="vergleich-zeile">
+                          <span class="vergleich-land"><Text text={zeile.land} ohne /><span class="unsichtbar">:</span></span>
+                          <Text text={zeile.text} als="span" klasse="vergleich-text" />
+                        </li>
+                      ))}
+                    </ul>
+                    {block.hinweis && <Text text={block.hinweis} klasse="vergleich-hinweis" />}
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {abschnitt.zeitstrahl?.length > 0 && (
+              <ol class="zeitstrahl" role="list">
+                {abschnitt.zeitstrahl.map((punkt) => (
+                  <li class="zeitpunkt">
+                    <p class="zeitpunkt-kopf">
+                      <span class="zeitpunkt-zeit"><Text text={punkt.zeit} ohne /></span>
+                      <span class="unsichtbar">, </span>
+                      <span class="zeitpunkt-ort"><Text text={punkt.ort} ohne /></span>
+                    </p>
+                    <Text text={punkt.text} klasse="zeitpunkt-text" />
+                  </li>
+                ))}
+              </ol>
+            )}
           </section>
         ))}
 
