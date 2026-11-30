@@ -685,24 +685,24 @@
             "nurTabelle": true,
             "zeilen": [
               {
-                "land": "Mexico",
-                "stichwort": "envy, gossip and betrayal"
-              },
-              {
                 "land": "Brazil",
                 "stichwort": "false friends or psychological renewal"
+              },
+              {
+                "land": "Mexico",
+                "stichwort": "envy, gossip and betrayal"
               },
               {
                 "land": "Indonesia",
                 "stichwort": "future partner or an enemy"
               },
               {
-                "land": "Germany",
-                "stichwort": "hidden fear or upcoming change"
-              },
-              {
                 "land": "Turkey",
                 "stichwort": "hidden enemy"
+              },
+              {
+                "land": "Germany",
+                "stichwort": "hidden fear or upcoming change"
               }
             ]
           },
@@ -710,14 +710,14 @@
             "bild": "Teeth falling out",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "The best-known folk belief sees the loss of someone close, upper teeth for important people, lower for more distant ones; websites lean toward stress instead.",
-                "stichwort": "loss of close person or stress"
-              },
-              {
                 "land": "Brazil",
                 "text": "Illness or death in the family, says folk belief; if the tooth falls into the hand without blood, some dream books read offspring from it.",
                 "stichwort": "illness, death or offspring"
+              },
+              {
+                "land": "Mexico",
+                "text": "The best-known folk belief sees the loss of someone close, upper teeth for important people, lower for more distant ones; websites lean toward stress instead.",
+                "stichwort": "loss of close person or stress"
               },
               {
                 "land": "Indonesia",
@@ -725,14 +725,14 @@
                 "stichwort": "relative gets sick or leaves"
               },
               {
-                "land": "Germany",
-                "text": "Almost only psychologically: insecurity, worry about one's own reputation or the fear of losing control.",
-                "stichwort": "insecurity, worry or losing control"
-              },
-              {
                 "land": "Turkey",
                 "text": "Inconsistent: worries, loss or parting from someone close; other sites read health and a long life.",
                 "stichwort": "loss, parting or long life"
+              },
+              {
+                "land": "Germany",
+                "text": "Almost only psychologically: insecurity, worry about one's own reputation or the fear of losing control.",
+                "stichwort": "insecurity, worry or losing control"
               }
             ],
             "hinweis": "This order already appears in Artemidorus in the 2nd century: The mouth is a house, the teeth are its inhabitants, the upper ones the more important relatives, the lower ones the lesser, on the right the men, on the left the women (Book I, Chapter 31)."
@@ -741,14 +741,14 @@
             "bild": "Wedding",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "A well-known superstition reverses it: A wedding in a dream announces a death, a funeral a wedding.",
-                "stichwort": "superstition: announces a death"
-              },
-              {
                 "land": "Brazil",
                 "text": "Change, good news and wishes fulfilled.",
                 "stichwort": "change, good news, wishes fulfilled"
+              },
+              {
+                "land": "Mexico",
+                "text": "A well-known superstition reverses it: A wedding in a dream announces a death, a funeral a wedding.",
+                "stichwort": "superstition: announces a death"
               },
               {
                 "land": "Indonesia",
@@ -756,14 +756,14 @@
                 "stichwort": "commitment, responsibility or health warning"
               },
               {
-                "land": "Germany",
-                "text": "A new beginning, a transition in life or the desire for a committed relationship.",
-                "stichwort": "new beginning, transition or desire"
-              },
-              {
                 "land": "Turkey",
                 "text": "A quiet wedding or a wedding dress is considered good news, a loud celebration with drum and *Zurna* as sad.",
                 "stichwort": "quiet: good news, loud: sad"
+              },
+              {
+                "land": "Germany",
+                "text": "A new beginning, a transition in life or the desire for a committed relationship.",
+                "stichwort": "new beginning, transition or desire"
               }
             ],
             "hinweis": "The link between weddings and death is old. Artemidorus wrote that in dreams both mean the same thing because the ceremonies are alike (Book IV, Chapter 30), and an-Nabulusi read a wedding with music as a death."
@@ -772,14 +772,14 @@
             "bild": "Death and dying",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "Change, the end of a phase of life or an open question in a relationship.",
-                "stichwort": "change, end of phase"
-              },
-              {
                 "land": "Brazil",
                 "text": "A phase ends and a new one begins; if a living person dies in the dream, it is about the relationship with them.",
                 "stichwort": "new phase or relationship issue"
+              },
+              {
+                "land": "Mexico",
+                "text": "Change, the end of a phase of life or an open question in a relationship.",
+                "stichwort": "change, end of phase"
               },
               {
                 "land": "Indonesia",
@@ -787,14 +787,14 @@
                 "stichwort": "long life or end of worries"
               },
               {
-                "land": "Germany",
-                "text": "Parting with old habits and room for something new.",
-                "stichwort": "parting habits, room for new"
-              },
-              {
                 "land": "Turkey",
                 "text": "Seeing one's own death or that of a relative is seen as a sign of a long life.",
                 "stichwort": "sign of long life"
+              },
+              {
+                "land": "Germany",
+                "text": "Parting with old habits and room for something new.",
+                "stichwort": "parting habits, room for new"
               }
             ],
             "hinweis": "The Turkish reading follows the dream book attributed to Ibn Sirin: dreaming of a death without illness or warning signs means a long life."
@@ -803,14 +803,14 @@
             "bild": "The deceased",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "The dead person is seen as a protector; some advise a white candle, a glass of water and a prayer afterward, like on the altar for the *Día de Muertos*.",
-                "stichwort": "seen as a protector"
-              },
-              {
                 "land": "Brazil",
                 "text": "Mourning and longing; in Allan Kardec's Spiritism also a real visit, because, in this teaching, the spirit can leave the body during sleep.",
                 "stichwort": "mourning, longing or real visit"
+              },
+              {
+                "land": "Mexico",
+                "text": "The dead person is seen as a protector; some advise a white candle, a glass of water and a prayer afterward, like on the altar for the *Día de Muertos*.",
+                "stichwort": "seen as a protector"
               },
               {
                 "land": "Indonesia",
@@ -818,14 +818,14 @@
                 "stichwort": "prompt to pray for them"
               },
               {
-                "land": "Germany",
-                "text": "Usually part of mourning: longing, comfort or something that has not yet been said.",
-                "stichwort": "mourning, longing or comfort"
-              },
-              {
                 "land": "Turkey",
                 "text": "Usually favorable; if the dead person speaks or cries, one should pray for them, give alms and visit the grave.",
                 "stichwort": "favorable, prompt to pray"
+              },
+              {
+                "land": "Germany",
+                "text": "Usually part of mourning: longing, comfort or something that has not yet been said.",
+                "stichwort": "mourning, longing or comfort"
               }
             ],
             "hinweis": "In Mexico, Indonesia and Turkey this dream is often followed by a prayer or an offering for the dead person."
@@ -834,14 +834,14 @@
             "bild": "Pregnancy and baby",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "A new project or a new beginning, explicitly not an announcement of a real pregnancy.",
-                "stichwort": "new project or new beginning"
-              },
-              {
                 "land": "Brazil",
                 "text": "Something new is growing. Folk belief says a real pregnancy is announced by another image, the fish.",
                 "stichwort": "something new is growing"
+              },
+              {
+                "land": "Mexico",
+                "text": "A new project or a new beginning, explicitly not an announcement of a real pregnancy.",
+                "stichwort": "new project or new beginning"
               },
               {
                 "land": "Indonesia",
@@ -849,14 +849,14 @@
                 "stichwort": "success or soon a wedding"
               },
               {
-                "land": "Germany",
-                "text": "A new phase of life or a creative project; only when someone truly wants a child does it also show that longing.",
-                "stichwort": "new phase or creative project"
-              },
-              {
                 "land": "Turkey",
                 "text": "Luck and blessing; a girl is considered even more favorable than a boy.",
                 "stichwort": "luck and blessing"
+              },
+              {
+                "land": "Germany",
+                "text": "A new phase of life or a creative project; only when someone truly wants a child does it also show that longing.",
+                "stichwort": "new phase or creative project"
               }
             ],
             "hinweis": "People used to read the baby differently: an-Nabulusi saw an infant in a dream as worry and effort, Artemidorus saw the worries of upbringing in one's own small children."
@@ -865,14 +865,14 @@
             "bild": "Water",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "Clear water means calm, murky water problems, a flood feelings that overwhelm you.",
-                "stichwort": "clear: calm, murky: problems"
-              },
-              {
                 "land": "Brazil",
                 "text": "Clear water is favorable, murky points to worries or quarrels.",
                 "stichwort": "clear: favorable, murky: worries"
+              },
+              {
+                "land": "Mexico",
+                "text": "Clear water means calm, murky water problems, a flood feelings that overwhelm you.",
+                "stichwort": "clear: calm, murky: problems"
               },
               {
                 "land": "Indonesia",
@@ -880,14 +880,14 @@
                 "stichwort": "clear: blessing, murky: difficulties"
               },
               {
-                "land": "Germany",
-                "text": "Water reflects feelings: clear means balanced, murky burdened, a flood overwhelms.",
-                "stichwort": "clear: balanced, murky: burdened"
-              },
-              {
                 "land": "Turkey",
                 "text": "Clear water promises calm and a better situation, murky means worries; a flood warns of loss or of quarrels in the family.",
                 "stichwort": "clear: calm, murky: worries"
+              },
+              {
+                "land": "Germany",
+                "text": "Water reflects feelings: clear means balanced, murky burdened, a flood overwhelms.",
+                "stichwort": "clear: balanced, murky: burdened"
               }
             ],
             "hinweis": "On this image all five countries agree. In Sahagún, a raging river that carries you away was still an omen of death."
@@ -896,14 +896,14 @@
             "bild": "Lice",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "Small, tough burdens and people who drain your energy; the only good thing is to kill them in the dream.",
-                "stichwort": "tough burdens or energy drainers"
-              },
-              {
                 "land": "Brazil",
                 "text": "People or worries that wear you down; individual dream books read some variants as unexpected money.",
                 "stichwort": "wearing worries or unexpected money"
+              },
+              {
+                "land": "Mexico",
+                "text": "Small, tough burdens and people who drain your energy; the only good thing is to kill them in the dream.",
+                "stichwort": "tough burdens or energy drainers"
               },
               {
                 "land": "Indonesia",
@@ -911,14 +911,14 @@
                 "stichwort": "unexpected income or harmful people"
               },
               {
-                "land": "Germany",
-                "text": "Stubborn worries that have settled in the head, or people who drain your energy.",
-                "stichwort": "stubborn worries or energy drainers"
-              },
-              {
                 "land": "Turkey",
                 "text": "Having lice yourself means growing wealth; lice in the hair point more to worries.",
                 "stichwort": "growing wealth or worries"
+              },
+              {
+                "land": "Germany",
+                "text": "Stubborn worries that have settled in the head, or people who drain your energy.",
+                "stichwort": "stubborn worries or energy drainers"
               }
             ],
             "hinweis": "The Turkish money reading comes from an-Nabulusi, who equated lice with money. In Mexico, this reading did not catch on."
@@ -927,14 +927,14 @@
             "bild": "Feces",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "Esoteric sites, led by TV psychic Mhoni Vidente, read a lot of money, psychological ones something you want to get rid of.",
-                "stichwort": "money (esoteric) or baggage"
-              },
-              {
                 "land": "Brazil",
                 "text": "The dream books almost consistently see money and luck, strongest when you step in it.",
                 "stichwort": "money and luck"
+              },
+              {
+                "land": "Mexico",
+                "text": "Esoteric sites, led by TV psychic Mhoni Vidente, read a lot of money, psychological ones something you want to get rid of.",
+                "stichwort": "money (esoteric) or baggage"
               },
               {
                 "land": "Indonesia",
@@ -942,14 +942,14 @@
                 "stichwort": "money and livelihood"
               },
               {
-                "land": "Germany",
-                "text": "Despite the disgust usually a good sign of success and money, psychologically letting go of baggage.",
-                "stichwort": "success, money or letting go"
-              },
-              {
                 "land": "Turkey",
                 "text": "Other people's feces stands for ill-gotten money, cleaning your own means relief and gain.",
                 "stichwort": "ill-gotten money, relief and gain"
+              },
+              {
+                "land": "Germany",
+                "text": "Despite the disgust usually a good sign of success and money, psychologically letting go of baggage.",
+                "stichwort": "success, money or letting go"
               }
             ],
             "hinweis": "Feces as money already appears in an-Nabulusi, and with it the warning reading of ill-gotten money."
@@ -958,14 +958,14 @@
             "bild": "Dog",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "Loyalty and protection; a biting dog stands for conflict or betrayal.",
-                "stichwort": "loyalty, protection or conflict"
-              },
-              {
                 "land": "Brazil",
                 "text": "Usually good: loyalty and friendship. A bite or a black dog warns to be careful.",
                 "stichwort": "loyalty, friendship or warning"
+              },
+              {
+                "land": "Mexico",
+                "text": "Loyalty and protection; a biting dog stands for conflict or betrayal.",
+                "stichwort": "loyalty, protection or conflict"
               },
               {
                 "land": "Indonesia",
@@ -973,14 +973,14 @@
                 "stichwort": "trouble, envy or bad character"
               },
               {
-                "land": "Germany",
-                "text": "Loyalty, protection and friendship; a biting dog points to conflict or a guilty conscience.",
-                "stichwort": "loyalty, friendship or guilty conscience"
-              },
-              {
                 "land": "Turkey",
                 "text": "More often an enemy or an unreliable person than a friend; a bite means harm from someone close.",
                 "stichwort": "enemy or unreliable person"
+              },
+              {
+                "land": "Germany",
+                "text": "Loyalty, protection and friendship; a biting dog points to conflict or a guilty conscience.",
+                "stichwort": "loyalty, friendship or guilty conscience"
               }
             ],
             "hinweis": "With the dog, a line runs between the traditions. Where Islamic dream literature shapes the reading, it is an opponent, in Mexico, Brazil and Germany a friend."
@@ -989,14 +989,14 @@
             "bild": "Gold",
             "zeilen": [
               {
-                "land": "Mexico",
-                "text": "Luck and prosperity.",
-                "stichwort": "luck and prosperity"
-              },
-              {
                 "land": "Brazil",
                 "text": "Prosperity and abundance; depending on the image, also a warning against greed.",
                 "stichwort": "prosperity, abundance or greed warning"
+              },
+              {
+                "land": "Mexico",
+                "text": "Luck and prosperity.",
+                "stichwort": "luck and prosperity"
               },
               {
                 "land": "Indonesia",
@@ -1004,14 +1004,14 @@
                 "stichwort": "livelihood and blessing"
               },
               {
-                "land": "Germany",
-                "text": "Wealth, security and self-worth, traditionally a lucky symbol.",
-                "stichwort": "wealth, security and self-worth"
-              },
-              {
                 "land": "Turkey",
                 "text": "On the large sites usually prosperity and wishes fulfilled; older readings see sorrow, and a gold bracelet is considered unfavorable for men.",
                 "stichwort": "prosperity; older reading: sorrow"
+              },
+              {
+                "land": "Germany",
+                "text": "Wealth, security and self-worth, traditionally a lucky symbol.",
+                "stichwort": "wealth, security and self-worth"
               }
             ],
             "hinweis": "The dream book attributed to Ibn Sirin calls gold in a dream undesirable and justifies this with the sound of the word and its yellow color."

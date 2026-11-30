@@ -148,15 +148,15 @@
 .tabelle-vergleich td, .tabelle-vergleich thead th:not(.tabelle-erste) { min-width: 7.5rem; }
 @media (min-width: 56rem) {
   .tabelle th, .tabelle td { padding-inline: 10px; }
-  .tabelle-erste { padding-left: 0; }
   .tabelle-rang td, .tabelle-rang thead th:not(.tabelle-erste) { min-width: 0; }
   .tabelle-vergleich td, .tabelle-vergleich thead th:not(.tabelle-erste) { min-width: 0; }
   .tabelle-vergleich { font-size: 0.875rem; }
   /* Ohne Silbentrennung bestimmt das längste Wort jeder Spalte die Breite (Deutsch: „unausgesprochene“,
      „Schwangerschaft“). Etwas engere Zellen und die Traumbilder in 1rem halten die Tabelle bei 1280 px in allen
      Sprachen ohne Wischen in der Lesespalte. */
-  .tabelle-vergleich th, .tabelle-vergleich td { padding-inline: 7px; }
-  .tabelle-vergleich .tabelle-erste { padding-left: 0; }
+  .tabelle-vergleich th, .tabelle-vergleich td { padding-inline: 6px; }
+  /* Erste Spalte links wie in der Rangliste (10px), damit beide Tabellen auf einer Kante beginnen. */
+  .tabelle-vergleich .tabelle-erste { padding-left: 10px; }
   .tabelle-bild { min-width: 0; font-size: 1rem; line-height: 1.25; }
 }
 

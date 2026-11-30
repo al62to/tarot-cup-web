@@ -683,24 +683,24 @@
             "nurTabelle": true,
             "zeilen": [
               {
-                "land": "México",
-                "stichwort": "inveja, fofoca e traição"
-              },
-              {
                 "land": "Brasil",
                 "stichwort": "amigos falsos ou renovação"
+              },
+              {
+                "land": "México",
+                "stichwort": "inveja, fofoca e traição"
               },
               {
                 "land": "Indonésia",
                 "stichwort": "futuro parceiro ou um inimigo"
               },
               {
-                "land": "Alemanha",
-                "stichwort": "medo oculto ou mudança iminente"
-              },
-              {
                 "land": "Turquia",
                 "stichwort": "um inimigo escondido"
+              },
+              {
+                "land": "Alemanha",
+                "stichwort": "medo oculto ou mudança iminente"
               }
             ]
           },
@@ -708,14 +708,14 @@
             "bild": "Dentes caindo",
             "zeilen": [
               {
-                "land": "México",
-                "text": "A crença popular mais conhecida enxerga a perda de alguém próximo, em que dentes de cima indicam pessoas importantes e os de baixo, parentes distantes. Portais costumam apontar estresse.",
-                "stichwort": "perda de pessoa próxima ou estresse"
-              },
-              {
                 "land": "Brasil",
                 "text": "Doença ou morte na família, diz o folclore. Se o dente cair na mão sem sangue, alguns livros de sonhos preveem um bebê a caminho.",
                 "stichwort": "doença, morte ou bebê"
+              },
+              {
+                "land": "México",
+                "text": "A crença popular mais conhecida enxerga a perda de alguém próximo, em que dentes de cima indicam pessoas importantes e os de baixo, parentes distantes. Portais costumam apontar estresse.",
+                "stichwort": "perda de pessoa próxima ou estresse"
               },
               {
                 "land": "Indonésia",
@@ -723,14 +723,14 @@
                 "stichwort": "familiar que adoece ou parte"
               },
               {
-                "land": "Alemanha",
-                "text": "A leitura é quase só psicológica. Indica insegurança, preocupação com a própria imagem ou medo de perder o controle.",
-                "stichwort": "insegurança ou perda de controle"
-              },
-              {
                 "land": "Turquia",
                 "text": "Não há um consenso. Significa preocupações, perda ou despedida de alguém próximo. Em outras páginas, representa saúde e vida longa.",
                 "stichwort": "despedidas ou saúde e vida longa"
+              },
+              {
+                "land": "Alemanha",
+                "text": "A leitura é quase só psicológica. Indica insegurança, preocupação com a própria imagem ou medo de perder o controle.",
+                "stichwort": "insegurança ou perda de controle"
               }
             ],
             "hinweis": "Essa ordem já aparece em Artemidoro no século II: a boca é uma casa, os dentes são os seus moradores. Em cima ficam os familiares mais importantes, embaixo os de menor prestígio, à direita os homens, à esquerda as mulheres (Livro I, Capítulo 31)."
@@ -739,14 +739,14 @@
             "bild": "Casamento",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Uma superstição famosa inverte as coisas. Um casamento no sonho anuncia uma morte, e um funeral avisa sobre um casamento.",
-                "stichwort": "superstição: anuncia uma morte"
-              },
-              {
                 "land": "Brasil",
                 "text": "Mudança, boas notícias e desejos que se tornam realidade.",
                 "stichwort": "mudança e boas notícias"
+              },
+              {
+                "land": "México",
+                "text": "Uma superstição famosa inverte as coisas. Um casamento no sonho anuncia uma morte, e um funeral avisa sobre um casamento.",
+                "stichwort": "superstição: anuncia uma morte"
               },
               {
                 "land": "Indonésia",
@@ -754,14 +754,14 @@
                 "stichwort": "compromisso ou aviso de saúde"
               },
               {
-                "land": "Alemanha",
-                "text": "Um recomeço, uma transição na vida ou o desejo de um relacionamento sério.",
-                "stichwort": "recomeço ou desejo de relacionamento"
-              },
-              {
                 "land": "Turquia",
                 "text": "Um casamento silencioso ou um vestido de noiva é considerado boa notícia. Uma festa barulhenta com tambor e zurna é vista como notícia triste.",
                 "stichwort": "notícia boa ou notícia triste"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Um recomeço, uma transição na vida ou o desejo de um relacionamento sério.",
+                "stichwort": "recomeço ou desejo de relacionamento"
               }
             ],
             "hinweis": "A proximidade entre casamento e morte é antiga. Artemidoro escreveu que ambos expressam a mesma coisa no sonho porque as cerimônias se parecem (Livro IV, Capítulo 30), e an-Nabulusi lia um casamento com música como anúncio de morte."
@@ -770,14 +770,14 @@
             "bild": "Morte",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Transformação, o fim de uma fase da vida ou uma questão aberta em um relacionamento.",
-                "stichwort": "transformação ou questão aberta"
-              },
-              {
                 "land": "Brasil",
                 "text": "Um ciclo acaba e outro começa. Se uma pessoa viva morre no sonho, a questão envolve a relação com ela.",
                 "stichwort": "fim de ciclo ou relação"
+              },
+              {
+                "land": "México",
+                "text": "Transformação, o fim de uma fase da vida ou uma questão aberta em um relacionamento.",
+                "stichwort": "transformação ou questão aberta"
               },
               {
                 "land": "Indonésia",
@@ -785,14 +785,14 @@
                 "stichwort": "vida longa ou fim das preocupações"
               },
               {
-                "land": "Alemanha",
-                "text": "Despedida de velhos hábitos e espaço para algo novo.",
-                "stichwort": "despedida de hábitos e novidade"
-              },
-              {
                 "land": "Turquia",
                 "text": "Ver a própria morte ou a de um parente é considerado sinal de vida longa.",
                 "stichwort": "sinal de vida longa"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Despedida de velhos hábitos e espaço para algo novo.",
+                "stichwort": "despedida de hábitos e novidade"
               }
             ],
             "hinweis": "A leitura turca segue o livro dos sonhos atribuído a Ibn Sirin: uma morte sem doença e sem presságios significa ali uma vida longa."
@@ -801,14 +801,14 @@
             "bild": "Pessoas falecidas",
             "zeilen": [
               {
-                "land": "México",
-                "text": "A pessoa que morreu atua como protetora. Há quem aconselhe depois acender uma vela branca, deixar um copo d’água e rezar, como no altar do Día de Muertos.",
-                "stichwort": "pessoa falecida atua como protetora"
-              },
-              {
                 "land": "Brasil",
                 "text": "Luto e saudade. No espiritismo de Allan Kardec, aponta também para uma visita real, porque, segundo essa doutrina, o espírito pode se desprender do corpo durante o sono.",
                 "stichwort": "luto, saudade ou visita real"
+              },
+              {
+                "land": "México",
+                "text": "A pessoa que morreu atua como protetora. Há quem aconselhe depois acender uma vela branca, deixar um copo d’água e rezar, como no altar do Día de Muertos.",
+                "stichwort": "pessoa falecida atua como protetora"
               },
               {
                 "land": "Indonésia",
@@ -816,14 +816,14 @@
                 "stichwort": "incentivo para rezar por eles"
               },
               {
-                "land": "Alemanha",
-                "text": "Geralmente é parte do luto. Representa saudade, consolo ou algo que ainda não foi dito.",
-                "stichwort": "luto, saudade ou não dito"
-              },
-              {
                 "land": "Turquia",
                 "text": "Na maioria das vezes favorável. Se a pessoa falar ou chorar, aconselha-se rezar por ela, dar esmolas e visitar o túmulo.",
                 "stichwort": "favorável; incentivo a rezar"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Geralmente é parte do luto. Representa saudade, consolo ou algo que ainda não foi dito.",
+                "stichwort": "luto, saudade ou não dito"
               }
             ],
             "hinweis": "No México, na Indonésia e na Turquia, esse sonho costuma ser seguido de uma oração ou de uma oferenda para a pessoa falecida."
@@ -832,14 +832,14 @@
             "bild": "Gravidez e bebê",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Um projeto novo ou um recomeço, expressamente não é o anúncio de uma gravidez real.",
-                "stichwort": "projeto novo ou recomeço"
-              },
-              {
                 "land": "Brasil",
                 "text": "Algo novo está crescendo. Na crença popular, uma gravidez verdadeira é anunciada por outra imagem: o peixe.",
                 "stichwort": "algo novo está crescendo"
+              },
+              {
+                "land": "México",
+                "text": "Um projeto novo ou um recomeço, expressamente não é o anúncio de uma gravidez real.",
+                "stichwort": "projeto novo ou recomeço"
               },
               {
                 "land": "Indonésia",
@@ -847,14 +847,14 @@
                 "stichwort": "sustento, sucesso ou casamento"
               },
               {
-                "land": "Alemanha",
-                "text": "Uma nova fase da vida ou um projeto criativo. Reflete a vontade de ter filhos só quando o desejo é real.",
-                "stichwort": "nova fase ou projeto criativo"
-              },
-              {
                 "land": "Turquia",
                 "text": "Sorte e bênçãos. Uma menina é vista como um presságio ainda melhor do que um menino.",
                 "stichwort": "sorte e bênçãos"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Uma nova fase da vida ou um projeto criativo. Reflete a vontade de ter filhos só quando o desejo é real.",
+                "stichwort": "nova fase ou projeto criativo"
               }
             ],
             "hinweis": "No passado, a leitura do bebê de colo era outra. An-Nabulusi via preocupação e esforço na imagem; Artemidoro via as preocupações da criação nos próprios filhos pequenos."
@@ -863,14 +863,14 @@
             "bild": "Água",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Água limpa significa paz, e a turva traz problemas. Uma enchente aponta sentimentos que atropelam a pessoa.",
-                "stichwort": "limpa: paz, turva: problemas"
-              },
-              {
                 "land": "Brasil",
                 "text": "Água limpa é favorável. A suja indica preocupações ou brigas.",
                 "stichwort": "limpa: favorável, suja: preocupações"
+              },
+              {
+                "land": "México",
+                "text": "Água limpa significa paz, e a turva traz problemas. Uma enchente aponta sentimentos que atropelam a pessoa.",
+                "stichwort": "limpa: paz, turva: problemas"
               },
               {
                 "land": "Indonésia",
@@ -878,14 +878,14 @@
                 "stichwort": "cristalina: bênção, turva: dificuldades"
               },
               {
-                "land": "Alemanha",
-                "text": "A água reflete as emoções. A limpa significa equilíbrio; a turva, sobrecarga; e uma inundação mostra que a situação saiu do controle.",
-                "stichwort": "limpa: equilíbrio, turva: sobrecarga"
-              },
-              {
                 "land": "Turquia",
                 "text": "Água clara promete paz e uma situação melhor, e a turva, preocupações. Uma enchente alerta para perdas ou brigas na família.",
                 "stichwort": "clara: paz, turva: preocupações"
+              },
+              {
+                "land": "Alemanha",
+                "text": "A água reflete as emoções. A limpa significa equilíbrio; a turva, sobrecarga; e uma inundação mostra que a situação saiu do controle.",
+                "stichwort": "limpa: equilíbrio, turva: sobrecarga"
               }
             ],
             "hinweis": "Os cinco países concordam sobre essa imagem. Com Sahagún, um rio de correnteza forte que arrasta a pessoa ainda era um presságio de morte."
@@ -894,14 +894,14 @@
             "bild": "Piolhos",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Cargas pequenas e persistentes, além de pessoas que roubam a sua energia. A única coisa boa é matá-los no sonho.",
-                "stichwort": "cargas pequenas ou roubo de energia"
-              },
-              {
                 "land": "Brasil",
                 "text": "Pessoas ou preocupações que desgastam a sua energia. Livros de sonhos isolados leem algumas variações como dinheiro inesperado.",
                 "stichwort": "desgaste de energia ou dinheiro"
+              },
+              {
+                "land": "México",
+                "text": "Cargas pequenas e persistentes, além de pessoas que roubam a sua energia. A única coisa boa é matá-los no sonho.",
+                "stichwort": "cargas pequenas ou roubo de energia"
               },
               {
                 "land": "Indonésia",
@@ -909,14 +909,14 @@
                 "stichwort": "rendimentos inesperados ou pessoas nocivas"
               },
               {
-                "land": "Alemanha",
-                "text": "Preocupações teimosas que se alojaram na mente, ou pessoas que sugam a energia.",
-                "stichwort": "preocupações ou roubo de energia"
-              },
-              {
                 "land": "Turquia",
                 "text": "Estar cheio de piolhos é considerado sinal de riqueza crescente, enquanto piolhos no cabelo são lidos mais como preocupações.",
                 "stichwort": "riqueza crescente ou preocupações"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Preocupações teimosas que se alojaram na mente, ou pessoas que sugam a energia.",
+                "stichwort": "preocupações ou roubo de energia"
               }
             ],
             "hinweis": "A leitura turca de dinheiro vem de an-Nabulusi, que igualou os piolhos a dinheiro. No México, essa interpretação não ganhou força."
@@ -925,14 +925,14 @@
             "bild": "Fezes",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Páginas esotéricas, principalmente as da cartomante televisiva Mhoni Vidente, leem muito dinheiro. As psicológicas, algo de que a pessoa quer se livrar.",
-                "stichwort": "dinheiro (esotérico) ou peso"
-              },
-              {
                 "land": "Brasil",
                 "text": "Os livros de sonhos veem dinheiro e sorte quase sem exceção, e o sinal é mais forte se você pisar nelas.",
                 "stichwort": "dinheiro e sorte"
+              },
+              {
+                "land": "México",
+                "text": "Páginas esotéricas, principalmente as da cartomante televisiva Mhoni Vidente, leem muito dinheiro. As psicológicas, algo de que a pessoa quer se livrar.",
+                "stichwort": "dinheiro (esotérico) ou peso"
               },
               {
                 "land": "Indonésia",
@@ -940,14 +940,14 @@
                 "stichwort": "dinheiro e sustento"
               },
               {
-                "land": "Alemanha",
-                "text": "Apesar do nojo, costuma ser um bom sinal de sucesso e dinheiro. Na psicologia, é desapegar de um peso.",
-                "stichwort": "sucesso, dinheiro ou desapego"
-              },
-              {
                 "land": "Turquia",
                 "text": "Fezes de outra pessoa indicam dinheiro ilícito. Limpar as próprias representa alívio e lucro.",
                 "stichwort": "dinheiro ilícito, alívio e lucro"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Apesar do nojo, costuma ser um bom sinal de sucesso e dinheiro. Na psicologia, é desapegar de um peso.",
+                "stichwort": "sucesso, dinheiro ou desapego"
               }
             ],
             "hinweis": "Fezes como dinheiro já aparecem em an-Nabulusi, e com ele vem o aviso sobre ganhos ilícitos."
@@ -956,14 +956,14 @@
             "bild": "Cachorro",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Fidelidade e proteção. Um cachorro que morde indica briga ou traição.",
-                "stichwort": "fidelidade, proteção, briga ou traição"
-              },
-              {
                 "land": "Brasil",
                 "text": "Geralmente positivo: fidelidade e amizade. Uma mordida ou um cão preto pedem cautela.",
                 "stichwort": "fidelidade, amizade ou cautela"
+              },
+              {
+                "land": "México",
+                "text": "Fidelidade e proteção. Um cachorro que morde indica briga ou traição.",
+                "stichwort": "fidelidade, proteção, briga ou traição"
               },
               {
                 "land": "Indonésia",
@@ -971,14 +971,14 @@
                 "stichwort": "alerta para raiva e inveja"
               },
               {
-                "land": "Alemanha",
-                "text": "Fidelidade, proteção e amizade. O cão que morde aponta brigas ou a consciência pesada.",
-                "stichwort": "fidelidade, brigas ou consciência pesada"
-              },
-              {
                 "land": "Turquia",
                 "text": "Mais para um adversário ou uma pessoa em quem não se pode confiar do que um amigo. A mordida significa danos causados por pessoas próximas.",
                 "stichwort": "adversário ou pessoa não confiável"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Fidelidade, proteção e amizade. O cão que morde aponta brigas ou a consciência pesada.",
+                "stichwort": "fidelidade, brigas ou consciência pesada"
               }
             ],
             "hinweis": "No cachorro passa uma fronteira entre as tradições. Onde a literatura islâmica de sonhos molda a leitura, ele é um adversário; no México, no Brasil e na Alemanha, um amigo."
@@ -987,14 +987,14 @@
             "bild": "Ouro",
             "zeilen": [
               {
-                "land": "México",
-                "text": "Sorte e prosperidade.",
-                "stichwort": "sorte e prosperidade"
-              },
-              {
                 "land": "Brasil",
                 "text": "Prosperidade e fartura. Dependendo da imagem, é também um aviso contra a ganância.",
                 "stichwort": "prosperidade, fartura ou ganância"
+              },
+              {
+                "land": "México",
+                "text": "Sorte e prosperidade.",
+                "stichwort": "sorte e prosperidade"
               },
               {
                 "land": "Indonésia",
@@ -1002,14 +1002,14 @@
                 "stichwort": "sustento e bênçãos"
               },
               {
-                "land": "Alemanha",
-                "text": "Riqueza, segurança e autoestima; no folclore, um símbolo de sorte.",
-                "stichwort": "riqueza, segurança, autoestima ou sorte"
-              },
-              {
                 "land": "Turquia",
                 "text": "Nas grandes páginas, costuma ser prosperidade e desejos realizados. Leituras mais antigas veem desgosto, e uma pulseira de ouro é considerada desfavorável para os homens.",
                 "stichwort": "prosperidade; leitura antiga: desgosto"
+              },
+              {
+                "land": "Alemanha",
+                "text": "Riqueza, segurança e autoestima; no folclore, um símbolo de sorte.",
+                "stichwort": "riqueza, segurança, autoestima ou sorte"
               }
             ],
             "hinweis": "O livro dos sonhos atribuído a Ibn Sirin diz que o ouro é indesejável e justifica isso com o som da palavra e a cor amarela."

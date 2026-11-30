@@ -315,8 +315,8 @@ export const erklaerTraum = {
       "brotkrume": "Wovon die Welt träumt",
       "tuerkischeBegriffe": [
         "rüyada yılan görmek",
-        "gündüz niyetine",
         "rüyada … görmek",
+        "gündüz niyetine",
         "hayır olsun",
         "Hürriyet",
         "Zurna"
@@ -327,12 +327,12 @@ export const erklaerTraum = {
           "lang": "pt"
         },
         {
-          "text": "sonhar com cobra",
-          "lang": "pt"
-        },
-        {
           "text": "soñar con piojos",
           "lang": "es"
+        },
+        {
+          "text": "sonhar com cobra",
+          "lang": "pt"
         },
         {
           "text": "Día de Muertos",
@@ -347,28 +347,28 @@ export const erklaerTraum = {
           "lang": "grc"
         },
         {
-          "text": "sonhar com …",
-          "lang": "pt"
-        },
-        {
           "text": "Iškar Zaqīqu",
           "lang": "akk"
+        },
+        {
+          "text": "sonhar com …",
+          "lang": "pt"
         },
         {
           "text": "soñar con …",
           "lang": "es"
         },
         {
-          "text": "sonhar com",
-          "lang": "pt"
+          "text": "mimpi ular",
+          "lang": "id"
         },
         {
           "text": "sonhei com",
           "lang": "pt"
         },
         {
-          "text": "mimpi ular",
-          "lang": "id"
+          "text": "sonhar com",
+          "lang": "pt"
         },
         {
           "text": "serpientes",
@@ -379,12 +379,12 @@ export const erklaerTraum = {
           "lang": "es"
         },
         {
-          "text": "mimpi …",
-          "lang": "id"
-        },
-        {
           "text": "víboras",
           "lang": "es"
+        },
+        {
+          "text": "mimpi …",
+          "lang": "id"
         },
         {
           "text": "šāʾilu",
@@ -519,24 +519,24 @@ export const erklaerTraum = {
               "nurTabelle": true,
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "stichwort": "Neid, Klatsch und Verrat"
-                },
-                {
                   "land": "Brasilien",
                   "stichwort": "falsche Freunde oder Erneuerung"
+                },
+                {
+                  "land": "Mexiko",
+                  "stichwort": "Neid, Klatsch und Verrat"
                 },
                 {
                   "land": "Indonesien",
                   "stichwort": "künftiger Partner oder Feind"
                 },
                 {
-                  "land": "Deutschland",
-                  "stichwort": "verborgene Angst oder anstehende Veränderung"
-                },
-                {
                   "land": "Türkei",
                   "stichwort": "ein versteckter Feind"
+                },
+                {
+                  "land": "Deutschland",
+                  "stichwort": "verborgene Angst oder anstehende Veränderung"
                 }
               ]
             },
@@ -544,14 +544,14 @@ export const erklaerTraum = {
               "bild": "Ausfallende Zähne",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Der bekannteste Volksglaube sieht den Verlust eines nahen Menschen, obere Zähne für wichtige, untere für fernere Personen; Portale lesen eher Stress.",
-                  "stichwort": "Verlust naher Menschen oder Stress"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Krankheit oder Tod in der Familie, sagt der Volksglaube; fällt der Zahn ohne Blut in die Hand, lesen manche Traumbücher Nachwuchs daraus.",
                   "stichwort": "Krankheit, Tod oder Nachwuchs"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Der bekannteste Volksglaube sieht den Verlust eines nahen Menschen, obere Zähne für wichtige, untere für fernere Personen; Portale lesen eher Stress.",
+                  "stichwort": "Verlust naher Menschen oder Stress"
                 },
                 {
                   "land": "Indonesien",
@@ -559,14 +559,14 @@ export const erklaerTraum = {
                   "stichwort": "Angehöriger wird krank oder geht"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Fast nur psychologisch: Unsicherheit, Sorge um das eigene Ansehen oder die Angst, die Kontrolle zu verlieren.",
-                  "stichwort": "Unsicherheit, Sorge oder Kontrollverlust"
-                },
-                {
                   "land": "Türkei",
                   "text": "Uneinheitlich: Sorgen, Verlust oder Abschied von einem nahen Menschen, auf anderen Seiten Gesundheit und langes Leben.",
                   "stichwort": "Verlust naher Menschen oder Gesundheit"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Fast nur psychologisch: Unsicherheit, Sorge um das eigene Ansehen oder die Angst, die Kontrolle zu verlieren.",
+                  "stichwort": "Unsicherheit, Sorge oder Kontrollverlust"
                 }
               ],
               "hinweis": "Diese Ordnung steht schon bei Artemidor im 2. Jahrhundert: Der Mund ist ein Haus, die Zähne sind seine Bewohner, oben die wichtigeren Angehörigen, unten die geringeren, rechts die Männer, links die Frauen (Buch I, Kapitel 31)."
@@ -575,14 +575,14 @@ export const erklaerTraum = {
               "bild": "Hochzeit",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Ein bekannter Aberglaube dreht es um: Eine Hochzeit im Traum kündigt einen Todesfall an, ein Begräbnis eine Hochzeit.",
-                  "stichwort": "Aberglaube: kündigt Todesfall an"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Veränderung, gute Neuigkeiten und Wünsche, die sich erfüllen.",
                   "stichwort": "Veränderung und erfüllte Wünsche"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Ein bekannter Aberglaube dreht es um: Eine Hochzeit im Traum kündigt einen Todesfall an, ein Begräbnis eine Hochzeit.",
+                  "stichwort": "Aberglaube: kündigt Todesfall an"
                 },
                 {
                   "land": "Indonesien",
@@ -590,14 +590,14 @@ export const erklaerTraum = {
                   "stichwort": "Bindung, Verantwortung oder Mahnung zur Gesundheit"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Ein Neuanfang, ein Übergang im Leben oder der Wunsch nach einer festen Bindung.",
-                  "stichwort": "Neuanfang, Übergang oder Wunsch nach Bindung"
-                },
-                {
                   "land": "Türkei",
                   "text": "Eine stille Hochzeit oder ein Brautkleid gilt als frohe Nachricht, ein lautes Fest mit Trommel und Zurna als traurige.",
                   "stichwort": "stille Hochzeit froh, laute traurig"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Ein Neuanfang, ein Übergang im Leben oder der Wunsch nach einer festen Bindung.",
+                  "stichwort": "Neuanfang, Übergang oder Wunsch nach Bindung"
                 }
               ],
               "hinweis": "Die Nähe von Hochzeit und Tod ist alt. Artemidor schrieb, beide drückten im Traum dasselbe aus, weil die Feierlichkeiten einander gleichen (Buch IV, Kapitel 30), und an-Nabulusi las eine Hochzeit mit Musik als Todesfall."
@@ -606,14 +606,14 @@ export const erklaerTraum = {
               "bild": "Tod und Sterben",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Wandel, das Ende einer Lebensphase oder eine offene Frage in einer Beziehung.",
-                  "stichwort": "Wandel oder Ende einer Lebensphase"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Ein Abschnitt endet und ein neuer beginnt; stirbt ein lebender Mensch im Traum, geht es um die Beziehung zu ihm.",
                   "stichwort": "neuer Abschnitt oder Beziehungsthema"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Wandel, das Ende einer Lebensphase oder eine offene Frage in einer Beziehung.",
+                  "stichwort": "Wandel oder Ende einer Lebensphase"
                 },
                 {
                   "land": "Indonesien",
@@ -621,14 +621,14 @@ export const erklaerTraum = {
                   "stichwort": "langes Leben oder Ende der Sorgen"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Abschied von alten Gewohnheiten und Platz für etwas Neues.",
-                  "stichwort": "Abschied und Platz für Neues"
-                },
-                {
                   "land": "Türkei",
                   "text": "Den eigenen Tod oder den eines Verwandten zu sehen, gilt als Zeichen für ein langes Leben.",
                   "stichwort": "Zeichen für ein langes Leben"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Abschied von alten Gewohnheiten und Platz für etwas Neues.",
+                  "stichwort": "Abschied und Platz für Neues"
                 }
               ],
               "hinweis": "Die türkische Lesart folgt dem Traumbuch, das Ibn Sirin zugeschrieben wird: Ein Tod ohne Krankheit und Vorzeichen bedeutet dort ein langes Leben."
@@ -637,14 +637,14 @@ export const erklaerTraum = {
               "bild": "Verstorbene",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Der Tote gilt als Beschützer; manche raten danach zu weißer Kerze, einem Glas Wasser und einem Gebet, wie auf dem Altar zum Día de Muertos.",
-                  "stichwort": "Toter gilt als Beschützer"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Trauer und Sehnsucht; im Spiritismus nach Allan Kardec auch ein echter Besuch, weil sich der Geist im Schlaf vom Körper lösen könne.",
                   "stichwort": "Trauer, Sehnsucht oder echter Besuch"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Der Tote gilt als Beschützer; manche raten danach zu weißer Kerze, einem Glas Wasser und einem Gebet, wie auf dem Altar zum Día de Muertos.",
+                  "stichwort": "Toter gilt als Beschützer"
                 },
                 {
                   "land": "Indonesien",
@@ -652,14 +652,14 @@ export const erklaerTraum = {
                   "stichwort": "Anstoß für Verstorbenen zu beten"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Meist ein Teil der Trauer: Sehnsucht, Trost oder etwas, das noch nicht ausgesprochen ist.",
-                  "stichwort": "Trauer, Sehnsucht oder unausgesprochene Dinge"
-                },
-                {
                   "land": "Türkei",
                   "text": "Meist günstig; spricht oder weint der Tote, soll man für ihn beten, Almosen geben und das Grab besuchen.",
                   "stichwort": "günstig oder Aufruf zum Beten"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Meist ein Teil der Trauer: Sehnsucht, Trost oder etwas, das noch nicht ausgesprochen ist.",
+                  "stichwort": "Trauer, Sehnsucht oder unausgesprochene Dinge"
                 }
               ],
               "hinweis": "In Mexiko, Indonesien und der Türkei folgt auf diesen Traum oft ein Gebet oder eine Gabe für den Toten."
@@ -668,14 +668,14 @@ export const erklaerTraum = {
               "bild": "Schwangerschaft und Baby",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Ein neues Vorhaben oder ein neuer Anfang, ausdrücklich keine Ankündigung einer echten Schwangerschaft.",
-                  "stichwort": "neues Vorhaben oder neuer Anfang"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Etwas Neues wächst. Eine echte Schwangerschaft kündigt im Volksglauben ein anderes Bild an, der Fisch.",
                   "stichwort": "etwas Neues wächst heran"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Ein neues Vorhaben oder ein neuer Anfang, ausdrücklich keine Ankündigung einer echten Schwangerschaft.",
+                  "stichwort": "neues Vorhaben oder neuer Anfang"
                 },
                 {
                   "land": "Indonesien",
@@ -683,14 +683,14 @@ export const erklaerTraum = {
                   "stichwort": "Auskommen, Erfolg oder baldige Heirat"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Eine neue Lebensphase oder ein kreatives Vorhaben; nur bei echtem Kinderwunsch auch die Sehnsucht danach.",
-                  "stichwort": "neue Lebensphase oder kreatives Vorhaben"
-                },
-                {
                   "land": "Türkei",
                   "text": "Glück und Segen; ein Mädchen gilt als noch günstiger als ein Junge.",
                   "stichwort": "Glück und Segen"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Eine neue Lebensphase oder ein kreatives Vorhaben; nur bei echtem Kinderwunsch auch die Sehnsucht danach.",
+                  "stichwort": "neue Lebensphase oder kreatives Vorhaben"
                 }
               ],
               "hinweis": "Früher las man das Baby anders: an-Nabulusi sah in einem Säugling Sorge und Mühe, Artemidor in eigenen kleinen Kindern die Sorgen der Erziehung."
@@ -699,14 +699,14 @@ export const erklaerTraum = {
               "bild": "Wasser",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Klares Wasser bedeutet Ruhe, trübes Probleme, eine Flut Gefühle, die einen überrollen.",
-                  "stichwort": "klar: Ruhe, trüb: Probleme"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Klares Wasser ist günstig, trübes deutet auf Sorgen oder Streit.",
                   "stichwort": "klar: günstig, trüb: Sorgen oder Streit"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Klares Wasser bedeutet Ruhe, trübes Probleme, eine Flut Gefühle, die einen überrollen.",
+                  "stichwort": "klar: Ruhe, trüb: Probleme"
                 },
                 {
                   "land": "Indonesien",
@@ -714,14 +714,14 @@ export const erklaerTraum = {
                   "stichwort": "klar: Segen, trüb: Schwierigkeiten"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Wasser spiegelt die Gefühle: klar heißt ausgeglichen, trüb belastet, eine Überschwemmung überfordert.",
-                  "stichwort": "klar: ausgeglichen, trüb: belastet"
-                },
-                {
                   "land": "Türkei",
                   "text": "Klares Wasser verspricht Ruhe und eine bessere Lage, trübes Sorgen; eine Flut warnt vor Verlust oder Streit in der Familie.",
                   "stichwort": "klar: Ruhe, trüb: Sorgen"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Wasser spiegelt die Gefühle: klar heißt ausgeglichen, trüb belastet, eine Überschwemmung überfordert.",
+                  "stichwort": "klar: ausgeglichen, trüb: belastet"
                 }
               ],
               "hinweis": "Bei diesem Bild sind sich alle fünf Länder einig. Bei Sahagún war ein reißender Fluss, der einen fortträgt, noch ein Vorzeichen des Todes."
@@ -730,14 +730,14 @@ export const erklaerTraum = {
               "bild": "Läuse",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Kleine, zähe Lasten und Menschen, die einem Kraft rauben; gut ist nur, sie im Traum zu töten.",
-                  "stichwort": "zähe Lasten oder Energieräuber"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Menschen oder Sorgen, die an einem zehren; einzelne Traumbücher lesen manche Varianten als unerwartetes Geld.",
                   "stichwort": "zehrende Sorgen oder unerwartetes Geld"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Kleine, zähe Lasten und Menschen, die einem Kraft rauben; gut ist nur, sie im Traum zu töten.",
+                  "stichwort": "zähe Lasten oder Energieräuber"
                 },
                 {
                   "land": "Indonesien",
@@ -745,14 +745,14 @@ export const erklaerTraum = {
                   "stichwort": "unerwartetes Einkommen oder schädliche Menschen"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Hartnäckige Sorgen, die sich im Kopf festgesetzt haben, oder Menschen, die einem Energie rauben.",
-                  "stichwort": "hartnäckige Sorgen oder Energieräuber"
-                },
-                {
                   "land": "Türkei",
                   "text": "Selbst verlaust zu sein gilt als wachsender Wohlstand, Läuse im Haar eher als Sorgen.",
                   "stichwort": "wachsender Wohlstand oder Sorgen"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Hartnäckige Sorgen, die sich im Kopf festgesetzt haben, oder Menschen, die einem Energie rauben.",
+                  "stichwort": "hartnäckige Sorgen oder Energieräuber"
                 }
               ],
               "hinweis": "Die türkische Geldlesart stammt von an-Nabulusi, der Läuse mit Geld gleichsetzte. In Mexiko hat sich diese Lesart nicht durchgesetzt."
@@ -761,14 +761,14 @@ export const erklaerTraum = {
               "bild": "Kot",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Esoterische Seiten, allen voran die Fernsehwahrsagerin Mhoni Vidente, lesen viel Geld, psychologische etwas, das man loswerden will.",
-                  "stichwort": "Geld (esoterisch) oder Ballast"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Die Traumbücher sehen fast durchweg Geld und Glück, am stärksten, wenn man hineintritt.",
                   "stichwort": "Geld und Glück"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Esoterische Seiten, allen voran die Fernsehwahrsagerin Mhoni Vidente, lesen viel Geld, psychologische etwas, das man loswerden will.",
+                  "stichwort": "Geld (esoterisch) oder Ballast"
                 },
                 {
                   "land": "Indonesien",
@@ -776,14 +776,14 @@ export const erklaerTraum = {
                   "stichwort": "Geld und Auskommen"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Trotz des Ekels meist ein gutes Zeichen für Erfolg und Geld, psychologisch das Loslassen von Ballast.",
-                  "stichwort": "Erfolg, Geld oder losgelassener Ballast"
-                },
-                {
                   "land": "Türkei",
                   "text": "Fremder Kot steht für unrechtes Geld, eigenen wegzuputzen für Erleichterung und Gewinn.",
                   "stichwort": "unrechtes Geld oder Erleichterung"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Trotz des Ekels meist ein gutes Zeichen für Erfolg und Geld, psychologisch das Loslassen von Ballast.",
+                  "stichwort": "Erfolg, Geld oder losgelassener Ballast"
                 }
               ],
               "hinweis": "Kot als Geld steht schon bei an-Nabulusi, und mit ihm die Warnung vor unrechtem Geld."
@@ -792,14 +792,14 @@ export const erklaerTraum = {
               "bild": "Hund",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Treue und Schutz; ein beißender Hund steht für Streit oder Verrat.",
-                  "stichwort": "Treue, Schutz oder Verrat"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Meist gut: Treue und Freundschaft. Ein Biss oder ein schwarzer Hund mahnt zur Vorsicht.",
                   "stichwort": "Treue, Freundschaft oder Mahnung zur Vorsicht"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Treue und Schutz; ein beißender Hund steht für Streit oder Verrat.",
+                  "stichwort": "Treue, Schutz oder Verrat"
                 },
                 {
                   "land": "Indonesien",
@@ -807,14 +807,14 @@ export const erklaerTraum = {
                   "stichwort": "Ärger, Missgunst oder schlechter Mensch"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Treue, Schutz und Freundschaft; ein beißender Hund zeigt Streit oder ein schlechtes Gewissen.",
-                  "stichwort": "Treue, Schutz, Streit oder schlechtes Gewissen"
-                },
-                {
                   "land": "Türkei",
                   "text": "Eher ein Gegner oder ein unzuverlässiger Mensch als ein Freund; ein Biss bedeutet Schaden durch Nahestehende.",
                   "stichwort": "Gegner oder unzuverlässiger Mensch"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Treue, Schutz und Freundschaft; ein beißender Hund zeigt Streit oder ein schlechtes Gewissen.",
+                  "stichwort": "Treue, Schutz, Streit oder schlechtes Gewissen"
                 }
               ],
               "hinweis": "Beim Hund verläuft eine Grenze zwischen den Überlieferungen. Wo die islamische Traumliteratur die Lesart prägt, ist er ein Gegner, in Mexiko, Brasilien und Deutschland ein Freund."
@@ -823,14 +823,14 @@ export const erklaerTraum = {
               "bild": "Gold",
               "zeilen": [
                 {
-                  "land": "Mexiko",
-                  "text": "Glück und Wohlstand.",
-                  "stichwort": "Glück und Wohlstand"
-                },
-                {
                   "land": "Brasilien",
                   "text": "Wohlstand und Fülle, je nach Bild auch eine Warnung vor Gier.",
                   "stichwort": "Wohlstand, Fülle oder Warnung vor Gier"
+                },
+                {
+                  "land": "Mexiko",
+                  "text": "Glück und Wohlstand.",
+                  "stichwort": "Glück und Wohlstand"
                 },
                 {
                   "land": "Indonesien",
@@ -838,14 +838,14 @@ export const erklaerTraum = {
                   "stichwort": "Auskommen und Segen"
                 },
                 {
-                  "land": "Deutschland",
-                  "text": "Reichtum, Sicherheit und Selbstwert, volkstümlich ein Glückssymbol.",
-                  "stichwort": "Reichtum, Sicherheit und Selbstwert"
-                },
-                {
                   "land": "Türkei",
                   "text": "Auf den großen Seiten meist Wohlstand und erfüllte Wünsche; ältere Lesarten sehen Kummer, und ein goldener Armreif gilt für Männer als ungünstig.",
                   "stichwort": "Wohlstand; ältere Lesart: Kummer"
+                },
+                {
+                  "land": "Deutschland",
+                  "text": "Reichtum, Sicherheit und Selbstwert, volkstümlich ein Glückssymbol.",
+                  "stichwort": "Reichtum, Sicherheit und Selbstwert"
                 }
               ],
               "hinweis": "Das Traumbuch, das Ibn Sirin zugeschrieben wird, nennt Gold im Traum unerwünscht und begründet das mit dem Klang des Wortes und der gelben Farbe."
@@ -1641,24 +1641,24 @@ export const erklaerTraum = {
               "nurTabelle": true,
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "stichwort": "kıskançlık, dedikodu ve ihanet"
-                },
-                {
                   "land": "Brezilya",
                   "stichwort": "sahte dostlara uyarı veya yenilenme"
+                },
+                {
+                  "land": "Meksika",
+                  "stichwort": "kıskançlık, dedikodu ve ihanet"
                 },
                 {
                   "land": "Endonezya",
                   "stichwort": "müstakbel eş veya bir düşman"
                 },
                 {
-                  "land": "Almanya",
-                  "stichwort": "gizli korku veya yaklaşan değişim"
-                },
-                {
                   "land": "Türkiye",
                   "stichwort": "gizli bir düşman"
+                },
+                {
+                  "land": "Almanya",
+                  "stichwort": "gizli korku veya yaklaşan değişim"
                 }
               ]
             },
@@ -1666,14 +1666,14 @@ export const erklaerTraum = {
               "bild": "Diş dökülmesi",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "En bilinen halk inancı bunu yakın birinin kaybı sayıyor; üst dişler önemli, alt dişler daha uzak kişileri temsil ediyor. Siteler ise daha çok stres olarak okuyor.",
-                  "stichwort": "yakın birinin kaybı veya stres"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Halk inancına göre ailede hastalık veya ölüm. Diş kanamadan ele düşerse, bazı rüya kitapları bunu yeni bir bebek olarak okuyor.",
                   "stichwort": "hastalık, ölüm ya da yeni bebek"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "En bilinen halk inancı bunu yakın birinin kaybı sayıyor; üst dişler önemli, alt dişler daha uzak kişileri temsil ediyor. Siteler ise daha çok stres olarak okuyor.",
+                  "stichwort": "yakın birinin kaybı veya stres"
                 },
                 {
                   "land": "Endonezya",
@@ -1681,14 +1681,14 @@ export const erklaerTraum = {
                   "stichwort": "akrabanın hastalanması veya uzağa gitmesi"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Neredeyse tamamen psikolojik: Güvensizlik, itibar kaybetme endişesi ya da kontrolü yitirme korkusu.",
-                  "stichwort": "güvensizlik, itibar veya kontrol kaybı"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Farklı yorumlanıyor: Endişe ya da yakın birini kaybetme, ondan ayrılma; başka sitelere göreyse sağlık ve uzun ömür.",
                   "stichwort": "endişe, kayıp ya da uzun ömür"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Neredeyse tamamen psikolojik: Güvensizlik, itibar kaybetme endişesi ya da kontrolü yitirme korkusu.",
+                  "stichwort": "güvensizlik, itibar veya kontrol kaybı"
                 }
               ],
               "hinweis": "Bu sıralama 2. yüzyılda Artemidoros'ta da geçiyor: Ağız bir evdir, dişler ev halkıdır; üsttekiler daha önemli akrabaları, alttakiler daha az önemli olanları, sağdakiler erkekleri, soldakiler kadınları temsil eder (Kitap I, Bölüm 31)."
@@ -1697,14 +1697,14 @@ export const erklaerTraum = {
               "bild": "Düğün",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Bilinen bir batıl inanç bunu tersine çeviriyor: Rüyada düğün görmek bir ölümü, cenaze görmek ise düğünü haber veriyor.",
-                  "stichwort": "batıl inanç: ölümü haber verir"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Değişim, iyi haberler ve gerçekleşen dilekler.",
                   "stichwort": "değişim, iyi haberler ve dilekler"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Bilinen bir batıl inanç bunu tersine çeviriyor: Rüyada düğün görmek bir ölümü, cenaze görmek ise düğünü haber veriyor.",
+                  "stichwort": "batıl inanç: ölümü haber verir"
                 },
                 {
                   "land": "Endonezya",
@@ -1712,14 +1712,14 @@ export const erklaerTraum = {
                   "stichwort": "bağ, sorumluluk veya sağlık uyarısı"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Yeni bir başlangıç, hayatta bir geçiş dönemi veya ciddi bir ilişki arzusu.",
-                  "stichwort": "yeni başlangıç veya ilişki arzusu"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Sessiz bir düğün veya gelinlik müjdeli bir haber, davullu zurnalı gürültülü bir düğün ise üzücü bir haber sayılıyor.",
                   "stichwort": "sessizse müjde, gürültülüyse üzücü haber"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Yeni bir başlangıç, hayatta bir geçiş dönemi veya ciddi bir ilişki arzusu.",
+                  "stichwort": "yeni başlangıç veya ilişki arzusu"
                 }
               ],
               "hinweis": "Düğün ile ölüm arasındaki yakınlık eski bir inanış. Artemidoros, kutlamalar birbirine benzediği için rüyada ikisinin de aynı anlama geldiğini yazmıştı (Kitap IV, Bölüm 30); Nablusî de müzikli bir düğünü ölüm olarak yorumlamıştı."
@@ -1728,14 +1728,14 @@ export const erklaerTraum = {
               "bild": "Ölmek ve ölüm",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Değişim, hayatın bir döneminin bitişi veya bir ilişkideki çözülmemiş bir mesele.",
-                  "stichwort": "değişim, bitiş veya çözülmemiş mesele"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Bir dönemin bitip yenisinin başlaması; rüyada yaşayan biri ölürse, mesele o kişiyle olan ilişkidir.",
                   "stichwort": "dönem bitişi veya ilişkideki mesele"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Değişim, hayatın bir döneminin bitişi veya bir ilişkideki çözülmemiş bir mesele.",
+                  "stichwort": "değişim, bitiş veya çözülmemiş mesele"
                 },
                 {
                   "land": "Endonezya",
@@ -1743,14 +1743,14 @@ export const erklaerTraum = {
                   "stichwort": "uzun ömür veya dertlerin bitmesi"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Eski alışkanlıkları bırakıp yeni bir şeye yer açmak.",
-                  "stichwort": "eskiyi bırakıp yeniye yer açmak"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Kendi ölümünü ya da bir akrabanın ölümünü görmek uzun bir ömrün işareti sayılıyor.",
                   "stichwort": "uzun bir ömrün işareti"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Eski alışkanlıkları bırakıp yeni bir şeye yer açmak.",
+                  "stichwort": "eskiyi bırakıp yeniye yer açmak"
                 }
               ],
               "hinweis": "Türkiye'deki bu yorum, İbn Sîrîn'e atfedilen rüya kitabına dayanıyor: Hastalık ve başka bir alamet olmadan gerçekleşen ölüm, uzun bir ömür anlamına geliyor."
@@ -1759,14 +1759,14 @@ export const erklaerTraum = {
               "bild": "Ölüler",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Ölü koruyucu kabul ediliyor; bazıları uyandıktan sonra Día de Muertos (Ölüler Günü) sunağında olduğu gibi beyaz bir mum yakıp bir bardak su koyarak dua etmeyi öneriyor.",
-                  "stichwort": "koruyucu; mum ve dua önerilir"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Yas ve özlem. Allan Kardec'in spiritizm öğretisinde, ruh uykuda bedenden ayrılabildiği için bu aynı zamanda gerçek bir ziyarettir.",
                   "stichwort": "yas, özlem veya gerçek ziyaret"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Ölü koruyucu kabul ediliyor; bazıları uyandıktan sonra Día de Muertos (Ölüler Günü) sunağında olduğu gibi beyaz bir mum yakıp bir bardak su koyarak dua etmeyi öneriyor.",
+                  "stichwort": "koruyucu; mum ve dua önerilir"
                 },
                 {
                   "land": "Endonezya",
@@ -1774,14 +1774,14 @@ export const erklaerTraum = {
                   "stichwort": "ölen kişi için dua çağrısı"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Genelde yas sürecinin bir parçası: Özlem, teselli ya da henüz söylenmemiş sözler.",
-                  "stichwort": "yas süreci, özlem veya teselli"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Çoğunlukla hayırlı sayılıyor. Ölü konuşur veya ağlarsa, onun için dua etmek, sadaka vermek ve kabrini ziyaret etmek tavsiye edilir.",
                   "stichwort": "hayırlı; dua ve kabir ziyareti"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Genelde yas sürecinin bir parçası: Özlem, teselli ya da henüz söylenmemiş sözler.",
+                  "stichwort": "yas süreci, özlem veya teselli"
                 }
               ],
               "hinweis": "Meksika, Endonezya ve Türkiye'de bu rüyanın ardından genellikle ölen kişi için dua edilir veya sadaka verilir."
@@ -1790,14 +1790,14 @@ export const erklaerTraum = {
               "bild": "Hamilelik ve bebek",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Yeni bir proje veya başlangıç. Siteler bunun gerçek bir hamileliği haber vermediğini özellikle belirtir.",
-                  "stichwort": "yeni bir proje veya başlangıç"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Yeni bir şeyin gelişmesi. Halk inancına göre gerçek bir hamileliği başka bir sembol haber verir: Balık.",
                   "stichwort": "yeni bir şeyin gelişmesi"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Yeni bir proje veya başlangıç. Siteler bunun gerçek bir hamileliği haber vermediğini özellikle belirtir.",
+                  "stichwort": "yeni bir proje veya başlangıç"
                 },
                 {
                   "land": "Endonezya",
@@ -1805,14 +1805,14 @@ export const erklaerTraum = {
                   "stichwort": "rızık, başarı veya yakında evlilik"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Hayatta yeni bir dönem veya yaratıcı bir adım; sadece gerçekten çocuk isteyenlerde bu arzunun bir yansıması.",
-                  "stichwort": "yeni dönem veya çocuk arzusu"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Mutluluk ve bereket; kız çocuğu görmek erkek çocuğundan bile daha hayırlı sayılıyor.",
                   "stichwort": "mutluluk ve bereket; kız hayırlıdır"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Hayatta yeni bir dönem veya yaratıcı bir adım; sadece gerçekten çocuk isteyenlerde bu arzunun bir yansıması.",
+                  "stichwort": "yeni dönem veya çocuk arzusu"
                 }
               ],
               "hinweis": "Eskiden bebek farklı okunurdu: Nablusî emzikteki bebekte dert ve yorgunluk görmüş, Artemidoros ise insanın kendi küçük çocuklarını görmesini yetiştirme zahmeti olarak yorumlamıştı."
@@ -1821,14 +1821,14 @@ export const erklaerTraum = {
               "bild": "Su",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Berrak su huzur, bulanık su sorunlar; sel ise insanı ezip geçen duygular anlamına geliyor.",
-                  "stichwort": "berrak: huzur, bulanık: sorunlar"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Berrak su hayırlıdır, bulanık su ise dert veya kavgaya işaret eder.",
                   "stichwort": "berrak: hayırlı, bulanık: dert, kavga"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Berrak su huzur, bulanık su sorunlar; sel ise insanı ezip geçen duygular anlamına geliyor.",
+                  "stichwort": "berrak: huzur, bulanık: sorunlar"
                 },
                 {
                   "land": "Endonezya",
@@ -1836,14 +1836,14 @@ export const erklaerTraum = {
                   "stichwort": "berrak: bereket, bulanık: zorluklar"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Su duyguları yansıtır: Berrak dengeli, bulanık yük altında, sel ise bunalmış hissetmektir.",
-                  "stichwort": "berrak: dengeli, bulanık: yük altında"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Berrak su huzur ve iyi bir durum, bulanık su dert getirir; sel, ailede kayıp veya kavgaya karşı uyarır.",
                   "stichwort": "berrak: huzur, bulanık: dert"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Su duyguları yansıtır: Berrak dengeli, bulanık yük altında, sel ise bunalmış hissetmektir.",
+                  "stichwort": "berrak: dengeli, bulanık: yük altında"
                 }
               ],
               "hinweis": "Bu sembolde beş ülkenin tamamı hemfikir. Sahagún'da ise insanı sürükleyen coşkun bir nehir o dönemde bir ölüm alameti sayılıyordu."
@@ -1852,14 +1852,14 @@ export const erklaerTraum = {
               "bild": "Bit",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Küçük, inatçı dertler ve insanın enerjisini emen kişiler; iyi olan tek şey onları rüyada öldürmektir.",
-                  "stichwort": "inatçı dertler ve enerji emiciler"
-                },
-                {
                   "land": "Brezilya",
                   "text": "İnsanı tüketen insanlar veya dertler; bazı rüya kitapları bazı türlerini beklenmedik para olarak yorumluyor.",
                   "stichwort": "tüketen insanlar veya beklenmedik para"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Küçük, inatçı dertler ve insanın enerjisini emen kişiler; iyi olan tek şey onları rüyada öldürmektir.",
+                  "stichwort": "inatçı dertler ve enerji emiciler"
                 },
                 {
                   "land": "Endonezya",
@@ -1867,14 +1867,14 @@ export const erklaerTraum = {
                   "stichwort": "beklenmedik kazanç veya zarar verenler"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Kafaya yerleşmiş inatçı dertler veya insanın enerjisini çalan kişiler.",
-                  "stichwort": "inatçı dertler veya enerji çalanlar"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Rüyada bitlendiğini görmek artan zenginlik sayılırken, saçta bit görmek daha çok dert anlamına geliyor.",
                   "stichwort": "bitlenmek zenginlik, saçta bit dert"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Kafaya yerleşmiş inatçı dertler veya insanın enerjisini çalan kişiler.",
+                  "stichwort": "inatçı dertler veya enerji çalanlar"
                 }
               ],
               "hinweis": "Türkiye'medeki para yorumu, biti parayla bir tutan Nablusî'den geliyor. Meksika'da bu yorum yerleşmemiş."
@@ -1883,14 +1883,14 @@ export const erklaerTraum = {
               "bild": "Dışkı",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Başta televizyon kâhini Mhoni Vidente olmak üzere ezoterik siteler çok para, psikolojik olanlar ise insanın kurtulmak istediği bir şey olarak okuyor.",
-                  "stichwort": "para (ezoterik) veya kurtulunacak şey"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Rüya kitapları bunu neredeyse tamamen para ve şans olarak görüyor, özellikle de üzerine basılırsa.",
                   "stichwort": "para ve şans"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Başta televizyon kâhini Mhoni Vidente olmak üzere ezoterik siteler çok para, psikolojik olanlar ise insanın kurtulmak istediği bir şey olarak okuyor.",
+                  "stichwort": "para (ezoterik) veya kurtulunacak şey"
                 },
                 {
                   "land": "Endonezya",
@@ -1898,14 +1898,14 @@ export const erklaerTraum = {
                   "stichwort": "para ve geçim"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Tiksintiye rağmen genelde başarı ve para için iyi bir işaret, psikolojik olarak da bir yükten kurtulmak.",
-                  "stichwort": "başarı, para veya yükten kurtulmak"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Başkasına ait olan haksız kazancı, kendininkini temizlemek ise rahatlama ve kârı temsil ediyor.",
                   "stichwort": "haksız kazanç veya rahatlama, kâr"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Tiksintiye rağmen genelde başarı ve para için iyi bir işaret, psikolojik olarak da bir yükten kurtulmak.",
+                  "stichwort": "başarı, para veya yükten kurtulmak"
                 }
               ],
               "hinweis": "Dışkının para sayılması ve haksız kazanç uyarısı daha o dönemde Nablusî'nin rüya kitabında geçer."
@@ -1914,14 +1914,14 @@ export const erklaerTraum = {
               "bild": "Köpek",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Sadakat ve koruma; ısıran bir köpek kavga veya ihaneti temsil ediyor.",
-                  "stichwort": "sadakat, koruma; ısıran köpek kavga"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Genelde iyi: Sadakat ve dostluk. Bir ısırık veya siyah bir köpek ise dikkatli olmaya çağırıyor.",
                   "stichwort": "sadakat, dostluk veya dikkat uyarısı"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Sadakat ve koruma; ısıran bir köpek kavga veya ihaneti temsil ediyor.",
+                  "stichwort": "sadakat, koruma; ısıran köpek kavga"
                 },
                 {
                   "land": "Endonezya",
@@ -1929,14 +1929,14 @@ export const erklaerTraum = {
                   "stichwort": "öfke, kıskançlık veya kötü insan"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Sadakat, koruma ve dostluk; ısıran köpek kavgayı veya kötü bir vicdanı gösteriyor.",
-                  "stichwort": "sadakat, dostluk; ısıran köpek kavga"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Bir dosttan ziyade bir düşman veya güvenilmez bir kişi; ısırık, yakınlardan gelecek zarar anlamına geliyor.",
                   "stichwort": "düşman veya güvenilmez kişi"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Sadakat, koruma ve dostluk; ısıran köpek kavgayı veya kötü bir vicdanı gösteriyor.",
+                  "stichwort": "sadakat, dostluk; ısıran köpek kavga"
                 }
               ],
               "hinweis": "Köpek söz konusu olduğunda gelenekler arasında belirgin bir sınır var. İslami rüya literatürünün şekillendirdiği yorumlarda o bir düşman iken, Meksika, Brezilya ve Almanya'da bir dosttur."
@@ -1945,14 +1945,14 @@ export const erklaerTraum = {
               "bild": "Altın",
               "zeilen": [
                 {
-                  "land": "Meksika",
-                  "text": "Şans ve refah.",
-                  "stichwort": "şans ve refah"
-                },
-                {
                   "land": "Brezilya",
                   "text": "Rüyanın ayrıntısına göre refah ve bolluk ya da açgözlülük uyarısı.",
                   "stichwort": "refah, bolluk veya açgözlülük uyarısı"
+                },
+                {
+                  "land": "Meksika",
+                  "text": "Şans ve refah.",
+                  "stichwort": "şans ve refah"
                 },
                 {
                   "land": "Endonezya",
@@ -1960,14 +1960,14 @@ export const erklaerTraum = {
                   "stichwort": "geçim ve bereket için iyi"
                 },
                 {
-                  "land": "Almanya",
-                  "text": "Zenginlik, güvenlik ve özdeğer, halk arasında bir şans sembolü.",
-                  "stichwort": "zenginlik, güvenlik ve şans sembolü"
-                },
-                {
                   "land": "Türkiye",
                   "text": "Büyük sitelerde genelde refah ve gerçekleşen dilekler; eski tabirler dert görür, ayrıca rüyada altın bilezik takmak erkekler için hayırsız sayılır.",
                   "stichwort": "refah; eski tabirler: dert"
+                },
+                {
+                  "land": "Almanya",
+                  "text": "Zenginlik, güvenlik ve özdeğer, halk arasında bir şans sembolü.",
+                  "stichwort": "zenginlik, güvenlik ve şans sembolü"
                 }
               ],
               "hinweis": "İbn Sîrîn'e atfedilen rüya kitabı, kelimenin tınısı ve sarı renginden dolayı rüyada altını istenmeyen bir sembol olarak nitelendiriyor."
