@@ -8,9 +8,10 @@
 // Breite fest, Höhe aus width und height des Bildes. Das Motiv mit den Kreisen steht nur in der Spalte der Figur, nie
 // hinter Text. Texte: src/daten/erklaer.mjs (Verzeichnis) und src/daten/texte/erklaer_<bereich>.mjs; Stile in
 // src/styles/erklaer.css, Raster und Abschnitte aus src/styles/inhalt.css.
-// Ein Abschnitt kann nach seinen Absätzen drei Zusatzblöcke tragen (AP-BL1, alle optional): ranglisten (je Land Name,
-// Suchform mit lang und eine nummerierte Liste), vergleich (je Bild eine Überschrift h3 und Zeilen „Land: Satz“, dazu
-// ein Hinweis) und zeitstrahl (Zeit, Ort, Satz). Ohne diese Felder bleibt die Seite unverändert.
+// Ein Abschnitt kann nach seinen Absätzen drei Zusatzblöcke tragen (AP-BL1, alle optional): ranglisten (eine Tabelle:
+// Zeilen die Plätze, Spalten die Länder mit Suchform), vergleich (eine Tabelle: Zeilen die Traumbilder, Spalten die
+// Länder, Zellen die Stichworte; darunter je Bild eine Überschrift h3, die Sätze „Land: Satz“ und der Hinweis als
+// Fließtext) und zeitstrahl (Zeit, Ort, Satz). Ohne diese Felder bleibt die Seite unverändert.
 import '../styles/inhalt.css';
 import '../styles/erklaer.css';
 import Basis from '../layouts/Basis.astro';
@@ -65,6 +66,21 @@ const daten = [
   ...(texte.fragen?.length ? [faqDaten({ pfad: angaben.pfad, sprache, liste: texte.fragen })] : []),
 ];
 const hell = eintrag.bereich === 'allgemein';
+
+// Zusatzblöcke als Tabellen (AP-BL1): Köpfe „Platz“ und „Traumbild“ aus texte.tabelle; Klartext der Überschrift für
+// aria-label (ohne *Betonung* und Linkschreibweise); Plätze 1 bis n aus der längsten Liste; Länder des Vergleichs in der
+// Reihenfolge des ersten Bildes, jede Zelle über den Ländernamen (fehlt ein Land, bricht der Bau ab).
+const tabellenKopf = texte.tabelle ?? {};
+const brauchtTabelle = texte.abschnitte.some((abschnitt) => abschnitt.ranglisten?.length || abschnitt.vergleich?.length);
+if (brauchtTabelle && !(tabellenKopf.platz && tabellenKopf.bild)) throw new Error(`Erklärseite ${schluessel} (${sprache}): texte.tabelle.platz und .bild fehlen`);
+const klartext = (text) => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*/g, '');
+const rangPlaetze = (ranglisten) => [...Array(Math.max(...ranglisten.map((liste) => liste.eintraege.length))).keys()];
+const vergleichsLaender = (vergleich) => vergleich[0].zeilen.map((zeile) => zeile.land);
+const zeileVon = (block, land) => {
+  const zeile = block.zeilen.find((kandidat) => kandidat.land === land);
+  if (!zeile?.stichwort) throw new Error(`Erklärseite ${schluessel} (${sprache}): Vergleich „${block.bild}“ ohne Stichwort für ${land}`);
+  return zeile;
+};
 ---
 <Basis daten={daten} klasse={`seite-erklaer erklaer-${eintrag.bereich}`}>
   <article class="erklaer">
@@ -97,36 +113,65 @@ const hell = eintrag.bereich === 'allgemein';
             {abschnitt.absaetze.map((absatz) => <Text text={absatz} />)}
 
             {abschnitt.ranglisten?.length > 0 && (
-              <ul class="ranglisten" role="list">
-                {abschnitt.ranglisten.map((liste) => (
-                  <li class="rangliste">
-                    <h3 class="rangliste-land"><Text text={liste.land} ohne /></h3>
-                    {liste.suchform && <p class="rangliste-suchform"><span lang={liste.suchform.lang}>{liste.suchform.text}</span></p>}
-                    <ol class="rangliste-eintraege" role="list">
-                      {liste.eintraege.map((wort) => <Text text={wort} als="li" />)}
-                    </ol>
-                  </li>
-                ))}
-              </ul>
+              <div class="tabelle-rahmen" tabindex="0" role="region" aria-label={klartext(abschnitt.titel)}>
+                <table class="tabelle tabelle-rang">
+                  <caption class="unsichtbar"><Text text={abschnitt.titel} ohne /></caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" class="tabelle-erste">{tabellenKopf.platz}</th>
+                      {abschnitt.ranglisten.map((liste) => (
+                        <th scope="col">
+                          <span class="tabelle-land"><Text text={liste.land} ohne /></span>
+                          {liste.suchform && <span class="tabelle-suchform"><span lang={liste.suchform.lang}>{liste.suchform.text}</span></span>}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {rangPlaetze(abschnitt.ranglisten).map((platz) => (
+                      <tr>
+                        <th scope="row" class="tabelle-erste tabelle-platz">{platz + 1}</th>
+                        {abschnitt.ranglisten.map((liste) => <td><Text text={liste.eintraege[platz]} ohne /></td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             )}
 
             {abschnitt.vergleich?.length > 0 && (
-              <div class="vergleiche">
-                {abschnitt.vergleich.map((block) => (
-                  <div class="vergleich">
-                    <h3 class="vergleich-bild"><Text text={block.bild} ohne /></h3>
-                    <ul class="vergleich-zeilen" role="list">
-                      {block.zeilen.map((zeile) => (
-                        <li class="vergleich-zeile">
-                          <span class="vergleich-land"><Text text={zeile.land} ohne /><span class="unsichtbar">:</span></span>
-                          <Text text={zeile.text} als="span" klasse="vergleich-text" />
-                        </li>
+              <>
+                <div class="tabelle-rahmen" tabindex="0" role="region" aria-label={klartext(abschnitt.titel)}>
+                  <table class="tabelle tabelle-vergleich">
+                    <caption class="unsichtbar"><Text text={abschnitt.titel} ohne /></caption>
+                    <thead>
+                      <tr>
+                        <th scope="col" class="tabelle-erste">{tabellenKopf.bild}</th>
+                        {vergleichsLaender(abschnitt.vergleich).map((land) => <th scope="col"><span class="tabelle-land"><Text text={land} ohne /></span></th>)}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {abschnitt.vergleich.map((block) => (
+                        <tr>
+                          <th scope="row" class="tabelle-erste tabelle-bild"><Text text={block.bild} ohne /></th>
+                          {vergleichsLaender(abschnitt.vergleich).map((land) => <td><Text text={zeileVon(block, land).stichwort} ohne /></td>)}
+                        </tr>
                       ))}
-                    </ul>
-                    {block.hinweis && <Text text={block.hinweis} klasse="vergleich-hinweis" />}
-                  </div>
-                ))}
-              </div>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="vergleich-saetze">
+                  {abschnitt.vergleich.map((block) => (
+                    <>
+                      <h3 class="vergleich-bild"><Text text={block.bild} ohne /></h3>
+                      {block.zeilen.map((zeile) => (
+                        <p class="vergleich-satz"><span class="vergleich-land"><Text text={zeile.land} ohne /><span class="unsichtbar">:</span></span> <Text text={zeile.text} ohne /></p>
+                      ))}
+                      {block.hinweis && <Text text={block.hinweis} klasse="vergleich-hinweis" />}
+                    </>
+                  ))}
+                </div>
+              </>
             )}
 
             {abschnitt.zeitstrahl?.length > 0 && (
