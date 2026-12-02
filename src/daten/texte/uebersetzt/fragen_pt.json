@@ -62,7 +62,7 @@
    "antwort": [
     "Para cada leitura no Histórico, você pode escrever uma anotação, por exemplo: No que isso se transformou? As anotações e o Histórico são salvos em seu celular. Eu não tenho acesso a eles. Na imagem que você compartilha, suas anotações não aparecem.",
     "Você exclui uma entrada junto com sua anotação no Histórico, em “Excluir entrada”. Isso não pode ser desfeito.",
-    "Se você ativou o backup de seu celular, o Android pode salvar o Histórico, as anotações, o idioma e o horário do lembrete em sua conta do Google. Ao trocar de celular, o Android pode levá-los consigo. O ritmo das tiragens e a confirmação de idade não são salvos; eles pertencem ao respectivo aparelho.",
+    "Se você ativou o backup de seu celular, o Android pode salvar o Histórico, as anotações, o idioma, o horário do lembrete e o ritmo das tiragens em sua conta do Google. Ao trocar de celular ou reinstalar o app, o Android pode restaurá-los. A confirmação de idade não é salva; ela pertence ao respectivo aparelho.",
     "Mais detalhes estão na [Política de Privacidade](/pt/privacidade/)."
    ]
   },

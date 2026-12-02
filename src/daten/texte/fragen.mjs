@@ -68,7 +68,7 @@ export const fragen = {
         antwort: [
           'Zu jeder Deutung im Verlauf kannst du eine Notiz schreiben, etwa: Was ist daraus geworden? Notizen und Verlauf speichert die App auf deinem Handy. Ich habe darauf keinen Zugriff. Auf dem Bild, das du teilst, stehen deine Notizen nicht.',
           'Einen Eintrag samt Notiz löschst du im Verlauf mit „Eintrag löschen“. Das lässt sich nicht rückgängig machen.',
-          'Hast du die Sicherung deines Handys eingeschaltet, darf Android Verlauf, Notizen, die Sprache und die Uhrzeit der Erinnerung in deinem Google-Konto sichern. Beim Umzug auf ein neues Handy kann Android sie mitnehmen. Der Rhythmus der Legungen und die Altersbestätigung werden nicht gesichert, sie gehören zum jeweiligen Handy.',
+          'Hast du die Sicherung deines Handys eingeschaltet, darf Android Verlauf, Notizen, die Sprache, die Uhrzeit der Erinnerung und den Rhythmus der Legungen in deinem Google-Konto sichern. Beim Umzug auf ein neues Handy oder nach einer neuen Installation kann Android sie wiederherstellen. Die Altersbestätigung wird nicht gesichert, sie gehört zum jeweiligen Handy.',
           'Mehr dazu steht in der [Datenschutzerklärung](/datenschutz/).',
         ],
       },
@@ -167,7 +167,7 @@ export const fragen = {
         antwort: [
           'Geçmişteki her yorum için kendine bir not yazabilirsin, mesela: Sonuçta ne oldu? Notlarını ve geçmişini uygulama telefonunda saklar. Benim bunlara erişimim yok. Paylaştığın görselde notların yer almaz.',
           'Bir kaydı notuyla birlikte Geçmiş bölümünde “Kaydı sil” ile silersin. Bu işlem geri alınamaz.',
-          'Telefonunda yedekleme açıksa geçmişin, notların, dil seçimin ve hatırlatma saatin Android tarafından Google hesabına yedeklenebilir. Yeni bir telefona geçtiğinde Android bunları oraya taşıyabilir. Açılımların düzeni ve yaş onayı yedeklenmez, her telefonda ayrı tutulur.',
+          'Telefonunda yedekleme açıksa geçmişin, notların, dil seçimin, hatırlatma saatin ve açılımların düzeni Android tarafından Google hesabına yedeklenebilir. Yeni bir telefona geçtiğinde ya da uygulamayı yeniden yüklediğinde Android bunları geri getirebilir. Yaş onayı yedeklenmez, her telefonda ayrı tutulur.',
           'Ayrıntılar [Gizlilik Politikası](/tr/gizlilik/) sayfasında.',
         ],
       },

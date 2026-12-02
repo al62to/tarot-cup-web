@@ -1,7 +1,7 @@
 {
   "zweck": "Text-Zwillinge (AP-36): Kernaussagen der Datenschutzerklärung und Wendungen, die ihr auf der Website widersprechen. tarot-cup-web/tools/pruefe_bau.mjs (Regel 12) durchsucht damit den sichtbaren Text aller gebauten Seiten außer den Rechtsseiten; jeder Treffer macht den Bau rot. Ändert sich die Datenschutzerklärung, wird diese Datei im selben AP nachgezogen und nach tarot-cup-web/tools/zwillinge.json kopiert (die Prüfung vergleicht beide, wenn deutung-unterlagen daneben liegt).",
-  "fassung_ds": "1.11",
-  "stand": "29.11.2026 (AP-TR3c: DS 1.11, Traum in eigenen Worten, neue Messpunkte, Verlauf mit den letzten 100 Einträgen; Kernaussage frage um den Traumtext erweitert, neue Kernaussage verlauf); davor 27.11.2026 (AP-AS2: DS 1.10, Alterssignal und Altersgrenze 18; Zahlenregel alter auf 18, Kernaussagen einwilligung_app, senden und internet angepasst, neue Kernaussage alterssignal); davor 21.11.2026 (AP-R1: DS 1.9 als Entwurf; die drei geänderten Stellen berühren keine Kernaussage und keine verbotene Wendung); davor 19.11.2026 (AP-38: DS 1.8, Kernaussage willkommen und Zahlenregel woche_willkommen; Kopie in tarot-cup-web/tools/ und Website-Bau folgen in AP-39); davor 19.11.2026 (AP-36, mit den Befunden des dt-pruefer)",
+  "fassung_ds": "1.12",
+  "stand": "01.12.2026 (AP-TT3a: DS 1.12 als Entwurf, Rhythmus der Legungen in der Sicherung; Kernaussage senden angepasst, neue Kernaussage sicherung_rhythmus); davor 29.11.2026 (AP-TR3c: DS 1.11, Traum in eigenen Worten, neue Messpunkte, Verlauf mit den letzten 100 Einträgen; Kernaussage frage um den Traumtext erweitert, neue Kernaussage verlauf); davor 27.11.2026 (AP-AS2: DS 1.10, Alterssignal und Altersgrenze 18; Zahlenregel alter auf 18, Kernaussagen einwilligung_app, senden und internet angepasst, neue Kernaussage alterssignal); davor 21.11.2026 (AP-R1: DS 1.9 als Entwurf; die drei geänderten Stellen berühren keine Kernaussage und keine verbotene Wendung); davor 19.11.2026 (AP-38: DS 1.8, Kernaussage willkommen und Zahlenregel woche_willkommen; Kopie in tarot-cup-web/tools/ und Website-Bau folgen in AP-39); davor 19.11.2026 (AP-36, mit den Befunden des dt-pruefer)",
   "regeln": [
     "verboten: reguläre Ausdrücke (JavaScript, Schalter iu), je Sprache. Die Prüfung setzt sie zwischen Wortgrenzen und prüft jeden Satz einzeln; İ wird vorher zu i, deshalb darf keine tr-Wendung „İ“ enthalten (die Prüfung meldet das selbst).",
     "zahlen: findet eine Zahl in Ziffern direkt vor dem Wort der Sprache (Leerzeichen und · dazwischen erlaubt). Steht die Zahl nicht in soll, ist es ein Treffer. Mit anker gilt je Vorkommen des Ankers nur die erste solche Zahl ab dem Anker (bis zum nächsten Anker einer anderen Zahlenregel), sonst die letzte davor. Für die 10 Sprachen außer de und tr nur Zahlen und Wörter, die im Bau selbst neben der richtigen Zahl stehen (Sprachen neben 12, Tage neben 30), und Anthropic als Name.",
@@ -228,8 +228,8 @@
     {
       "id": "senden",
       "thema": "Was die App sendet",
-      "aussage": "Die App sendet etwas, wenn du zugestimmt hast (Statistik, Absturzberichte), wenn du die automatische Deutung nutzt, teilst oder einlädst, dazu Anfragen an den Play Store; Verlauf und Notizen können in die Sicherung deines Google-Kontos gehen. „Nichts verlässt dein Handy“ stimmt deshalb nicht. Das Alterssignal fragt die App bei der Play-Store-App auf dem Handy ab; das Ergebnis schickt sie an niemanden.",
-      "beleg": "DS 1.10 Abschnitte 1, 3, 6, 7, 8, 9, 10 und 19",
+      "aussage": "Die App sendet etwas, wenn du zugestimmt hast (Statistik, Absturzberichte), wenn du die automatische Deutung nutzt, teilst oder einlädst, dazu Anfragen an den Play Store; Verlauf, Notizen und der Rhythmus der Legungen können in die Sicherung deines Google-Kontos gehen. „Nichts verlässt dein Handy“ stimmt deshalb nicht. Das Alterssignal fragt die App bei der Play-Store-App auf dem Handy ab; das Ergebnis schickt sie an niemanden.",
+      "beleg": "DS 1.10 und 1.12 Abschnitte 1, 3, 6, 7, 8, 9, 10 und 19",
       "verboten": {
         "de": [
           "(?:sendet|schickt)\\s+(?:die App|sie)\\s+(?:gar\\s+)?nichts(?!\\s+(?:für|mehr|dafür|an Google))",
@@ -242,6 +242,20 @@
           "(?<!neredeyse\\s)her\\s+şey\\s+telefonun(?:da|uzda)\\s+kalır",
           "veri\\p{L}*\\s+telefon\\p{L}*\\s+(?:dışına\\s+)?çıkmaz",
           "uygulama\\s+(?:hiçbir\\s+)?(?:veri|şey)\\s+göndermez"
+        ]
+      }
+    },
+    {
+      "id": "sicherung_rhythmus",
+      "thema": "Was die Android-Sicherung mitnimmt",
+      "aussage": "Ist die Sicherung des Handys eingeschaltet, kommen Verlauf, Notizen, Sprache, Uhrzeit der Erinnerung und der Rhythmus der Legungen in die Sicherung des Google-Kontos; nach einem Handywechsel oder einer neuen Installation kann Android sie wiederherstellen. Nicht gesichert wird, was zum jeweiligen Handy gehört, etwa die Altersbestätigung.",
+      "beleg": "DS 1.12 Abschnitte 4 und 7",
+      "verboten": {
+        "de": [
+          "Rhythmus\\s+der\\s+Legungen[^.!?]{0,60}(?:nicht|nie)\\s+gesichert"
+        ],
+        "tr": [
+          "açılımların\\s+(?:düzeni|ritmi)[^.!?]{0,60}yedeklenmez"
         ]
       }
     },

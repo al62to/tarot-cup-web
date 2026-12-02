@@ -482,7 +482,7 @@ export const erklaerTarot = {
       "app": {
         "titel": "Zieh eine Karte und schau, wie sie fällt",
         "text": [
-          "In Tarot Cup kann jede Karte aufrecht oder umgekehrt fallen, beides etwa gleich oft. Welche Legungen es gibt, steht unter [Tarot legen](/tarot/#legungen)."
+          "In Tarot Cup kann jede Karte aufrecht oder umgekehrt kommen. Welche Legungen es gibt, steht unter [Tarot legen](/tarot/#legungen)."
         ]
       },
       "quellenTitel": "Quellen",
@@ -1148,7 +1148,7 @@ export const erklaerTarot = {
       "app": {
         "titel": "Bir kart çek, nasıl geldiğine bak",
         "text": [
-          "Tarot Cup’ta her kart düz ya da ters gelebilir, ikisi de aşağı yukarı eşit sıklıkta. Hangi açılımların olduğunu [Tarot Cup’taki açılımlar](/tr/tarot/#acilimlar) bölümünde görebilirsin."
+          "Tarot Cup’ta her kart düz ya da ters gelebilir. Hangi açılımların olduğunu [Tarot Cup’taki açılımlar](/tr/tarot/#acilimlar) bölümünde görebilirsin."
         ]
       },
       "quellenTitel": "Kaynaklar",

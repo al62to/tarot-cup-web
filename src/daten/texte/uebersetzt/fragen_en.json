@@ -62,7 +62,7 @@
    "antwort": [
     "For each reading in your History, you can add a note, such as: What came of it? The app saves your notes and history on your phone. I do not have access to them. Your notes are not visible in the image you share.",
     "You delete an entry together with its note in History with “Delete entry”. This cannot be undone.",
-    "If you have turned on your phone’s backup, Android may back up your history, notes, language, and reminder time to your Google account. When you move to a new phone, Android can take them along. The rhythm of the readings and the age confirmation are not backed up; they belong to the particular phone.",
+    "If you have turned on your phone’s backup, Android may back up your history, notes, language, reminder time, and the rhythm of the readings to your Google account. When you move to a new phone or reinstall the app, Android can restore them. The age confirmation is not backed up; it belongs to the particular phone.",
     "There is more about this in the [Privacy Policy](/en/privacy/)."
    ]
   },

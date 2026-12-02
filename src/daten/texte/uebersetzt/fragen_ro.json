@@ -62,7 +62,7 @@
    "antwort": [
     "Pentru fiecare interpretare din Istoric poți scrie o notă, de exemplu: Ce s-a întâmplat cu ea? Aplicația stochează notele și Istoricul pe telefonul tău. Nu am acces la ele. În imaginea pe care o distribui, notele tale nu apar.",
     "Ștergi o intrare împreună cu nota ei din Istoric, cu „Șterge intrarea”. Acțiunea nu poate fi anulată.",
-    "Dacă ai activat copia de rezervă a telefonului, Android poate salva Istoricul, notele, limba și ora Memento-ului în contul tău Google. La mutarea pe un telefon nou, Android le poate prelua. Ritmul tragerilor și confirmarea vârstei nu sunt salvate; acestea aparțin fiecărui telefon în parte.",
+    "Dacă ai activat copia de rezervă a telefonului, Android poate salva Istoricul, notele, limba, ora Memento-ului și ritmul tragerilor în contul tău Google. La mutarea pe un telefon nou sau după reinstalarea aplicației, Android le poate restaura. Confirmarea vârstei nu este salvată; aceasta aparține fiecărui telefon în parte.",
     "Mai multe găsești în [Politica de confidențialitate](/ro/confidentialitate/)."
    ]
   },

@@ -26,7 +26,7 @@ export const tarot = {
         absaetze: [
           'Eine Karte kann aufrecht liegen oder auf dem Kopf stehen; dann heißt sie umgekehrt. In vielen heutigen Lesarten ist eine umgekehrte Karte kein schlechtes Zeichen. Sie erzählt vom selben Thema wie aufrecht, nur leiser, mehr nach innen gewandt oder gerade etwas ins Stocken geraten.',
           'Ein Beispiel: Aufrecht spricht eine Karte vielleicht von Schwung. Umgekehrt kann sie heißen, dass dieser Schwung noch auf sich warten lässt. Sie lädt also eher dazu ein, genauer hinzusehen.',
-          'Manche legen ganz ohne Umkehrungen und lesen jede Karte aufrecht; beides gehört zur Tradition. In der App kann jede Karte aufrecht oder umgekehrt fallen, beides etwa gleich oft. Auch Karten mit ernstem Namen liest man in der Tradition als Bilder für Wandel, Umbruch oder Bindung, nicht als Drohung.',
+          'Manche legen ganz ohne Umkehrungen und lesen jede Karte aufrecht; beides gehört zur Tradition. In der App kann jede Karte aufrecht oder umgekehrt kommen. Auch Karten mit ernstem Namen liest man in der Tradition als Bilder für Wandel, Umbruch oder Bindung, nicht als Drohung.',
         ],
       },
       {
@@ -186,7 +186,7 @@ export const tarot = {
         absaetze: [
           'Kart açıldığında düz ya da baş aşağı gelebilir; baş aşağı gelen karta ters kart denir. Bugünkü pek çok yoruma göre ters kart kötü haber demek değildir. Aynı konuyu anlatır, yalnızca daha kısık bir sesle: belki içe dönük, belki biraz gecikmiş, belki de yolda takılmış olarak.',
           'Diyelim ki bir kart düz geldiğinde yeni bir başlangıçtan söz ediyor. Ters geldiğinde aynı başlangıcın henüz çekingen kaldığını ya da biraz aceleye geldiğini anlatabilir. Yani ters kart, o konuya bir kez daha ve daha dikkatle bakma davetidir.',
-          'Bazıları ters kartları hiç kullanmaz ve her kartı düz okur; iki yol da gelenekte yer alır. Uygulamada her kart düz ya da ters gelebilir, ikisi de aşağı yukarı eşit sıklıkta. Adı ürkütücü görünen kartlar da geleneğe göre değişimin, sarsılıp yenilenmenin ya da bağlılığın resmi olarak okunur, bir tehdit olarak değil.',
+          'Bazıları ters kartları hiç kullanmaz ve her kartı düz okur; iki yol da gelenekte yer alır. Uygulamada her kart düz ya da ters gelebilir. Adı ürkütücü görünen kartlar da geleneğe göre değişimin, sarsılıp yenilenmenin ya da bağlılığın resmi olarak okunur, bir tehdit olarak değil.',
         ],
       },
       {

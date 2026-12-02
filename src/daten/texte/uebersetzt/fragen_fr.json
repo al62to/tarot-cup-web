@@ -62,7 +62,7 @@
    "antwort": [
     "Pour chaque lecture de l’historique, tu peux écrire une note, par exemple : qu’est-ce que cela est devenu ? L’application enregistre les notes et l’historique sur ton téléphone. Je n’y ai pas accès. Tes notes ne figurent pas sur l’image que tu partages.",
     "Tu supprimes une entrée avec sa note dans l’historique grâce à « Supprimer l’entrée ». Cette action est irréversible.",
-    "Si tu as activé la sauvegarde de ton téléphone, Android peut sauvegarder l’historique, les notes, la langue et l’heure du rappel dans ton compte Google. Lors du passage à un nouveau téléphone, Android peut les reprendre. Le rythme des tirages et la confirmation de l’âge ne sont pas sauvegardés : ils restent liés à chaque téléphone.",
+    "Si tu as activé la sauvegarde de ton téléphone, Android peut sauvegarder l’historique, les notes, la langue, l’heure du rappel et le rythme des tirages dans ton compte Google. Lors du passage à un nouveau téléphone ou après une réinstallation de l’application, Android peut les restaurer. La confirmation de l’âge n’est pas sauvegardée : elle reste liée à chaque téléphone.",
     "Plus de détails se trouvent dans la [Politique de confidentialité](/fr/confidentialite/)."
    ]
   },

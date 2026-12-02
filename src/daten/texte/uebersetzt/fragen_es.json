@@ -62,7 +62,7 @@
    "antwort": [
     "A cada lectura del Historial puedes añadir una nota, por ejemplo: ¿Qué ha resultado de ello? La app guarda las notas y el Historial en tu teléfono. No tengo acceso a ellos. En la imagen que compartes no aparecen tus notas.",
     "Una entrada con su nota la eliminas en el Historial con «Eliminar entrada». No se puede deshacer.",
-    "Si tienes activada la copia de seguridad de tu teléfono, Android puede guardar el Historial, las notas, el idioma y la hora del recordatorio en tu cuenta de Google. Al cambiar a un teléfono nuevo, Android puede trasladarlos. El ritmo de las tiradas y la confirmación de edad no se guardan: pertenecen a cada teléfono.",
+    "Si tienes activada la copia de seguridad de tu teléfono, Android puede guardar el Historial, las notas, el idioma, la hora del recordatorio y el ritmo de las tiradas en tu cuenta de Google. Al cambiar a un teléfono nuevo o al volver a instalar la app, Android puede restaurarlos. La confirmación de edad no se guarda: pertenece a cada teléfono.",
     "Más información en la [Política de privacidad](/es/privacidad/)."
    ]
   },
