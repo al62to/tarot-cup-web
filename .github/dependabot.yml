@@ -1,0 +1,20 @@
+# Dependabot (AP-WEB1, Befund N3): schlägt einmal je Woche neue Versionen der GitHub Actions und der npm-Pakete vor.
+# Neue Versionen werden erst nach 7 Tagen vorgeschlagen (cooldown), höchstens 5 offene Vorschläge je Ökosystem.
+# Die Vorschläge kommen als Pull Request; dort wird die Website nur gebaut und geprüft, nicht veröffentlicht.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
