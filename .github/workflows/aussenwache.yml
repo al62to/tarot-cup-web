@@ -28,6 +28,7 @@ concurrency:
 jobs:
   pruefen:
     runs-on: ubuntu-latest
+    environment: aussenwache
     timeout-minutes: 8
     steps:
       - name: Status von außen abrufen
