@@ -26,6 +26,8 @@
 //     verbotene Wendungen in de und tr und Zahlenregeln (Sprachen 12, Fristen 30, 90, 14 Tage), dazu Ausnahmen mit
 //     Begründung. Durchsucht wird der sichtbare Text aller Seiten (auch Titel, description, alt, JSON-LD) und llms.txt,
 //     nicht die Rechtsseiten und nicht der Wortlaut der Rechtstexte (data-rechtstext).
+// 13. Cookie-Namen (AP-R203b, M2): Jede Rechtsseite, deren Baustein Google Analytics nennt, zeigt „_ga_“ wörtlich (so oft
+//     wie der Baustein), in allen 12 Sprachen; kein kursives „ga“ irgendwo im Bau.
 // 11. Einwilligung (Auftrag W7): Google Tag Manager und Google Analytics nur im einen gebündelten Skript der Einwilligung
 //     (Erkennung: es enthält die Adresse des Tag Manager mit GTM_ID, das Cookie „cc_cookie“ und GTM_EREIGNIS), nirgends
 //     sonst (kein HTML, kein anderes Skript, keine Mess-ID G-… im Bau). Jede Seite bindet dieses Skript ein und hat in
@@ -543,6 +545,25 @@ export function pruefeBau(ordner, { still = false } = {}) {
       const ganz = new RegExp(`(?<![\\p{L}\\p{N}])${text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'u');
       if (ganz.test(rest)) melde(datei, 'lang fehlt', `„${text}“`);
     }
+  }
+
+  // 13: Cookie-Namen im Wortlaut (AP-R203b, M2): Jede Rechtsseite, deren Baustein Google Analytics nennt, zeigt „_ga_“
+  // wörtlich, so oft wie der Baustein; nirgends wird aus „_ga_“ ein kursives „ga“. Alle Sprachen der Datenschutzerklärung.
+  let gaSeiten = 0;
+  for (const eintrag of SEITEN.filter((kandidat) => kandidat.recht)) {
+    const baustein = readFileSync(join(WURZEL, 'src/inhalte/recht', eintrag.recht.fassung.datei), 'utf8');
+    if (!baustein.includes('Google Analytics')) continue;
+    gaSeiten++;
+    const datei = dateiZu(eintrag.pfad);
+    const html = readFileSync(datei, 'utf8');
+    const soll = baustein.split('_ga_').length - 1;
+    const ist = html.split('_ga_').length - 1;
+    if (soll === 0 || ist < soll) melde(datei, '13 _ga_ fehlt', `„_ga_“ ${ist}-mal im Bau, ${soll}-mal im Baustein ${eintrag.recht.fassung.datei}`);
+  }
+  if (gaSeiten < 12) melde(ordner, '13 _ga_', `nur ${gaSeiten} Rechtsseiten mit Google Analytics gefunden, erwartet alle 12 Sprachen`);
+  for (const datei of htmlDateien) {
+    const fund = readFileSync(datei, 'utf8').match(/<em>ga(?:<\/em>|_)/);
+    if (fund) melde(datei, '13 _ga_ kursiv', fund[0]);
   }
 
   // 12: Text-Zwillinge (AP-36): keine Wendung, die der Datenschutzerklärung widerspricht (tools/zwillinge.json).

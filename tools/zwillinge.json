@@ -1,7 +1,7 @@
 {
   "zweck": "Text-Zwillinge (AP-36): Kernaussagen der Datenschutzerklärung und Wendungen, die ihr auf der Website widersprechen. tarot-cup-web/tools/pruefe_bau.mjs (Regel 12) durchsucht damit den sichtbaren Text aller gebauten Seiten außer den Rechtsseiten; jeder Treffer macht den Bau rot. Ändert sich die Datenschutzerklärung, wird diese Datei im selben AP nachgezogen und nach tarot-cup-web/tools/zwillinge.json kopiert (die Prüfung vergleicht beide, wenn deutung-unterlagen daneben liegt).",
-  "fassung_ds": "1.12",
-  "stand": "01.12.2026 (AP-TT3a: DS 1.12 als Entwurf, Rhythmus der Legungen in der Sicherung; Kernaussage senden angepasst, neue Kernaussage sicherung_rhythmus); davor 29.11.2026 (AP-TR3c: DS 1.11, Traum in eigenen Worten, neue Messpunkte, Verlauf mit den letzten 100 Einträgen; Kernaussage frage um den Traumtext erweitert, neue Kernaussage verlauf); davor 27.11.2026 (AP-AS2: DS 1.10, Alterssignal und Altersgrenze 18; Zahlenregel alter auf 18, Kernaussagen einwilligung_app, senden und internet angepasst, neue Kernaussage alterssignal); davor 21.11.2026 (AP-R1: DS 1.9 als Entwurf; die drei geänderten Stellen berühren keine Kernaussage und keine verbotene Wendung); davor 19.11.2026 (AP-38: DS 1.8, Kernaussage willkommen und Zahlenregel woche_willkommen; Kopie in tarot-cup-web/tools/ und Website-Bau folgen in AP-39); davor 19.11.2026 (AP-36, mit den Befunden des dt-pruefer)",
+  "fassung_ds": "1.13",
+  "stand": "04.12.2026 (AP-R203b: DS 1.13; Kernaussage server_speichert um die Teilen-Tage ergänzt, mit verbotener Wendung „Teilen-Tage zählt nur das Handy“ in de und tr; sicherung_rhythmus um das Merkmal „schon eine automatische Deutung bekommen“ ergänzt); davor 01.12.2026 (AP-TT3a: DS 1.12 als Entwurf, Rhythmus der Legungen in der Sicherung; Kernaussage senden angepasst, neue Kernaussage sicherung_rhythmus); davor 29.11.2026 (AP-TR3c: DS 1.11, Traum in eigenen Worten, neue Messpunkte, Verlauf mit den letzten 100 Einträgen; Kernaussage frage um den Traumtext erweitert, neue Kernaussage verlauf); davor 27.11.2026 (AP-AS2: DS 1.10, Alterssignal und Altersgrenze 18; Zahlenregel alter auf 18, Kernaussagen einwilligung_app, senden und internet angepasst, neue Kernaussage alterssignal); davor 21.11.2026 (AP-R1: DS 1.9 als Entwurf; die drei geänderten Stellen berühren keine Kernaussage und keine verbotene Wendung); davor 19.11.2026 (AP-38: DS 1.8, Kernaussage willkommen und Zahlenregel woche_willkommen; Kopie in tarot-cup-web/tools/ und Website-Bau folgen in AP-39); davor 19.11.2026 (AP-36, mit den Befunden des dt-pruefer)",
   "regeln": [
     "verboten: reguläre Ausdrücke (JavaScript, Schalter iu), je Sprache. Die Prüfung setzt sie zwischen Wortgrenzen und prüft jeden Satz einzeln; İ wird vorher zu i, deshalb darf keine tr-Wendung „İ“ enthalten (die Prüfung meldet das selbst).",
     "zahlen: findet eine Zahl in Ziffern direkt vor dem Wort der Sprache (Leerzeichen und · dazwischen erlaubt). Steht die Zahl nicht in soll, ist es ein Treffer. Mit anker gilt je Vorkommen des Ankers nur die erste solche Zahl ab dem Anker (bis zum nächsten Anker einer anderen Zahlenregel), sonst die letzte davor. Für die 10 Sprachen außer de und tr nur Zahlen und Wörter, die im Bau selbst neben der richtigen Zahl stehen (Sprachen neben 12, Tage neben 30), und Anthropic als Name.",
@@ -92,20 +92,22 @@
     {
       "id": "server_speichert",
       "thema": "Was der Server speichert (auch bei Meldungen)",
-      "aussage": "Der Server speichert weder Traum noch Frage noch Deutung; nur eine gemeldete Deutung, und dann ohne Kennung ihren Text mit Art, Sprache, Land und Datum. Je Gerät speichert er, was für Grenzen und Geschenke nötig ist (Prüfwert der Kennung, Code, Zähler). Für die Seite /app/ speichert er je Code das Datum und die Zahl der Öffnungen geteilter Links.",
-      "beleg": "DS 1.8 Abschnitte 10 (Was gespeichert wird, Melden, Einladen, Schutz vor Missbrauch), 12 (Die Seite /app/), 15 und 19",
+      "aussage": "Der Server speichert weder Traum noch Frage noch Deutung; nur eine gemeldete Deutung, und dann ohne Kennung ihren Text mit Art, Sprache, Land und Datum. Je Gerät speichert er, was für Grenzen und Geschenke nötig ist (Prüfwert der Kennung, Code, Zähler, seit DS 1.13 auch die Tage, an denen mit Code geteilt wurde, 35 Tage). Für die Seite /app/ speichert er je Code das Datum und die Zahl der Öffnungen geteilter Links.",
+      "beleg": "DS 1.13 Abschnitte 10 (Was gespeichert wird, Melden, Teilen-Staffel, Einladen, Schutz vor Missbrauch), 12 (Die Seite /app/), 15 und 19",
       "verboten": {
         "de": [
           "speichert (?:er |der Server |mein Server )?(?:ohne Kennung )?nur ihren Text(?! mit Art)",
           "(?:Server|er)\\s+(?:speichert|merkt sich|behält|sammelt)\\s+(?:gar\\s+|überhaupt\\s+)?(?:nichts|keine(?:rlei)?\\s+Daten)",
           "(?:Server|er) speichert (?:deinen Traum|deine Frage|deinen Text)(?! nicht)",
           "keine Daten (?:auf|an) (?:einem|einen|meinem|meinen|den|dem|unseren|unserem) Server\\p{L}*",
-          "(?:auf|am)\\s+(?:dem\\s+|meinem\\s+)?Server[^.!?]{0,20}(?:wird|werden)\\s+(?:gar\\s+)?(?:nichts|keine Daten)\\s+gespeichert"
+          "(?:auf|am)\\s+(?:dem\\s+|meinem\\s+)?Server[^.!?]{0,20}(?:wird|werden)\\s+(?:gar\\s+)?(?:nichts|keine Daten)\\s+gespeichert",
+          "(?:Tage|Teilen-Tage),?\\s+an\\s+denen\\s+du\\s+geteilt\\s+hast,?\\s+zählt\\s+(?:die\\s+App\\s+)?nur\\s+(?:die\\s+App\\s+)?(?:auf|in)\\s+deinem\\s+(?:Handy|Gerät)"
         ],
         "tr": [
           "yalnızca (?:o )?yorumun metnini(?!, türünü)",
           "sunucu\\p{L}*\\s+hiçbir\\s+(?:şey\\p{L}*|veri\\p{L}*)\\s+(?:sakla(?:maz|nmaz)|tutmaz|tutulmaz|kaydetmez|kaydedilmez|depolamaz)",
-          "sunucu\\p{L}*\\s+(?:hiçbir\\s+)?veri\\s+(?:gönderilmez|gitmez|göndermez)"
+          "sunucu\\p{L}*\\s+(?:hiçbir\\s+)?veri\\s+(?:gönderilmez|gitmez|göndermez)",
+          "Paylaştığın\\s+günleri\\s+(?:uygulama\\s+)?yalnızca\\s+telefonunda\\s+sayar"
         ]
       }
     },
@@ -248,8 +250,8 @@
     {
       "id": "sicherung_rhythmus",
       "thema": "Was die Android-Sicherung mitnimmt",
-      "aussage": "Ist die Sicherung des Handys eingeschaltet, kommen Verlauf, Notizen, Sprache, Uhrzeit der Erinnerung und der Rhythmus der Legungen in die Sicherung des Google-Kontos; nach einem Handywechsel oder einer neuen Installation kann Android sie wiederherstellen. Nicht gesichert wird, was zum jeweiligen Handy gehört, etwa die Altersbestätigung.",
-      "beleg": "DS 1.12 Abschnitte 4 und 7",
+      "aussage": "Ist die Sicherung des Handys eingeschaltet, kommen Verlauf, Notizen, Sprache, Uhrzeit der Erinnerung, der Rhythmus der Legungen und (seit DS 1.13) ob schon eine automatische Deutung bekommen wurde (nur ja) in die Sicherung des Google-Kontos; nach einem Handywechsel oder einer neuen Installation kann Android sie wiederherstellen. Nicht gesichert wird, was zum jeweiligen Handy gehört, etwa die Altersbestätigung.",
+      "beleg": "DS 1.13 Abschnitte 4 und 7",
       "verboten": {
         "de": [
           "Rhythmus\\s+der\\s+Legungen[^.!?]{0,60}(?:nicht|nie)\\s+gesichert"
