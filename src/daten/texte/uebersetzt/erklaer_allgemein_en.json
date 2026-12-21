@@ -59,8 +59,8 @@
         "kennung": "automatic-reading-as-a-gift",
         "titel": "How do you get an automatic reading?",
         "absaetze": [
-          "Currently, you get an automatic reading only as a gift. Your first one is a welcome gift if you do not have and have not had any other gift for it; there is one welcome gift per device. You get more through sharing and inviting. For sharing, the following currently applies: if you share something from the app on three different days within seven days and at least one of your links was opened during that time, you get one. Only links with a code count, not those you share “without code.” If you invite someone and that person uses Tarot Cup on as many days as the app states, you both get one.",
-          "Currently, there is at most one automatic reading in seven days per device, and the welcome gift counts toward this. The Tarot Cup server decides whether one is open, so the app needs an internet connection for this. The app shows you what currently applies. These rules can change at any time; you have no claim to a gift ([Terms of Use](/en/terms/))."
+          "Currently, you get an automatic reading only as a gift, for example for sharing or inviting someone. For sharing, the following currently applies: if you share something from the app on three different days within seven days and at least one of your links was opened during that time, you get one. Only links with a code count, not those you share “without code.” If you invite someone and that person uses Tarot Cup on as many days as the app states, you both get one.",
+          "Currently, there is at most one automatic reading in seven days per device, no matter which gift it comes from. The Tarot Cup server decides whether one is open, so the app needs an internet connection for this. The app shows you what currently applies. These rules can change at any time; you have no claim to a gift ([Terms of Use](/en/terms/))."
         ]
       }
     ],
@@ -88,7 +88,7 @@
     "app": {
       "titel": "In the app",
       "text": [
-        "In Tarot Cup for Android, you read cards, coffee grounds, and dreams without an account. On top of that, you can currently get an automatic reading as a gift: the first one as a welcome gift, and more when you share or invite someone."
+        "In Tarot Cup for Android, you read cards, coffee grounds, and dreams without an account. On top of that, you can currently get an automatic reading as a gift, for example when you share or invite someone."
       ]
     },
     "quellenTitel": "Sources",

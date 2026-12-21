@@ -59,8 +59,8 @@
         "kennung": "lectura-automatica-como-regalo",
         "titel": "¿Cómo consigues una lectura automática?",
         "absaetze": [
-          "Por ahora, una lectura automática solo se obtiene como regalo. La primera es un regalo de bienvenida, si todavía no tienes ni tuviste otro regalo para esto; el regalo de bienvenida se da una vez por dispositivo. Puedes obtener más al compartir e invitar. Al compartir, por ahora se aplica lo siguiente: si compartes algo de la app en tres días distintos dentro de siete días y en ese tiempo se abrió al menos uno de tus enlaces, recibes una. Cuentan solo los enlaces con código, no los que compartes «sin código». Si invitas a alguien y esa persona usa Tarot Cup durante tantos días como indica la app, las dos personas reciben una.",
-          "Por ahora hay como máximo una lectura automática cada siete días por dispositivo, y el regalo de bienvenida también cuenta para ese límite. Si tienes una pendiente lo decide el servidor de Tarot Cup, y para eso la app necesita Internet. La app te muestra lo que rige en cada momento. Estas reglas pueden cambiar en cualquier momento; no tienes derecho a un regalo ([Condiciones de uso](/es/condiciones-de-uso/))."
+          "Por ahora, una lectura automática solo se obtiene como regalo, por ejemplo al compartir o al invitar a alguien. Al compartir, por ahora se aplica lo siguiente: si compartes algo de la app en tres días distintos dentro de siete días y en ese tiempo se abrió al menos uno de tus enlaces, recibes una. Cuentan solo los enlaces con código, no los que compartes «sin código». Si invitas a alguien y esa persona usa Tarot Cup durante tantos días como indica la app, las dos personas reciben una.",
+          "Por ahora hay como máximo una lectura automática cada siete días por dispositivo, sin importar de qué regalo venga. Si tienes una pendiente lo decide el servidor de Tarot Cup, y para eso la app necesita Internet. La app te muestra lo que rige en cada momento. Estas reglas pueden cambiar en cualquier momento; no tienes derecho a un regalo ([Condiciones de uso](/es/condiciones-de-uso/))."
         ]
       }
     ],
@@ -88,7 +88,7 @@
     "app": {
       "titel": "Descúbrelo en la app",
       "text": [
-        "En Tarot Cup para Android lees cartas, posos de café y sueños sin necesidad de una cuenta. Por ahora, una lectura automática puede sumarse como regalo: la primera como regalo de bienvenida, otras cuando compartes o invitas a alguien."
+        "En Tarot Cup para Android lees cartas, posos de café y sueños sin necesidad de una cuenta. Por ahora, una lectura automática puede sumarse como regalo, por ejemplo cuando compartes o invitas a alguien."
       ]
     },
     "quellenTitel": "Fuentes",

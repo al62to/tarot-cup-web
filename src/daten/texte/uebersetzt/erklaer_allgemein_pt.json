@@ -59,8 +59,8 @@
         "kennung": "leitura-automatica-como-presente",
         "titel": "Como ganhar uma leitura automática?",
         "absaetze": [
-          "Por enquanto, você recebe uma leitura automática apenas como presente. A primeira é um presente de boas-vindas, se você ainda não tem nem teve nenhum outro presente para uma leitura automática; só existe um presente de boas-vindas por dispositivo. Outras você recebe ao compartilhar e ao convidar. Para o compartilhamento, a regra atual é: se você compartilhar algo do app em três dias diferentes dentro de sete dias e, nesse período, pelo menos um dos seus links for aberto, você recebe uma. Contam apenas links com código, não os que você compartilha “sem código”. Se você convidar alguém e essa pessoa usar o Tarot Cup em tantos dias quanto o app indicar, você e ela recebem uma cada.",
-          "Por enquanto, há no máximo uma leitura automática a cada sete dias por dispositivo, e o presente de boas-vindas também conta para esse limite. Se há uma em aberto, quem decide é o servidor do Tarot Cup; por isso, o app precisa de internet. O app mostra o que vale no momento. Essas regras podem mudar a qualquer momento; você não tem direito a um presente ([Termos de Uso](/pt/termos-de-uso/))."
+          "Por enquanto, você recebe uma leitura automática apenas como presente, por exemplo ao compartilhar ou ao convidar alguém. Para o compartilhamento, a regra atual é: se você compartilhar algo do app em três dias diferentes dentro de sete dias e, nesse período, pelo menos um dos seus links for aberto, você recebe uma. Contam apenas links com código, não os que você compartilha “sem código”. Se você convidar alguém e essa pessoa usar o Tarot Cup em tantos dias quanto o app indicar, você e ela recebem uma cada.",
+          "Por enquanto, há no máximo uma leitura automática a cada sete dias por dispositivo, não importa de qual presente ela venha. Se há uma em aberto, quem decide é o servidor do Tarot Cup; por isso, o app precisa de internet. O app mostra o que vale no momento. Essas regras podem mudar a qualquer momento; você não tem direito a um presente ([Termos de Uso](/pt/termos-de-uso/))."
         ]
       }
     ],
@@ -88,7 +88,7 @@
     "app": {
       "titel": "No app",
       "text": [
-        "No Tarot Cup para Android, você lê cartas, borra de café e sonhos sem precisar de conta. Uma leitura automática pode, por enquanto, vir como presente: a primeira como presente de boas-vindas, outras quando você compartilha ou convida alguém."
+        "No Tarot Cup para Android, você lê cartas, borra de café e sonhos sem precisar de conta. Uma leitura automática pode, por enquanto, vir como presente, por exemplo quando você compartilha ou convida alguém."
       ]
     },
     "quellenTitel": "Fontes",
